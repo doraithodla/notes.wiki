@@ -5,5 +5,6 @@ Welcome to the notes wiki!
 - [[On Language Models and Generative AI]]
 - [[On Clustering]]
 - [[Python Resources]]
+- [[Writing Tech Blogs from Monica Lent]]
 
 
