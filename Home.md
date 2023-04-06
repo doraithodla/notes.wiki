@@ -4,6 +4,6 @@ Welcome to the notes wiki!
 - [[On Embeddings]]
 - [[On Language Models and Generative AI]]
 - [[On Clustering]]
-- [[PythonResources]]
+- [[Python Resources]]
 
 
