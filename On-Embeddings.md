@@ -1,0 +1,1 @@
+Introduction to embeddings in natural language processing using Artificial Neural Network and Gensim
