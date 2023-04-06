@@ -1,1 +1,5 @@
-Introduction to embeddings in natural language processing using Artificial Neural Network and Gensim
+Introduction to embeddings in natural language processing using Artificial Neural Network and Gensim.
+https://towardsdatascience.com/generating-word-embeddings-from-text-data-using-skip-gram-algorithm-and-deep-learning-in-python-a8873b225ab6
+
+Notes and Quotes
+"Word embedding is used in natural language processing (NLP) to describe how words are represented for text analysis. Typically, this representation takes the form of a real-valued vector that encodes the word’s meaning with the expectation that words that are closer to one another in the vector space will have similar meanings. In a process known as word embedding, each word is represented as real-valued vectors in a predetermined vector space. The method is called deep learning since each word is assigned to a single vector, and the vector values are learned like a neural network (Jason Browniee, 2017)."
