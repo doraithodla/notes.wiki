@@ -6,5 +6,6 @@ Welcome to the notes wiki!
 - [[On Clustering]]
 - [[Python Resources]]
 - [[Writing Tech Blogs from Monica Lent]]
+- [[Ideas for Improving ChatBots]]
 
 
