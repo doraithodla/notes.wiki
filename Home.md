@@ -2,6 +2,7 @@ Welcome to the notes wiki!
 - [[Read Log]]
 - [[On my Reading List]]
 - [[Some Open Questions and Reseach Topics]]
+- [[Web APIs]]
 - [[My Bucket List]]
 - [[Vacation Locations]]
 - [[On Decorators]]
