@@ -1,0 +1,7 @@
+- [Ecosystem Graphs, the social foot print of Foundation Models](https://hai.stanford.edu/news/ecosystem-graphs-social-footprint-foundation-models)
+- [Techcrunch's take aways from the AI report](https://techcrunch.com/2023/04/04/the-takeaways-from-stanfords-386-page-report-on-the-state-of-ai/)
+- [Ecosystem Graphs](https://github.com/stanford-crfm/ecosystem-graphs)
+> Ecosystem Graphs
+What are the latest foundation models? Who builds them and where are they used downstream? What are the general trends over time? We hope that ecosystem graphs will be a useful resource for researchers, application developers, policymakers, and the public to better understand the foundation models ecosystem.
+
+To explore the ecosystem, check out the [website](https://crfm.stanford.edu/ecosystem-graphs/) or read the [paper](https://arxiv.org/abs/2303.15772).
