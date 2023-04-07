@@ -1,0 +1,2 @@
+- Does LinkedIn API lets you get profile information?
+- 
