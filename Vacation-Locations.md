@@ -1,0 +1,1 @@
+- [Beach Spots](https://www.airbnb.co.in/?src_section=361987&c=.pi80.pkb21uaS80LzY0NjQ2&euid=fab2f1bf-f80b-6a9d-099f-4085b2d83019&search_mode=flex_destinations_search&category_tag=Tag%3A7769&locale=en&_set_bev_on_new_domain=1680842361_ODg5YzlmMjVkNTFm)
