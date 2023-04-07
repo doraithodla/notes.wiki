@@ -1,0 +1,1 @@
+- [Generating word embedding with Gensim](https://towardsdatascience.com/generating-word-embeddings-from-text-data-using-skip-gram-algorithm-and-deep-learning-in-python-a8873b225ab6)
