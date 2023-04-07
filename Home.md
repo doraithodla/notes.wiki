@@ -2,6 +2,7 @@ Welcome to the notes wiki!
 - [[Read Log]]
 - [[On my Reading List]]
 - [[Some Open Questions and Reseach Topics]]
+- [[Vacation Locations]]
 - [[On Decorators]]
 - [[On Embeddings]]
 - [[On Language Models and Generative AI]]
