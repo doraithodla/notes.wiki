@@ -3,6 +3,7 @@ Welcome to the notes wiki!
 - [[On my Reading List]]
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
+- [[Protosem 2023 Example Resources]]
 - [[My Bucket List]]
 - [[Vacation Locations]]
 - [[On Decorators]]
