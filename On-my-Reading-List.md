@@ -1,0 +1,1 @@
+- [NLP Models from RNN to Transformer](https://towardsdatascience.com/beautifully-illustrated-nlp-models-from-rnn-to-transformer-80d69faf2109)
