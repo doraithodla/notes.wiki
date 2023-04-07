@@ -1,0 +1,3 @@
+## [LinkedIn API](https://www.telemediaonline.co.uk/linkedin-api-pricing-what-you-need-to-know/#:~:text=Choosing%20the%20Right%20LinkedIn%20API%20Plan&text=The%20Standard%20plan%20costs%20%2459,of%20up%20to%2010%2C000%20people)
+
+LinkedIn offers different API plans to suit the needs of different users. The Basic plan is free and allows access to the LinkedIn profile data of up to three people. The Standard plan costs $59 per month and allows access to the LinkedIn profile data of up to 500 people. The Premium plan costs $499 per month and allows access to the LinkedIn profile data of up to 10,000 people.
