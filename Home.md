@@ -8,6 +8,7 @@ Welcome to the notes wiki!
 - [[Vacation Locations]]
 - [[On Decorators]]
 - [[On Embeddings]]
+- [[On Feature Extration]]
 - [[On Language Models and Generative AI]]
 - [[On Clustering]]
 - [[Python Resources]]
