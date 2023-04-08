@@ -4,6 +4,7 @@ Welcome to the notes wiki!
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
 - [[Python Resources]]
+- [[Natural Language Processing]]
 - [[My Bucket List]]
 - [[Vacation Locations]]
 - [[On Decorators]]
