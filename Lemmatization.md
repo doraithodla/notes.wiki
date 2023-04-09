@@ -7,6 +7,7 @@ In Python, the most popular library for lemmatization is the Natural Language To
 > lemmatizer = WordNetLemmatizer()
 
 > word = "running"
+
 > lemmatized_word = lemmatizer.lemmatize(word, pos="v")
 
 > print(lemmatized_word)
