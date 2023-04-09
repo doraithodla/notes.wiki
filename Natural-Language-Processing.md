@@ -3,7 +3,8 @@
 ### Text Pre-processing Steps
 - [[Noise removal]]
 - Lexicon normalization, [[Lemmatization]] and
-- Object standardization.
+- Object standardization [[Lexicon Normalization]]
+
 
 
 The core concepts in Natural Language Processing (NLP) are as follows:
