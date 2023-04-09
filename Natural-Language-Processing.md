@@ -2,10 +2,10 @@
 
 ### Text Pre-processing Steps
 - Noise removal, 
-- Lexicon normalization, and 
+- Lexicon normalization, [[Lemmatization]] and
 - Object standardization.
 
-[[Lemmatization]]
+
 The core concepts in Natural Language Processing (NLP) are as follows:
 
 1. Tokenization: Breaking a text (sentence, document) into individual words or phrases is called tokenization.
