@@ -1,7 +1,7 @@
 ## Core Concepts
 
 ### Text Pre-processing Steps
-- Noise removal, 
+- [[Noise removal]]
 - Lexicon normalization, [[Lemmatization]] and
 - Object standardization.
 
