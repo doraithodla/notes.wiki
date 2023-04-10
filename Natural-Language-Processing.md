@@ -16,6 +16,11 @@ Other Topics
 - [[Topic Modeling]]
 - [[Association/Relationship Modeling]]
 
+Applications
+
+- [[Text Classification]]
+
+
 
 
 
