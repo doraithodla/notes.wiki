@@ -19,7 +19,7 @@ Other Topics
 Applications
 
 - [[Text Classification]]
-
+- [[Text Matching aka Text similarity distance]]
 
 
 
