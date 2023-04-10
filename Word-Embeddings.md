@@ -4,3 +4,9 @@ preserve that contextual similarity present in the text corpus. Word embedding, 
 commonly used in deep learning models such as recurrent neural networks and convolutional 
 neural networks."
 
+- [[Word to Vec]]
+- [[Glove]]
+- [[Bag of words]]
+- [[Skipgrams]]
+
+
