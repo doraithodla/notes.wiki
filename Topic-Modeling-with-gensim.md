@@ -34,3 +34,18 @@ We convert our tokenized corpus into a document-term matrix, which represents th
 
 Finally, we print the top three most probable keywords for each of the two topics identified by the LDA model.
 10 Apr, 7:14 am
+
+Various tools used for topic modeling
+
+There are many libraries that can be used for Topic Modeling in Python. Here are some of the most popular ones:
+
+1. Gensim
+2. PyCaret
+3. NLTK
+4. Scikit-learn
+
+All of these libraries have their own unique features and are widely used for different applications. However, Gensim is one of the most popular libraries for Topic Modeling due to its efficient implementation of LDA (Latent Dirichlet Allocation) and other algorithms.
+
+Latent Dirichlet Allocation (LDA)
+
+[[Alternatives to LDA]]
