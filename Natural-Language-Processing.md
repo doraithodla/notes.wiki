@@ -4,14 +4,13 @@
 - [[Noise removal]]
 - Lexicon normalization, [[Lemmatization]] and
 - Object standardization [[Lexicon Normalization]]
-
-
-
-
 - [[POS Tagging]]
 - [[Named Entity Recognition]]
 - [[Language Modeling]]
 
+Other Topics
+
+[[n-grams]]
 
 
 
