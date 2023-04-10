@@ -1,4 +1,5 @@
 Welcome to the notes wiki!
+- [[Think Log]]
 - [[Read Log]]
 - [[On my Reading List]]
 - [[Some Open Questions and Reseach Topics]]
