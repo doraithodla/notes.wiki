@@ -11,6 +11,7 @@
 Other Topics
 
 [[n-grams]]
+[[Word Embeddings]]
 
 
 
