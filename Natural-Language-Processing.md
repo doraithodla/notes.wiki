@@ -10,8 +10,11 @@
 
 Other Topics
 
-[[n-grams]]
-[[Word Embeddings]]
+- [[n-grams]]
+- [[Word Embeddings]]
+- [[Statistical Analysis]]
+- [[Topic Modeling]]
+- [[Association/Relationship Modeling]]
 
 
 
