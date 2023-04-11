@@ -3,6 +3,7 @@
 - [[Read Log]]
 - [[Write Log]]
 - [[On my Reading List]]
+- [[Book Notes]]
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
 - [[Python Resources]]
