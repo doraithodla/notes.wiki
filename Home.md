@@ -1,4 +1,4 @@
-Welcome to the notes wiki!
+- [[Musings]]
 - [[Think Log]]
 - [[Read Log]]
 - [[Write Log]]
