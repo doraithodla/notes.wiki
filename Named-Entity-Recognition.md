@@ -130,3 +130,4 @@ Sentiment analysis is important because it helps to determine the attitudes, opi
 
 Note that this is not an exhaustive list, and there are many more applications of sentiment analysis in various industries.
 
+- [[How to Build a custom NER]]
