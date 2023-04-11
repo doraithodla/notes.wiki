@@ -1,3 +1,6 @@
+4/12
+- [[Papers on Custom/Domain Specific NERs]]
+
 - [Ecosystem Graphs, the social foot print of Foundation Models](https://hai.stanford.edu/news/ecosystem-graphs-social-footprint-foundation-models)
 - [Techcrunch's take aways from the AI report](https://techcrunch.com/2023/04/04/the-takeaways-from-stanfords-386-page-report-on-the-state-of-ai/)
 - [Ecosystem Graphs](https://github.com/stanford-crfm/ecosystem-graphs)
