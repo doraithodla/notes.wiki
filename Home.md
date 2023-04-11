@@ -1,6 +1,7 @@
 Welcome to the notes wiki!
 - [[Think Log]]
 - [[Read Log]]
+- [[Write Log]]
 - [[On my Reading List]]
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
