@@ -1,0 +1,3 @@
+- CamelCase to Wiki Markup
+- HTML Generator
+- regex2py - convert a regex pattern to a python function
