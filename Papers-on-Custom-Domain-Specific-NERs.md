@@ -7,7 +7,8 @@ biomedical NLP, we have released our state-of-the-art pretrained and task-specif
 leaderboard featuring our BLURB benchmark (short for Biomedical Language Understanding & Reasoning Benchmark) at
 https://aka.ms/BLURB.
 
-
+Related:
+- [ScispaCy: Fast and Robust Models for Biomedical Natural Language Processing](https://arxiv.org/pdf/1902.07669.pdf?fname=cm&font=TypeI)
 
 Topics to research on
 
