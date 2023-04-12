@@ -1,6 +1,8 @@
 Data Sources
 scispaCy models are trained on data from a variety of sources. In particular, we use:
 
+Source: [SciSpacy](https://allenai.github.io/scispacy/)
+
 - [The GENIA 1.0 Treebank](https://nlp.stanford.edu/~mcclosky/biomedical.html), converted to basic Universal Dependencies using the 
 - [Stanford Dependency Converter](https://nlp.stanford.edu/software/stanford-dependencies.shtml). 
 - We have made this [dataset available along with the original raw data](https://github.com/allenai/genia-dependency-trees).
