@@ -20,3 +20,11 @@
 18. Multilingual Biomedical NLP (MBNLP) for extending biomedical NLP to multilingual settings.
 19. Domain Adaptation (DA) for adapting biomedical NLP models to new domains.
 20. Explainability and Interpretability (EI) for understanding and interpreting biomedical NLP models.
+
+More
+- Extracting protein interactions
+
+Resources
+- MetaMap
+- MetaMapLite
+
