@@ -1,60 +1,10 @@
-From PySkills
+Papers
 
-To build a custom Named Entity Recognizer (NER), you can follow the below steps:
+[Automatic Creation of Named Entity Recognition Datasets by Querying Phrase Representations](https://arxiv.org/pdf/2210.07586.pdf?fname=cm&font=TypeI)
 
-1. Collect and label training data: As a first step, you need to collect and label your training data. You can do this manually, or by using tools such as Prodigy, Brat, or Doccano.
+> Most weakly supervised named entity recognition (NER) models rely on domain-specific
+dictionaries provided by experts. Thisappr oach is infeasible in many domains where dictionaries do not exist. While a phrase retrieval model was used to construct pseudo-dictionaries with entities retrieved from Wikipedia automatically in a recent study, these dictionaries often have limited coverage because the retriever is likely to retrieve popular entities rather than rare ones. In this study, a phrase embedding search
+to efficiently create high-coverage dictionaries is presented. Specifically, the reformulation of natural language queries into phrase representations allows the retriever to search a space densely populated with various entities. In addition, we present a novel framework, HighGEN, that generates NER datasets with high-coverage dictionaries obtained using the phrase embedding search. HighGEN generates weak labels based on the distance between the embeddings of a candidate phrase and target entity type to reduce the noise in high-coverage dictionaries. We compare HighGEN with current weakly supervised NER models on six NER benchmarks and demonstrate the superiority of our models.
 
-2. Prepare the data: Once you have labeled data, you need to prepare it for training. This involves converting the data into a format that can be consumed by a machine learning algorithm such as spaCy. This may involve converting the data into spaCy's training format, which is JSONL.
+[[From PySkills]]
 
-3. Train the model: After preparing your data, you can train your custom NER model using spaCy. You will need to define the entity labels you want to extract, such as PERSON, LOCATION, ORGANIZATION, etc. and train the model on your labeled data.
-
-4. Evaluate the model: Once you have trained your model, you need to evaluate its performance. For that, you can use spaCy's built-in evaluation functions.
-
-5. Test the model: Finally, you can test the model on new data to see how well it performs.
-
-Here's some sample code to get started:
-
-```
-import spacy
-from spacy.util import minibatch, compounding
-
-# Load the training data
-train_data = [...]
-
-# Load a spaCy pipeline with a blank "en" model
-nlp = spacy.blank("en")
-
-# Add the entity recognizer to the pipeline
-ner = nlp.create_pipe("ner")
-nlp.add_pipe(ner, last=True)
-
-# Add your custom entity labels
-ner.add_label("CUSTOM_LABEL_1")
-ner.add_label("CUSTOM_LABEL_2")
-...
-
-# Train the model
-other_pipes = [pipe for pipe in nlp.pipe_names if pipe != 'ner']
-
-with nlp.disable_pipes(*other_pipes):
-    optimizer = nlp.begin_training()
-    for epoch in range(10):
-        random.shuffle(train_data)
-        losses = {}
-        batches = minibatch(train_data, size=compounding(4.0, 32.0, 1.001))
-        for batch in batches:
-            texts, annotations = zip(*batch)
-            nlp.update(
-                texts,  # Batch of texts
-                annotations,  # Batch of annotations
-                sgd=optimizer,  # Use Adam optimizer
-                drop=0.35,  # Dropout rate to prevent overfitting
-                losses=losses)
-        print("Epoch:", epoch, "Losses:", losses)
-
-# Test the model on new data
-doc = nlp("Your text")
-for ent in doc.ents:
-    print(ent.label_, ent.text)
-```
-11 Apr, 3:56 pm
