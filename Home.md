@@ -4,6 +4,7 @@
 - [[Write Log]]
 - [[On my Reading List]]
 - [[Book Notes]]
+- [[Teaching]]
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
 - [[Python Resources]]
