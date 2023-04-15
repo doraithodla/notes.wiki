@@ -18,7 +18,7 @@
 - [[On Clustering]]
 - [[Python Resources]]
 - [[Writing Tech Blogs from Monica Lent]]
-- [[Ideas for Improving ChatBots]]
+- [[Ideas for ChatBots]]
 - [[Ideas for AI Projects]]
 
 
