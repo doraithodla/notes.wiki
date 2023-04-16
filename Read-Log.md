@@ -1,3 +1,11 @@
+4/16
+- [Meta-Prompt](https://noahgoodman.substack.com/p/meta-prompt-a-simple-self-improving), 
+- [Noah Goodman](https://cocolab.stanford.edu/ndg), for building self-improving agents. It is written in 
+- [LangChain](https://github.com/hwchase17/langchain).
+
+Meta-Prompt is a simple self-improving language agent that reflects on interactions with a user and modifies its own instructions based on its reflections. The only thing that is fixed about the agent is the meta-prompt, which is an instruction for how to improve its own instructions.
+
+For a description of Meta-Prompt, see Noah's [blog-post](https://noahgoodman.substack.com/p/meta-prompt-a-simple-self-improving).
 4/15
 - [Natural Language Processing: Python and NLTK](https://www.scribd.com/book/365183128/Natural-Language-Processing-Python-and-NLTK) 
 - [[Modern Python Cookbook by Packt]]
