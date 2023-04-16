@@ -1,5 +1,12 @@
 4/15
+- [Natural Language Processing: Python and NLTK](https://www.scribd.com/book/365183128/Natural-Language-Processing-Python-and-NLTK) 
 - [[Modern Python Cookbook by Packt]]
+- [[Natural Language Processing in Action: Understanding, analyzing, and generating text with Python]]
+, 
+[Cole Howard](https://www.scribd.com/author/553891254/Cole-Howard)
+ and 
+[Hobson Lane](https://www.scribd.com/author/553891257/Hobson-Lane)
+
 4/12
 - [[Papers on Custom/Domain Specific NERs]]
 
