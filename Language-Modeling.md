@@ -2,6 +2,14 @@ Language modeling is a core natural language processing (NLP) task that involves
 
 Language modeling is important because it underpins numerous NLP and machine learning applications such as machine translation, speech recognition, language generation, and text segmentation. It helps computers to understand and generate human-like text and speech.
 
+Language models - What are they?
+
+"A Language Model at the heart is just a probability distribution over sequences of tokens (words). 
+The Language Model can be in the form of Unigrams, N-grams, Exponential, or Neural networks."
+
+- fine tuning transformer models
+- 
+
 Here are some uses of language modeling:
 
 1. Machine translation
