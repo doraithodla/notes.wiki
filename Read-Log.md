@@ -1,3 +1,5 @@
+4/15
+- [[Modern Python Cookbook by Packt]]
 4/12
 - [[Papers on Custom/Domain Specific NERs]]
 
