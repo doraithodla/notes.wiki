@@ -1,3 +1,9 @@
+4/17
+Reading the book [[Natural Language Processing in Action: Understanding, Analyzing, and generating text with Python]]
+
+
+
+
 4/16
 - [Meta-Prompt](https://noahgoodman.substack.com/p/meta-prompt-a-simple-self-improving), 
 - [Noah Goodman](https://cocolab.stanford.edu/ndg), for building self-improving agents. It is written in 
