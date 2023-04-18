@@ -1,4 +1,12 @@
-- Apr-15 : Discovered Abhishek Thakur's [[Videos on Machine Learning]]. Great resource. I am going to go through the Kaggle ones. Also will pay Rs 119 per month. Ashish sent me one on a different topic but I found the one on custom NER. Very topical
+Apr 18
+- Created a repo/wiki for Career Assistant (for Protosem 2023)
+- Answers to Pari's question on custom dictionary/spell checker/grammar checker
+- [[Resource Log]]
+
+
+Apr-15 : 
+
+Discovered Abhishek Thakur's [[Videos on Machine Learning]]. Great resource. I am going to go through the Kaggle ones. Also will pay Rs 119 per month. Ashish sent me one on a different topic but I found the one on custom NER. Very topical
 - Spent timne coming up with a high level spec for Career Councellor. May change the name ot [[Student Advisor]]
 - Wrote one of several [[Python Exercises]]
 - Will start on a [[Tiny App]]
