@@ -4,6 +4,8 @@
 - [An example of LLM prompting for programming](https://martinfowler.com/articles/2023-chatgpt-xu-hao.html)
 - [Kaggle NLP Tutorials](https://www.kaggle.com/learn-guide/natural-language-processing)
 - [Jeremy Howard Fast AI's Notebooks](https://www.kaggle.com/jhoward/code)
+- [Natural Language Processing Guide](https://www.kaggle.com/learn-guide/natural-language-processing)
+
 
 
 
