@@ -3,6 +3,7 @@
 - [The best book on Python - Dive into Python](https://diveinto.org/python3/table-of-contents.html)
 - [An example of LLM prompting for programming](https://martinfowler.com/articles/2023-chatgpt-xu-hao.html)
 - [Kaggle NLP Tutorials](https://www.kaggle.com/learn-guide/natural-language-processing)
+- [Jeremy Howard Fast AI's Notebooks](https://www.kaggle.com/jhoward/code)
 
 
 
