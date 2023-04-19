@@ -1,3 +1,9 @@
+
+Apr 19
+- Lots of signals. Not sure what to make of them. I woke up at 3 am. Had a dream of observing my own death. A few days ago, I dreamed that I was born to Anika in the future and I don't even believe in reincarnation. Today as I as preparing to go to bed, I hear Janu singing a rare song that my mom used to sing when I was a kid. My immediate thought was that my mom is calling out to me. And then, a few days ago I read this story on hackernews about the lady dreaming that her family calling her from a boat in a window. The family incidentally was no more. Far too many signals. Only time will tell but I want to record this so that I don't lose it. 
+
+
+
 Apr 18
 - Created a repo/wiki for Career Assistant (for Protosem 2023)
 - Answers to Pari's question on custom dictionary/spell checker/grammar checker
