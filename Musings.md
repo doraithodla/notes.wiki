@@ -1,3 +1,6 @@
+Apr 22 
+- I know enough to worry about AI but not enough to sleep over it. Sometimes, I think, I live mutiple parallel lives.One is trying to catch up with the tsunami of ideas, concepts and information. Another is like a ride in grand rapids, spinning out of control. The thought that keeps coming is that this can’t be happening. It makes little sense. And the one that I live with is we are going to be cooked if we don’t pay attention. Like the web and mobile, this will pass us by.
+- 
 Apr 20
 - The dreams are gone. They may come back but for now, they simply vanished. I don't even remember what I dreamed about last night. Any way, the morning is busy with reading. No writing yet. 
 - Death of Prolog (drifted off into Datalog and stuff)
