@@ -1,4 +1,15 @@
-4/17
+
+4/24
+- Start of NLP course
+- [[AIML News]]
+
+4/23
+- Starting reading NLTK Cookbook
+
+4/22
+- Trip to Coimbatore
+
+4/224/17
 Reading the book [[Natural Language Processing in Action: Understanding, Analyzing, and generating text with Python]]
 
 
