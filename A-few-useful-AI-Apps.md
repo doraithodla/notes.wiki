@@ -3,3 +3,6 @@
 - [[Product Analyzer]]
 - [[Career Councellor]]
 - [[Job Skill Analyzer]]
+- [[Learning Apps]]
+- [[Apps for Developers]]
+
