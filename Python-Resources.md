@@ -1,3 +1,4 @@
+- [Simon Wilson's Shot Scraper](https://til.simonwillison.net/)
 - [Top 40 Python Libraries](https://morioh.com/p/e854b5356d83?f=5c21fb01c16e2556b555ab32)
 - [Chalk - a declarative drawing library](https://github.com/chalk-diagrams/chalk)
 - [tqdm - progress bars in Python](https://www.kdnuggets.com/2022/09/progress-bars-python-tqdm-fun-profit.html)
