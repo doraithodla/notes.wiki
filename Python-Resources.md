@@ -1,5 +1,5 @@
 
-- [Python Modules](https://pypi.org/search/) [[ideas]]
+- [Python Modules](https://pypi.org/search/) #[[project ideas]]
 - [A beginner's guide to web scraping](https://www.kdnuggets.com/2022/10/beginner-guide-web-scraping-python.html)
 - [Simon Wilson's TILs](https://til.simonwillison.net/)
 - [Top 40 Python Libraries](https://morioh.com/p/e854b5356d83?f=5c21fb01c16e2556b555ab32)
