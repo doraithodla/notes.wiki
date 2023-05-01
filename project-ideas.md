@@ -1,0 +1,2 @@
+- A module similarity tracker
+- Track Python modules in PyPI vectorize them (title+description) and cluster them. 
