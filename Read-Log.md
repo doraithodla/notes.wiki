@@ -1,3 +1,28 @@
+5/1
+
+AI Companies
+- playgroundai.com, happening.ai
+
+- #TIL Theory of mind tests? (from AI Breaskfast tweeet about GPT4)
+
+Theory-of-mind (ToM) tasks, which require understanding agents' beliefs, goals, and mental states, are essential for common-sense reasoning involving humans, making it crucial to enhance LLM performance in this area. This study measures the ToM performance of GPT-4 and three GPT-3.5 variants (Davinci-2, Davinci-3, GPT-3.5-Turbo), and investigates the effectiveness of in-context learning in improving their ToM comprehension
+https://arxiv.org/ftp/arxiv/papers/2304/2304.11490.pdf
+
+News
+Pinecone has raised $100M in Series B funding at a $750M valuation. "We're on a mission to provide long-term memory for AI." (via a Pinecone tweet)
+
+
+VCs in AI
+- @a16z, with participation from 
+- @ICONIQGrowth
+- @MenloVentures, and 
+- @Wing_VC. 
+
+Watchlist
+
+[GPT Index](https://gpt-index.readthedocs.io/en/latest/)
+
+- [Unsupervised latent knowledge detection in language Models](https://arxiv.org/pdf/2212.03827.pdf?fname=cm&font=TypeI)
 
 4/24
 - Start of NLP course
