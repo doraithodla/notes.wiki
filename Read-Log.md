@@ -1,10 +1,8 @@
 5/2
 
 - [Generating structured JSON from language models](https://github.com/1rgs/jsonformer)
-- Tools that let you chat with documents - tools which allow you to chat with your documents:
--- [@chatdoc_ai](https://twitter.com/chatdoc_ai/) 
--- [@Cha--tPDF](https://twitter.com/ChatPDF/)
--- [@HumataAI](https://twitter.com/HumataAI/)
+- tools which allow you to chat with your documents [@chatdoc_ai](https://twitter.com/chatdoc_ai/) 
+ [@Cha--tPDF](https://twitter.com/ChatPDF/) [@HumataAI](https://twitter.com/HumataAI/)
 
 5/1
 
