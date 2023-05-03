@@ -1,4 +1,11 @@
+5/2
+
+- [Generating structured JSON from language models](https://github.com/1rgs/jsonformer)
+
 5/1
+
+- [[DSLM]]
+- [[LogSeq]]
 
 AI Companies
 - playgroundai.com, happening.ai
@@ -17,6 +24,12 @@ VCs in AI
 - @ICONIQGrowth
 - @MenloVentures, and 
 - @Wing_VC. 
+
+Funds (ETFs) four of the largest AI-focused ETFS:
+- Global X Artificial Intelligence & Technology ETF (AIQ), 
+- Global X Robotics & Artificial Intelligence ETF (BOTZ), 
+- First Trust Nasdaq Artificial Intelligence and Robotics ETF (ROBT) and 
+- Ark Autonomous Technology & Robotics ETF (ARKQ).
 
 Watchlist
 
