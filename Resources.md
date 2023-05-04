@@ -15,6 +15,12 @@
 ## AI/ML Resources
 
 - [Machine Learning Complete - an open source book](https://github.com/Nyandwi/machine_learning_complete)
+- [The hundred page Machine Learning Book](https://themlbook.com/wiki/doku.php)
+- [Machine Learning Engineering](https://www.mlebook.com/wiki/doku.php)
+- [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning)
+- [Machine Learning Notebooks](https://github.com/ageron/handson-ml2)
+- [Dive into Deep Learning](https://d2l.ai/index.html)
+
 
 
 
