@@ -7,7 +7,7 @@
 - [[Teaching]]
 - [[Some Open Questions and Reseach Topics]]
 - [[Web APIs]]
-- [[Python Resources]]
+- [[Resources]]
 - [[Natural Language Processing]]
 - [[My Bucket List]]
 - [[Vacation Locations]]
