@@ -1,3 +1,4 @@
+## Python Resources
 
 - [Python Modules](https://pypi.org/search/) #[[project ideas]]
 - [A beginner's guide to web scraping](https://www.kdnuggets.com/2022/10/beginner-guide-web-scraping-python.html)
@@ -10,6 +11,11 @@
 - [Kaggle NLP Tutorials](https://www.kaggle.com/learn-guide/natural-language-processing)
 - [Jeremy Howard Fast AI's Notebooks](https://www.kaggle.com/jhoward/code)
 - [Natural Language Processing Guide](https://www.kaggle.com/learn-guide/natural-language-processing)
+
+## AI/ML Resources
+
+- [Machine Learning Complete - an open source book](https://github.com/Nyandwi/machine_learning_complete)
+
 
 
 
