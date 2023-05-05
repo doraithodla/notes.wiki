@@ -42,11 +42,10 @@
 
 `wanted = ['PERSON','ORG']`
 
+ `nlp = spacy.load("en_core_web_sm")`
 `for d in documents:`
 
-    `nlp = spacy.load("en_core_web_sm")`
     `doc = nlp(d)`
-
     `for ent in doc.ents:`
         `if ent.label_ in wanted:`
             `print(ent.text, ent.label_)`
