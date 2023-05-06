@@ -1,3 +1,8 @@
+5/3
+
+- [A New Idea on How to Assemble Life](https://www.quantamagazine.org/a-new-theory-for-the-assembly-of-life-in-the-universe-20230504/)
+- [Paradigms of AI Programming - Peter Norvig](https://github.com/norvig/paip-lisp)
+
 5/2
 
 - [Generating structured JSON from language models](https://github.com/1rgs/jsonformer)
