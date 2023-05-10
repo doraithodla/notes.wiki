@@ -1,3 +1,8 @@
+May 10
+- The ChatGPT Report Podcast
+- The Co-pilot for X
+
+
 Apr 29
 - The end of NLP workshops. Had mixed results and lots of [[Lessons Learned doing the Workshop]]. 
 
