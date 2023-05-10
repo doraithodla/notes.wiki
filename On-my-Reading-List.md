@@ -3,6 +3,8 @@ Blogs/Articles
 -[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
 
 Papers
+- [Cal-QL: Calibrated Oline RL Pre-Training for Efficient Fine Tuning](https://arxiv.org/pdf/2303.05479.pdf?fname=cm&font=TypeI)
+
 
 Books (Recommended on Reddit)
 - The Mom Test
