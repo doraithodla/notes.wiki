@@ -7,6 +7,8 @@ Papers
 
 
 Books (Recommended on Reddit)
+- Start with No
+- The Cold Start Problem by Andrew Chen
 - Human Compatible
 - The case against education
 - The Mom Test
