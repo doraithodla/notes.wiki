@@ -1,3 +1,8 @@
+Blogs/Articles
+
+-[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
+
+Papers
 
 Books (Recommended on Reddit)
 - The Mom Test
