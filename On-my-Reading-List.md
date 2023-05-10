@@ -1,3 +1,17 @@
+
+Books (Recommended on Reddit)
+- The Mom Test
+- Story Brand
+- [[One Page Marketing]]
+- Emyth Revisited
+- Scaling People
+- Build by Tony Fadell
+- Disciplined Enterpreneurship by Bill Aulet
+- The Enterpreneurship Equation by Carol Roth
+- Turning the Flywheel by Jim Collins
+- Built to Sell
+
+
 - [NLP Models from RNN to Transformer](https://towardsdatascience.com/beautifully-illustrated-nlp-models-from-rnn-to-transformer-80d69faf2109)5
 - [[T5 Transformer]]
 
