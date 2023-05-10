@@ -7,6 +7,8 @@ Papers
 
 
 Books (Recommended on Reddit)
+- Human Compatible
+- The case against education
 - The Mom Test
 - Story Brand
 - [[One Page Marketing]]
