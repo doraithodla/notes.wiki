@@ -1,1 +1,1 @@
-[[Natural Language Processing]] [[Ideas]]
+[[Ideas]] [[NLP]] 
