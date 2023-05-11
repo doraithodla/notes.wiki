@@ -1,3 +1,14 @@
+
+- May 11: [[Django Model Index for Langchain]]
+- May 11: [[KG for Python Beginner]]
+- May 11: [[KG for Python Intermediate]]
+- May 11: [[KG for Python Specialization (for example ML)]]
+- May 11: [[AI based website generator]]
+- May 11: [[chatgpt plugin - share sessions or topics]]
+- May 11: [[Panda (ML module) Bot]]
+
+
+
 - Apr-20: [[Code Reader]] - a future component of a Tutor Bot
 
 - [[A github project ancestry bot]] [influenced by](https://www.kmjn.org/notes/academic_ancestors_wikidata.html)
