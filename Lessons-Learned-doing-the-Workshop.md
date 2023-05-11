@@ -5,3 +5,5 @@
 - Give them small exercises that modify example code. The majority of the participants did not to know how to start from scratch and write a small app
 - No more teaching Protosem. Managing their motivation to learn is a bigger problem than teaching them the subject. If I do teach them, I want to select my own students. 
 - No more face to face teaching. Everything will be virtual and recorded. 
+- Create a learinng portfolio that includes the topics, code examples, exercises, evaluation criteria
+
