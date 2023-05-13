@@ -1,5 +1,5 @@
 5/13
-- [[Scienr of Star Trek]]
+- [[Science of Star Trek]]
 - [[Demystifying Science and Mind - Podcast]]
 
 5/11 
