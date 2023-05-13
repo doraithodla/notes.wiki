@@ -1,3 +1,7 @@
+5/13
+- [[Scienr of Star Trek]]
+- [[Demystifying Science and Mind - Podcast]]
+
 5/11 
 - [[Llama Index]]
 
