@@ -1,0 +1,18 @@
+- Origin Stories
+- Meditative practice
+- Institutional decay
+- Selection bias in philosophy
+- Are there other kinds of intelligences (besides intelligence as we known it)
+- What is new
+- Sumerian Hypothesis
+- Cultural Consciousness
+- K Theory
+- Quantum Field Theory
+- Explicit articulation matches internal
+- [[Theories of Nature]]
+- [[Bullet Target Interaction in Microbiology]]
+- [[Questioning the question]]
+- [[Theory of Everything]]
+- [[Cortical Labs]]
+- Virtue Signalling
+- [[The Intelligence Trap]]
