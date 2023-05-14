@@ -9,3 +9,4 @@ Random set of topics and terms that I may research
 - [[Episodes]]
 - [[Gravitational Time Dilation]]
 - [[Self-propagate]]
+- [[Medical Tri-corder]]
