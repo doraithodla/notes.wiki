@@ -1,3 +1,5 @@
+- May 14: [[Code Sample for each use case/application/algorithm of Supervised and Unsupervised Learning]]
+- May 14: [[JSForms]]
 - May 14: [[JSForms]]
 - May 11: [[Django Model Index for Langchain]]
 - May 11: [[KG for Python Beginner]]
