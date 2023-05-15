@@ -14,4 +14,5 @@ The core concepts in Natural Language Processing (NLP) are as follows:
 
 7. Language Modelling: It is the process of predicting the probability of a sequence of words in a language.
 
+- [[Chain of Thought Reasoning]]
 [[Converting Data into Features]]
