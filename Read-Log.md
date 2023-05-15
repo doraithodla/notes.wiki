@@ -1,6 +1,7 @@
 5/15 
 - [Brex's Prompt Engineering Guide via YC](https://github.com/brexhq/prompt-engineering)
 - [[On Prompt Injection]]
+- [On Tiredness of Life via YC](https://theconversation.com/tiredness-of-life-the-growing-phenomenon-in-western-society-203934)
 
 5/13
 - [[Science of Star Trek]]
