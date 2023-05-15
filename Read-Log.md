@@ -3,6 +3,8 @@
 - [[On Prompt Injection]]
 - [On Tiredness of Life via YC](https://theconversation.com/tiredness-of-life-the-growing-phenomenon-in-western-society-203934)
 
+Professor of care ethics Els van Wijngaarden and colleagues in the Netherlands [listened to a group of older people](https://www.sciencedirect.com/science/article/pii/S0277953615002889) who were not seriously ill, yet felt a yearning to end their lives. The key issues they identified in such people were: aching loneliness, pain associated with not mattering, struggles with self-expression, existential tiredness, and fear of being reduced to a completely dependent state.
+
 5/13
 - [[Science of Star Trek]]
 - [[Demystifying Science and Mind - Podcast]]
