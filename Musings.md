@@ -1,3 +1,6 @@
+May 15
+- Large Language Models trained on code reason better, even on benchmarks that have nothing to do with code. Some [good discussion here about the topic](https://arxiv.org/abs/2210.07128)
+- 
 May 13
 - My Dad, did he see something in me that I did not see. As I am listening to Scintists talk (on podcasts), I feel that I would have enjoyed the scientific process. Are Doctors Scientists? How about Engineers? 
 - In the case of Doctors, they need to understand the body (all aspects of it) as a system and all the interactions (both internal and external). This thought arose as I was listenting to the concept of a target in micro-biology.
