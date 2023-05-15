@@ -1,5 +1,6 @@
 5/15 
 - [Brex's Prompt Engineering Guide via YC](https://github.com/brexhq/prompt-engineering)
+- [[On Prompt Injection]]
 
 5/13
 - [[Science of Star Trek]]
