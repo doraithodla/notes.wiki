@@ -1,3 +1,6 @@
+5/15 
+- [Brex's Prompt Engineering Guide via YC](https://github.com/brexhq/prompt-engineering)
+
 5/13
 - [[Science of Star Trek]]
 - [[Demystifying Science and Mind - Podcast]]
