@@ -1,0 +1,1 @@
+- [The dual injection model that can resist prompt injection](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/)
