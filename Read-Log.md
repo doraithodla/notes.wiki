@@ -1,3 +1,8 @@
+5/16
+- Came upon a Deep Pavlov article on intent selection. Well explained by the article was old. So started looking at [Deep Pavlov](https://deeppavlov.ai/)
+- I think I have been thinking about [[GihubBot]] on and off. Looks as if I may need to use it. Perhaps it is time to start one. While noting it down in Obsidian, I also jotted down a series of explorers [[FileExplorer]], a [[GDriveExplorer]], an [[EmailExplorer]]. 
+
+
 5/15 
 - [Brex's Prompt Engineering Guide via YC](https://github.com/brexhq/prompt-engineering)
 - [[On Prompt Injection]]
