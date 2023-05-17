@@ -1,4 +1,7 @@
 5/16
+- One of the problems career assistant will face is the skill hierarchy. Not all job descriptions will use the same terms for skills. Some use high level terms (AI or DS) and some will use lower level terms (for example ML Engineer). One way to solve the problem is to have a skill map or better still, skill graph. A skill graph will coontain skill terms interconnected with others. 
+- We may also use topic modeling (or hierarchical topic modeling) to interconnect these terms and organize them. They are not strictly hierarchies. They are not synonyms. A term that may be more appropriate for them is neighbors or nearest neighbors.
+
 - Came upon a Deep Pavlov article on intent selection. Well explained by the article was old. So started looking at [Deep Pavlov](https://deeppavlov.ai/)
 - I think I have been thinking about [[GihubBot]] on and off. Looks as if I may need to use it. Perhaps it is time to start one. While noting it down in Obsidian, I also jotted down a series of explorers [[FileExplorer]], a [[GDriveExplorer]], an [[EmailExplorer]]. 
 
