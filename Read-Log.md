@@ -1,4 +1,7 @@
-5/17NLP H
+5/17
+- Another topic due to Career Assistant Project is
+[[Z-BERT-A: a zero-shot pipeline for unknown intent detection](https://arxiv.org/abs/2208.07084)
+
 - Today's topic is Common sense knowledge and Reasoning. I was listnening to the podcast NLP HighLights Episode 95
 
 Here are a bunch of things to research
