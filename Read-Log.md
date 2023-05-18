@@ -1,3 +1,24 @@
+5/17NLP H
+- Today's topic is Common sense knowledge and Reasoning. I was listnening to the podcast NLP HighLights Episode 95
+
+Here are a bunch of things to research
+- Common sense reasoning #CSR
+- Knoweledge representaton
+- Log tail problems
+- The impedence mismatch between humans and machines
+- CSR and CSK occur at all levels of NLP. Some are easier to solve than others
+- Datasets - Serial IQA, IQA, NLI, Abductive reasoning
+- Has the system learned enough patterns (subject comprehension)
+- declarative and observed knowledge, knowledge integration
+- explicit and implicit knowledge
+- Taxonomy of knowledge
+- composistion phrases
+- atomic knowledge
+- What are the research question in CRS
+- Are there theories of common sense knowledge
+- When do children obtain what type of knowledge? Object permanence, developmental psychology
+- Task specific knowledge
+
 5/16
 - One of the problems career assistant will face is the skill hierarchy. Not all job descriptions will use the same terms for skills. Some use high level terms (AI or DS) and some will use lower level terms (for example ML Engineer). One way to solve the problem is to have a skill map or better still, skill graph. A skill graph will coontain skill terms interconnected with others. 
 - We may also use topic modeling (or hierarchical topic modeling) to interconnect these terms and organize them. They are not strictly hierarchies. They are not synonyms. A term that may be more appropriate for them is neighbors or nearest neighbors.
