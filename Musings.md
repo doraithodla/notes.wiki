@@ -1,3 +1,6 @@
+May 19
+- Serving RPUs.
+
 May 15
 - Large Language Models trained on code reason better, even on benchmarks that have nothing to do with code. Some [good discussion here about the topic](https://arxiv.org/abs/2210.07128)
 - 
