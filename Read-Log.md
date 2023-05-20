@@ -3,7 +3,7 @@
 [Z-BERT-A: a zero-shot pipeline for unknown intent detection](https://arxiv.org/abs/2208.07084)
 [Question Answering over Docs](https://python.langchain.com/en/latest/use_cases/question_answering.html)
 
-- Today's topic is Common sense knowledge and Reasoning. I was listnening to the podcast NLP HighLights Episode 95
+- Today's topic is [[Common sense knowledge and Reasoning]]. I was listnening to the podcast NLP HighLights Episode 95
 
 Here are a bunch of things to research
 - Common sense reasoning #CSR
