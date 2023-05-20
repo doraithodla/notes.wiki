@@ -1,3 +1,4 @@
+- May 20: [[Sketch Markup Notes]]
 - May 14: [[Code Sample for each use case/application/algorithm of Supervised and Unsupervised Learning]]
 - May 14: [[JSForms]]
 - May 14: [[JSForms]]
