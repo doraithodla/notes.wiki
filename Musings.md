@@ -4,7 +4,7 @@ May 21
 - Nice win for CSK. They made it to the semi finals. I hope they win the titles. Gujarat Titans who qualified are a formidable. It will be a great challenge. CSK seems inconsistent. 
 - Of late, I am thinking a lot about death. 
 - Another thought that keeps popping up in my mind is how LLMs can exhibit intelligence. One theory is emergence. Spending sometime looking at it. I do need to understand it a lot more.
-- Healthcare seems to be a great place to apply AI. But I neither understand AI (to the extent I want) or healthcare. Perhaps Python for BioInformatics may be a great place to start. 
+- Healthcare seems to be a great place to apply AI. But I neither understand AI (to the extent I want) or healthcare. Perhaps Python for [BioPython](https://biopython.org/) 
 - 
 May 20
 - Visit to Dr. Varadarajan (Hematologist) by recommendation from MSV. Dr. Raghu gave a different name Dr. Bharadwaj but we are not able to reach him (probably retired). Visiting this doctor because my ESR is too high. Even though it is not related to Liver (according to Raghu) it is worth checking out. 
