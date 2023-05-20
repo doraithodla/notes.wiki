@@ -1,5 +1,31 @@
+May 20
+- Visit to Dr. Varadarajan (Hematologist) by recommendation from MSV. Dr. Raghu gave a different name Dr. Bharadwaj but we are not able to reach him (probably retired). Visiting this doctor because my ESR is too high. Even though it is not related to Liver (according to Raghu) it is worth checking out. 
+
+
+
 May 19
-- Serving RPUs.
+- [[RPUs Regional Public Universities]] as targets to automated tutoriing systems.
+
+
+OpenAI GPT-3: Language Models are Few-Shot Learners
+Why AI will not dominate humanity. 
+- self supervised learning + transformers 
+- Language only cotains a fraction of human knowledge
+- Most of the human knowledge is non-linguistic
+- LLMs are simply trained on text
+- accumulatng knowledge context
+- It is not all about larger models
+
+Tiny NLP Apps (one every month) using task oriented conversational agents. 
+
+1. Marketing - Finding good SEO terms
+2. CI - Tracking companies
+3. CI - Tracking products and marketplaces
+4. Fiding popular blogs in a marketplace
+5. Identifying influencers
+6. Tracking technology trends
+7. Discovering companies
+
 
 May 15
 - Large Language Models trained on code reason better, even on benchmarks that have nothing to do with code. Some [good discussion here about the topic](https://arxiv.org/abs/2210.07128)
