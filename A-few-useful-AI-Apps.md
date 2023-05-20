@@ -12,4 +12,4 @@
 4. Fiding popular blogs in a marketplace
 5. Identifying influencers
 6. Tracking technology trends
-7. Discovering companies
+7. [[Discovering companies]]
