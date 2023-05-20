@@ -1,3 +1,11 @@
+May 21
+- Spent over 5 hours at Dr. Varadarajan's place. Got my my first bone marrow extraction done. A bit of a scary experience but not very very painful (yet). The place does not look very clean. Have my concerns. Seems crowded. So probably very popular. 
+- Had grilled fish. The food was good. But did not notice how how garlicy it was till I got back home and started burping.
+- Nice win for CSK. They made it to the semi finals. I hope they win the titles. Gujarat Titans who qualified are a formidable. It will be a great challenge. CSK seems inconsistent. 
+- Of late, I am thinking a lot about death. 
+- Another thought that keeps popping up in my mind is how LLMs can exhibit intelligence. One theory is emergence. Spending sometime looking at it. I do need to understand it a lot more.
+- Healthcare seems to be a great place to apply AI. But I neither understand AI (to the extent I want) or healthcare. Perhaps Python for BioInformatics may be a great place to start. 
+- 
 May 20
 - Visit to Dr. Varadarajan (Hematologist) by recommendation from MSV. Dr. Raghu gave a different name Dr. Bharadwaj but we are not able to reach him (probably retired). Visiting this doctor because my ESR is too high. Even though it is not related to Liver (according to Raghu) it is worth checking out. 
 May 19
