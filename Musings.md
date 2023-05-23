@@ -2,6 +2,9 @@ May 23rd
 - Today is going to be productive. I can feel it. How do I know? Because in the wee hours of the morning, I keep thinking about all the creative projects I wroked on. 
 - Yesterday was a different story. I was lazing around most of the time. 
 - How will you spend 10 days of your vacation is a common question in the Matchmatking show. The answers varied from - why do you need 10 days of vaction to uttler blank looks. My answer today would be different today than it was 10 years ago. I will read, take long walks, eat and hang out with strangers.
+- Close encounters with a smol (AI) developer
+- Quote "Don' build things. Build things that build things"
+
 
 May 21
 - Spent over 5 hours at Dr. Varadarajan's place. Got my my first bone marrow extraction done. A bit of a scary experience but not very very painful (yet). The place does not look very clean. Have my concerns. Seems crowded. So probably very popular. 
