@@ -1,3 +1,5 @@
+May 25th
+- It is a bit strange that there are not many explainer videos on AI (especially Generative AI). My [[Idea of Text2Movie]] is becoming stronger. The project experiment with Mukhilan is not very successful so far. 
 May 23rd
 - Today is going to be productive. I can feel it. How do I know? Because in the wee hours of the morning, I keep thinking about all the creative projects I wroked on. 
 - Yesterday was a different story. I was lazing around most of the time. 
