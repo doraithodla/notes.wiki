@@ -1,3 +1,6 @@
+May 26th
+- [[The Case for a companion bot]]
+
 May 25th
 - It is a bit strange that there are not many explainer videos on AI (especially Generative AI). My [[Idea of Text2Movie]] is becoming stronger. The project experiment with Mukhilan is not very successful so far. 
 May 23rd
