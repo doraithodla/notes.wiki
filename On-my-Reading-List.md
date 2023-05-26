@@ -7,6 +7,7 @@ Papers
 
 
 Books (Recommended on Reddit)
+- [[The hundred page Machine Learning Book]]
 - Start with No
 - The Cold Start Problem by Andrew Chen
 - Human Compatible
