@@ -1,3 +1,6 @@
+May 27th
+- Started listening to [[Liver Health]] Podcasts
+
 May 26th
 - [[The Case for a companion bot]]
 - [[When women become financially independent]]
