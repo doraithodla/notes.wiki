@@ -1,0 +1,1546 @@
+- Towards Robust Numerical Question Answering: Diagnosing Numerical Capabilities of NLP Systems, Numerical Question Answering is the task of answering questions that require. numerical capabilities. Previous works introduce general adversarial attacks to.Numerical Question Answering, while not systematically exploring numerical capabilities specific to the topic. In this paper, we propose to conduct
+- numerical capability diagnosis on a series of Numerical Question Answering
+- systems and datasets. A series of numerical capabilities are highlighted, and
+- corresponding dataset perturbations are designed. Empirical results indicate
+- that existing systems are severely challenged by these perturbations. E.g.,
+- Graph2Tree experienced a 53.83% absolute accuracy drop against the ``Extra''
+- perturbation on ASDiv-a, and BART experienced 13.80% accuracy drop against the
+- ``Language'' perturbation on the numerical subset of DROP. As a counteracting
+- approach, we also investigate the effectiveness of applying perturbations as
+- data augmentation to relieve systems' lack of robust numerical capabilities.
+- With experiment analysis and empirical studies, it is demonstrated that
+- Numerical Question Answering with robust numerical capabilities is still to a
+- large extent an open question. We discuss future directions of Numerical
+- Question Answering and summarize guidelines on future dataset collection and
+- system design.
+
+- 2 , FinTech for Social Good: A Research Agenda from NLP Perspective , Making our research results positively impact on society and environment is
+- one of the goals our community has been pursuing recently. Although financial
+- technology (FinTech) is one of the popular application fields, we notice that
+- there is no discussion on how NLP can help in FinTech for the social good. When
+- mentioning FinTech for social good, people are talking about financial
+- inclusion and green finance. However, the role of NLP in these directions only
+- gets limited discussions. To fill this gap, this paper shares our idea of how
+- we can use NLP in FinTech for social good. We hope readers can rethink the
+- relationship between finance and NLP based on our sharing, and further join us
+- in improving the financial literacy of individual investors and improving the
+- supports for impact investment.
+
+- 3 , NLP Inspired Training Mechanics For Modeling Transient Dynamics , In recent years, Machine learning (ML) techniques developed for Natural
+- Language Processing (NLP) have permeated into developing better computer vision
+- algorithms. In this work, we use such NLP-inspired techniques to improve the
+- accuracy, robustness and generalizability of ML models for simulating transient
+- dynamics. We introduce teacher forcing and curriculum learning based training
+- mechanics to model vortical flows and show an enhancement in accuracy for ML
+- models, such as FNO and UNet by more than 50%.
+- 4 , User or Labor: An Interaction Framework for Human-Machine Relationships in NLP , The bridging research between Human-Computer Interaction and Natural Language
+- Processing is developing quickly these years. However, there is still a lack of
+- formative guidelines to understand the human-machine interaction in the NLP
+- loop. When researchers crossing the two fields talk about humans, they may
+- imply a user or labor. Regarding a human as a user, the human is in control,
+- and the machine is used as a tool to achieve the human's goals. Considering a
+- human as a laborer, the machine is in control, and the human is used as a
+- resource to achieve the machine's goals. Through a systematic literature review
+- and thematic analysis, we present an interaction framework for understanding
+- human-machine relationships in NLP. In the framework, we propose four types of
+- human-machine interactions: Human-Teacher and Machine-Learner, Machine-Leading,
+- Human-Leading, and Human-Machine Collaborators. Our analysis shows that the
+- type of interaction is not fixed but can change across tasks as the
+- relationship between the human and the machine develops. We also discuss the
+- implications of this framework for the future of NLP and human-machine
+- relationships.
+
+- 5 , XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models , NLP models are susceptible to learning spurious biases (i.e., bugs) that work
+- on some datasets but do not properly reflect the underlying task.
+- Explanation-based model debugging aims to resolve spurious biases by showing
+- human users explanations of model behavior, asking users to give feedback on
+- the behavior, then using the feedback to update the model. While existing model
+- debugging methods have shown promise, their prototype-level implementations
+- provide limited practical utility. Thus, we propose XMD: the first open-source,
+- end-to-end framework for explanation-based model debugging. Given task- or
+- instance-level explanations, users can flexibly provide various forms of
+- feedback via an intuitive, web-based UI. After receiving user feedback, XMD
+- automatically updates the model in real time, by regularizing the model so that
+- its explanations align with the user feedback. The new model can then be easily
+- deployed into real-world applications via Hugging Face. Using XMD, we can
+- improve the model's OOD performance on text classification tasks by up to 18%.
+- 6 , Actionable Phrase Detection using NLP , Actionable sentences are terms that, in the most basic sense, imply the
+- necessity of taking a specific action. In Linguistic terms, they are steps to
+- achieve an operation, often through the usage of action verbs. For example, the
+- sentence, `Get your homework finished by tomorrow` qualifies as actionable
+- since it demands a specific action (In this case, finishing homework) to be
+- taken. In contrast, a simple sentence such as, `I like to play the guitar` does
+- not qualify as an actionable phrase since it simply states a personal choice of
+- the person instead of demanding a task to be finished.
+-   In this paper, the aim is to explore if Actionables can be extracted from raw
+- text using Linguistic filters designed from scratch. These filters are
+- specially catered to identifying actionable text using Transfer Learning as the
+- lead role. Actionable Detection can be used in detecting emergency tasks during
+- a crisis, Instruction accuracy for First aid and can also be used to make
+- productivity tools like automatic ToDo list generators from conferences. To
+- accomplish this, we use the Enron Email Dataset and apply our Linguistic
+- filters on the cleaned textual data. We then use Transfer Learning with the
+- Universal Sentence Encoder to train a model to classify whether a given string
+- of raw text is actionable or not.
+
+- 7 , An Efficient Memory-Augmented Transformer for Knowledge-Intensive NLP Tasks , Access to external knowledge is essential for many natural language
+- processing tasks, such as question answering and dialogue. Existing methods
+- often rely on a parametric model that stores knowledge in its parameters, or
+- use a retrieval-augmented model that has access to an external knowledge
+- source. Parametric and retrieval-augmented models have complementary strengths
+- in terms of computational efficiency and predictive accuracy. To combine the
+- strength of both approaches, we propose the Efficient Memory-Augmented
+- Transformer (EMAT) -- it encodes external knowledge into a key-value memory and
+- exploits the fast maximum inner product search for memory querying. We also
+- introduce pre-training tasks that allow EMAT to encode informative key-value
+- representations, and to learn an implicit strategy to integrate multiple memory
+- slots into the transformer. Experiments on various knowledge-intensive tasks
+- such as question answering and dialogue datasets show that, simply augmenting
+- parametric models (T5-base) using our method produces more accurate results
+- (e.g., 25.8 -> 44.3 EM on NQ) while retaining a high throughput (e.g., 1000
+- queries/s on NQ). Compared to retrieval-augmented models, EMAT runs
+- substantially faster across the board and produces more accurate results on WoW
+- and ELI5. Our code and datasets are available at https://github.
+- com/uclnlp/EMAT.
+
+- 8 , Geographic Citation Gaps in NLP Research , In a fair world, people have equitable opportunities to education, to conduct
+- scientific research, to publish, and to get credit for their work, regardless
+- of where they live. However, it is common knowledge among researchers that a
+- vast number of papers accepted at top NLP venues come from a handful of western
+- countries and (lately) China; whereas, very few papers from Africa and South
+- America get published. Similar disparities are also believed to exist for paper
+- citation counts. In the spirit of "what we do not measure, we cannot improve",
+- this work asks a series of questions on the relationship between geographical
+- location and publication success (acceptance in top NLP venues and citation
+- impact). We first created a dataset of 70,000 papers from the ACL Anthology,
+- extracted their meta-information, and generated their citation network. We then
+- show that not only are there substantial geographical disparities in paper
+- acceptance and citation but also that these disparities persist even when
+- controlling for a number of variables such as venue of publication and
+- sub-field of NLP. Further, despite some steps taken by the NLP community to
+- improve geographical diversity, we show that the disparity in publication
+- metrics across locations is still on an increasing trend since the early 2000s.
+- We release our code and dataset here:
+- https://github.com/iamjanvijay/acl-cite-net
+- 9 , Enhancing Product Safety in E-Commerce with NLP , Ensuring safety of the products offered to the customers is of paramount
+- importance to any e- commerce platform. Despite stringent quality and safety
+- checking of products listed on these platforms, occasionally customers might
+- receive a product that can pose a safety issue arising out of its use. In this
+- paper, we present an innovative mechanism of how a large scale multinational
+- e-commerce platform, Zalando, uses Natural Language Processing techniques to
+- assist timely investigation of the potentially unsafe products mined directly
+- from customer written claims in unstructured plain text. We systematically
+- describe the types of safety issues that concern Zalando customers. We
+- demonstrate how we map this core business problem into a supervised text
+- classification problem with highly imbalanced, noisy, multilingual data in a
+- AI-in-the-loop setup with a focus on Key Performance Indicator (KPI) driven
+- evaluation. Finally, we present detailed ablation studies to show a
+- comprehensive comparison between different classification techniques. We
+- conclude the work with how this NLP model was deployed.
+- 10 , Missing Counter-Evidence Renders NLP Fact-Checking Unrealistic for Misinformation , Misinformation emerges in times of uncertainty when credible information is
+- limited. This is challenging for NLP-based fact-checking as it relies on
+- counter-evidence, which may not yet be available. Despite increasing interest
+- in automatic fact-checking, it is still unclear if automated approaches can
+- realistically refute harmful real-world misinformation. Here, we contrast and
+- compare NLP fact-checking with how professional fact-checkers combat
+- misinformation in the absence of counter-evidence. In our analysis, we show
+- that, by design, existing NLP task definitions for fact-checking cannot refute
+- misinformation as professional fact-checkers do for the majority of claims. We
+- then define two requirements that the evidence in datasets must fulfill for
+- realistic fact-checking: It must be (1) sufficient to refute the claim and (2)
+- not leaked from existing fact-checking articles. We survey existing
+- fact-checking datasets and find that all of them fail to satisfy both criteria.
+- Finally, we perform experiments to demonstrate that models trained on a
+- large-scale fact-checking dataset rely on leaked evidence, which makes them
+- unsuitable in real-world scenarios. Taken together, we show that current NLP
+- fact-checking cannot realistically combat real-world misinformation because it
+- depends on unrealistic assumptions about counter-evidence in the data.
+- 11 , On the Transformation of Latent Space in Fine-Tuned NLP Models , We study the evolution of latent space in fine-tuned NLP models. Different
+- from the commonly used probing-framework, we opt for an unsupervised method to
+- analyze representations. More specifically, we discover latent concepts in the
+- representational space using hierarchical clustering. We then use an alignment
+- function to gauge the similarity between the latent space of a pre-trained
+- model and its fine-tuned version. We use traditional linguistic concepts to
+- facilitate our understanding and also study how the model space transforms
+- towards task-specific information. We perform a thorough analysis, comparing
+- pre-trained and fine-tuned models across three models and three downstream
+- tasks. The notable findings of our work are: i) the latent space of the higher
+- layers evolve towards task-specific concepts, ii) whereas the lower layers
+- retain generic concepts acquired in the pre-trained model, iii) we discovered
+- that some concepts in the higher layers acquire polarity towards the output
+- class, and iv) that these concepts can be used for generating adversarial
+- triggers.
+- 12 , Bootstrapping NLP tools across low-resourced African languages: an overview and prospects , Computing and Internet access are substantially growing markets in Southern
+- Africa, which brings with it increasing demands for local content and tools in
+- indigenous African languages. Since most of those languages are low-resourced,
+- efforts have gone into the notion of bootstrapping tools for one African
+- language from another. This paper provides an overview of these efforts for
+- Niger-Congo B (`Bantu') languages. Bootstrapping grammars for geographically
+- distant languages has been shown to still have positive outcomes for morphology
+- and rules or grammar-based natural language generation. Bootstrapping with
+- data-driven approaches to NLP tasks is difficult to use meaningfully regardless
+- geographic proximity, which is largely due to lexical diversity due to both
+- orthography and vocabulary. Cladistic approaches in comparative linguistics may
+- inform bootstrapping strategies and similarity measures might serve as proxy
+- for bootstrapping potential as well, with both fertile ground for further
+- research.
+
+- 13 , Balanced Adversarial Training: Balancing Tradeoffs between Fickleness and Obstinacy in NLP Models , Traditional (fickle) adversarial examples involve finding a small
+- perturbation that does not change an input's true label but confuses the
+- classifier into outputting a different prediction. Conversely, obstinate
+- adversarial examples occur when an adversary finds a small perturbation that
+- preserves the classifier's prediction but changes the true label of an input.
+- Adversarial training and certified robust training have shown some
+- effectiveness in improving the robustness of machine learnt models to fickle
+- adversarial examples. We show that standard adversarial training methods
+- focused on reducing vulnerability to fickle adversarial examples may make a
+- model more vulnerable to obstinate adversarial examples, with experiments for
+- both natural language inference and paraphrase identification tasks. To counter
+- this phenomenon, we introduce Balanced Adversarial Training, which incorporates
+- contrastive learning to increase robustness against both fickle and obstinate
+- adversarial examples.
+
+- 14 , Exploring Predictive Uncertainty and Calibration in NLP: A Study on the Impact of Method & Data Scarcity , We investigate the problem of determining the predictive confidence (or,
+- conversely, uncertainty) of a neural classifier through the lens of
+- low-resource languages. By training models on sub-sampled datasets in three
+- different languages, we assess the quality of estimates from a wide array of
+- approaches and their dependence on the amount of available data. We find that
+- while approaches based on pre-trained models and ensembles achieve the best
+- results overall, the quality of uncertainty estimates can surprisingly suffer
+- with more data. We also perform a qualitative analysis of uncertainties on
+- sequences, discovering that a model's total uncertainty seems to be influenced
+- to a large degree by its data uncertainty, not model uncertainty. All model
+- implementations are open-sourced in a software package.
+
+- 15 , Why Should Adversarial Perturbations be Imperceptible? Rethink the Research Paradigm in Adversarial NLP , Textual adversarial samples play important roles in multiple subfields of NLP
+- research, including security, evaluation, explainability, and data
+- augmentation. However, most work mixes all these roles, obscuring the problem
+- definitions and research goals of the security role that aims to reveal the
+- practical concerns of NLP models. In this paper, we rethink the research
+- paradigm of textual adversarial samples in security scenarios. We discuss the
+- deficiencies in previous work and propose our suggestions that the research on
+- the Security-oriented adversarial NLP (SoadNLP) should: (1) evaluate their
+- methods on security tasks to demonstrate the real-world concerns; (2) consider
+- real-world attackers' goals, instead of developing impractical methods. To this
+- end, we first collect, process, and release a security datasets collection
+- Advbench. Then, we reformalize the task and adjust the emphasis on different
+- goals in SoadNLP. Next, we propose a simple method based on heuristic rules
+- that can easily fulfill the actual adversarial goals to simulate real-world
+- attack methods. We conduct experiments on both the attack and the defense sides
+- on Advbench. Experimental results show that our method has higher practical
+- value, indicating that the research paradigm in SoadNLP may start from our new
+- benchmark. All the code and data of Advbench can be obtained at
+- \url{https://github.com/thunlp/Advbench}.
+- 16 , Some Languages are More Equal than Others: Probing Deeper into the Linguistic Disparity in the NLP World , Linguistic disparity in the NLP world is a problem that has been widely
+- acknowledged recently. However, different facets of this problem, or the
+- reasons behind this disparity are seldom discussed within the NLP community.
+- This paper provides a comprehensive analysis of the disparity that exists
+- within the languages of the world. We show that simply categorising languages
+- considering data availability may not be always correct. Using an existing
+- language categorisation based on speaker population and vitality, we analyse
+- the distribution of language data resources, amount of NLP/CL research,
+- inclusion in multilingual web-based platforms and the inclusion in pre-trained
+- multilingual models. We show that many languages do not get covered in these
+- resources or platforms, and even within the languages belonging to the same
+- language group, there is wide disparity. We analyse the impact of family,
+- geographical location, GDP and the speaker population of languages and provide
+- possible reasons for this disparity, along with some suggestions to overcome
+- the same.
+
+- 17 , TestAug: A Framework for Augmenting Capability-based NLP Tests , The recently proposed capability-based NLP testing allows model developers to
+- test the functional capabilities of NLP models, revealing functional failures
+- that cannot be detected by the traditional heldout mechanism. However, existing
+- work on capability-based testing requires extensive manual efforts and domain
+- expertise in creating the test cases. In this paper, we investigate a low-cost
+- approach for the test case generation by leveraging the GPT-3 engine. We
+- further propose to use a classifier to remove the invalid outputs from GPT-3
+- and expand the outputs into templates to generate more test cases. Our
+- experiments show that TestAug has three advantages over the existing work on
+- behavioral testing: (1) TestAug can find more bugs than existing work; (2) The
+- test cases in TestAug are more diverse; and (3) TestAug largely saves the
+- manual efforts in creating the test suites. The code and data for TestAug can
+- be found at our project website (https://guanqun-yang.github.io/testaug/) and
+- GitHub (https://github.com/guanqun-yang/testaug).
+- 18 , One Graph to Rule them All: Using NLP and Graph Neural Networks to analyse Tolkien's Legendarium , Natural Language Processing and Machine Learning have considerably advanced
+- Computational Literary Studies. Similarly, the construction of co-occurrence
+- networks of literary characters, and their analysis using methods from social
+- network analysis and network science, have provided insights into the micro-
+- and macro-level structure of literary texts. Combining these perspectives, in
+- this work we study character networks extracted from a text corpus of J.R.R.
+- Tolkien's Legendarium. We show that this perspective helps us to analyse and
+- visualise the narrative style that characterises Tolkien's works. Addressing
+- character classification, embedding and co-occurrence prediction, we further
+- investigate the advantages of state-of-the-art Graph Neural Networks over a
+- popular word embedding method. Our results highlight the large potential of
+- graph learning in Computational Literary Studies.
+
+- 19 , A Survey of Parameters Associated with the Quality of Benchmarks in NLP , Several benchmarks have been built with heavy investment in resources to
+- track our progress in NLP. Thousands of papers published in response to those
+- benchmarks have competed to top leaderboards, with models often surpassing
+- human performance. However, recent studies have shown that models triumph over
+- several popular benchmarks just by overfitting on spurious biases, without
+- truly learning the desired task. Despite this finding, benchmarking, while
+- trying to tackle bias, still relies on workarounds, which do not fully utilize
+- the resources invested in benchmark creation, due to the discarding of low
+- quality data, and cover limited sets of bias. A potential solution to these
+- issues -- a metric quantifying quality -- remains underexplored. Inspired by
+- successful quality indices in several domains such as power, food, and water,
+- we take the first step towards a metric by identifying certain language
+- properties that can represent various possible interactions leading to biases
+- in a benchmark. We look for bias related parameters which can potentially help
+- pave our way towards the metric. We survey existing works and identify
+- parameters capturing various properties of bias, their origins, types and
+- impact on performance, generalization, and robustness. Our analysis spans over
+- datasets and a hierarchy of tasks ranging from NLI to Summarization, ensuring
+- that our parameters are generic and are not overfitted towards a specific task
+- or dataset. We also develop certain parameters in this process.
+- 20 , "John is 50 years old, can his son be 65?" Evaluating NLP Models' Understanding of Feasibility , In current NLP research, large-scale language models and their abilities are
+- widely being discussed. Some recent works have also found notable failures of
+- these models. Often these failure examples involve complex reasoning abilities.
+- This work focuses on a simple commonsense ability, reasoning about when an
+- action (or its effect) is feasible. We introduce FeasibilityQA, a
+- question-answering dataset involving binary classification (BCQ) and
+- multi-choice multi-correct questions (MCQ) that test understanding of
+- feasibility. We show that even state-of-the-art models such as GPT-3 struggle
+- to answer the feasibility questions correctly. Specifically, on (MCQ, BCQ)
+- questions, GPT-3 achieves accuracy of just (19%, 62%) and (25%, 64%) in
+- zero-shot and few-shot settings, respectively. We also evaluate models by
+- providing relevant knowledge statements required to answer the question and
+- find that the additional knowledge leads to a 7% gain in performance, but the
+- overall performance still remains low. These results make one wonder how much
+- commonsense knowledge about action feasibility is encoded in GPT-3 and how well
+- the model can reason about it.
+- 21 , Dim-Krum: Backdoor-Resistant Federated Learning for NLP with Dimension-wise Krum-Based Aggregation , Despite the potential of federated learning, it is known to be vulnerable to
+- backdoor attacks. Many robust federated aggregation methods are proposed to
+- reduce the potential backdoor risk. However, they are mainly validated in the
+- CV field. In this paper, we find that NLP backdoors are hard to defend against
+- than CV, and we provide a theoretical analysis that the malicious update
+- detection error probabilities are determined by the relative backdoor
+- strengths. NLP attacks tend to have small relative backdoor strengths, which
+- may result in the failure of robust federated aggregation methods for NLP
+- attacks. Inspired by the theoretical results, we can choose some dimensions
+- with higher backdoor strengths to settle this issue. We propose a novel
+- federated aggregation algorithm, Dim-Krum, for NLP tasks, and experimental
+- results validate its effectiveness.
+
+- 22 , Are Sample-Efficient NLP Models More Robust? , Recent work has observed that pre-trained models have higher
+- out-of-distribution (OOD) robustness when they are exposed to less
+- in-distribution (ID) training data (Radford et al., 2021). In particular,
+- zero-shot models (e.g., GPT-3 and CLIP) have higher robustness than
+- conventionally fine-tuned models, but these robustness gains fade as zero-shot
+- models are fine-tuned on more ID data. We study this relationship between
+- sample efficiency and robustness -- if two models have the same ID performance,
+- does the model trained on fewer examples (higher sample efficiency) perform
+- better OOD (higher robustness)?
+-   Surprisingly, experiments across three tasks, 23 total ID-OOD settings, and
+- 14 models do not reveal a consistent relationship between sample efficiency and
+- robustness -- while models with higher sample efficiency are sometimes more
+- robust, most often there is no change in robustness, with some cases even
+- showing decreased robustness. Since results vary on a case-by-case basis, we
+- conduct detailed case studies of two particular ID-OOD pairs (SST-2 -> IMDb
+- sentiment and SNLI -> HANS) to better understand why better sample efficiency
+- may or may not yield higher robustness; attaining such an understanding
+- requires case-by-case analysis of why models are not robust on a particular
+- ID-OOD setting and how modeling techniques affect model capabilities.
+- 23 , Back to the Future: On Potential Histories in NLP , Machine learning and NLP require the construction of datasets to train and
+- fine-tune models. In this context, previous work has demonstrated the
+- sensitivity of these data sets. For instance, potential societal biases in this
+- data are likely to be encoded and to be amplified in the models we deploy. In
+- this work, we draw from developments in the field of history and take a novel
+- perspective on these problems: considering datasets and models through the lens
+- of historical fiction surfaces their political nature, and affords
+- re-configuring how we view the past, such that marginalized discourses are
+- surfaced. Building on such insights, we argue that contemporary methods for
+- machine learning are prejudiced towards dominant and hegemonic histories.
+- Employing the example of neopronouns, we show that by surfacing marginalized
+- histories within contemporary conditions, we can create models that better
+- represent the lived realities of traditionally marginalized and excluded
+- communities.
+
+- 24 , Model Cascading: Towards Jointly Improving Efficiency and Accuracy of NLP Systems , Do all instances need inference through the big models for a correct
+- prediction? Perhaps not; some instances are easy and can be answered correctly
+- by even small capacity models. This provides opportunities for improving the
+- computational efficiency of systems. In this work, we present an explorative
+- study on 'model cascading', a simple technique that utilizes a collection of
+- models of varying capacities to accurately yet efficiently output predictions.
+- Through comprehensive experiments in multiple task settings that differ in the
+- number of models available for cascading (K value), we show that cascading
+- improves both the computational efficiency and the prediction accuracy. For
+- instance, in K=3 setting, cascading saves up to 88.93% computation cost and
+- consistently achieves superior prediction accuracy with an improvement of up to
+- 2.18%. We also study the impact of introducing additional models in the cascade
+- and show that it further increases the efficiency improvements. Finally, we
+- hope that our work will facilitate development of efficient NLP systems making
+- their widespread adoption in real-world applications possible.
+
+- 25 , Understanding the Failure of Batch Normalization for Transformers in NLP , Batch Normalization (BN) is a core and prevalent technique in accelerating
+- the training of deep neural networks and improving the generalization on
+- Computer Vision (CV) tasks. However, it fails to defend its position in Natural
+- Language Processing (NLP), which is dominated by Layer Normalization (LN). In
+- this paper, we are trying to answer why BN usually performs worse than LN in
+- NLP tasks with Transformer models. We find that the inconsistency between
+- training and inference of BN is the leading cause that results in the failure
+- of BN in NLP. We define Training Inference Discrepancy (TID) to quantitatively
+- measure this inconsistency and reveal that TID can indicate BN's performance,
+- supported by extensive experiments, including image classification, neural
+- machine translation, language modeling, sequence labeling, and text
+- classification tasks. We find that BN can obtain much better test performance
+- than LN when TID keeps small through training. To suppress the explosion of
+- TID, we propose Regularized BN (RBN) that adds a simple regularization term to
+- narrow the gap between batch statistics and population statistics of BN. RBN
+- improves the performance of BN consistently and outperforms or is on par with
+- LN on 17 out of 20 settings, involving ten datasets and two common variants of
+- Transformer
+-   Our code is available at https://github.com/wjxts/RegularizedBN.
+
+- 26 , Social Media Personal Event Notifier Using NLP and Machine Learning , Social media apps have become very promising and omnipresent in daily life.
+- Most social media apps are used to deliver vital information to those nearby
+- and far away. As our lives become more hectic, many of us strive to limit our
+- usage of social media apps because they are too addictive, and the majority of
+- us have gotten preoccupied with our daily lives. Because of this, we frequently
+- overlook crucial information, such as invitations to weddings, interviews,
+- birthday parties, etc., or find ourselves unable to attend the event. In most
+- cases, this happens because users are more likely to discover the invitation or
+- information only before the event, giving them little time to prepare. To solve
+- this issue, in this study, we created a system that will collect social media
+- chat and filter it using Natural Language Processing (NLP) methods like
+- Tokenization, Stop Words Removal, Lemmatization, Segmentation, and Named Entity
+- Recognition (NER). Also, Machine Learning Algorithms such as K-Nearest Neighbor
+- (KNN) Algorithm are implemented to prioritize the received invitation and to
+- sort the level of priority. Finally, a customized notification will be
+- delivered to the users where they acknowledge the upcoming event. So, the
+- chances of missing the event are less or can be planned.
+- 27 , FairGer: Using NLP to Measure Support for Women and Migrants in 155 Years of German Parliamentary Debates , We measure support with women and migrants in German political debates over
+- the last 155 years. To do so, we (1) provide a gold standard of 1205 text
+- snippets in context, annotated for support with our target groups, (2) train a
+- BERT model on our annotated data, with which (3) we infer large-scale trends.
+- These show that support with women is stronger than support with migrants, but
+- both have steadily increased over time. While we hardly find any direct
+- anti-support with women, there is more polarization when it comes to migrants.
+- We also discuss the difficulty of annotation as a result of ambiguity in
+- political discourse and indirectness, i.e., politicians' tendency to relate
+- stances attributed to political opponents. Overall, our results indicate that
+- German society, as measured from its political elite, has become fairer over
+- time.
+
+
+- 28 , Collaborative Domain Blocking: Using federated NLP To Detect Malicious Domains , Current content filtering and blocking methods are susceptible to various
+- circumvention techniques and are relatively slow in dealing with new threats.
+- This is due to these methods using shallow pattern recognition that is based on
+- regular expression rules found in crowdsourced block lists. We propose a novel
+- system that aims to remedy the aforementioned issues by examining deep textual
+- patterns of network-oriented content relating to the domain being interacted
+- with. Moreover, we propose to use federated learning that allows users to take
+- advantage of each other's localized knowledge/experience regarding what should
+- or should not be blocked on a network without compromising privacy. Our
+- experiments show the promise of our proposed approach in real world settings.
+- We also provide data-driven recommendations on how to best implement the
+- proposed system.
+
+
+- 29 , Distillation-Resistant Watermarking for Model Protection in NLP , How can we protect the intellectual property of trained NLP models? Modern
+- NLP models are prone to stealing by querying and distilling from their publicly
+- exposed APIs. However, existing protection methods such as watermarking only
+- work for images but are not applicable to text. We propose
+- Distillation-Resistant Watermarking (DRW), a novel technique to protect NLP
+- models from being stolen via distillation. DRW protects a model by injecting
+- watermarks into the victim's prediction probability corresponding to a secret
+- key and is able to detect such a key by probing a suspect model. We prove that
+- a protected model still retains the original accuracy within a certain bound.
+- We evaluate DRW on a diverse set of NLP tasks including text classification,
+- part-of-speech tagging, and named entity recognition. Experiments show that DRW
+- protects the original model and detects stealing suspects at 100% mean average
+- precision for all four tasks while the prior method fails on two.
+
+- 30 , State-of-the-art generalisation research in NLP: a taxonomy and review , The ability to generalise well is one of the primary desiderata of natural
+- language processing (NLP). Yet, what `good generalisation' entails and how it
+- should be evaluated is not well understood, nor are there any common standards
+- to evaluate it. In this paper, we aim to lay the ground-work to improve both of
+- these issues. We present a taxonomy for characterising and understanding
+- generalisation research in NLP, we use that taxonomy to present a comprehensive
+- map of published generalisation studies, and we make recommendations for which
+- areas might deserve attention in the future. Our taxonomy is based on an
+- extensive literature review of generalisation research, and contains five axes
+- along which studies can differ: their main motivation, the type of
+- generalisation they aim to solve, the type of data shift they consider, the
+- source by which this data shift is obtained, and the locus of the shift within
+- the modelling pipeline. We use our taxonomy to classify over 400 previous
+- papers that test generalisation, for a total of more than 600 individual
+- experiments. Considering the results of this review, we present an in-depth
+- analysis of the current state of generalisation research in NLP, and make
+- recommendations for the future. Along with this paper, we release a webpage
+- where the results of our review can be dynamically explored, and which we
+- intend to up-date as new NLP generalisation studies are published. With this
+- work, we aim to make steps towards making state-of-the-art generalisation
+- testing the new status quo in NLP.
+- 31 , Community Learning: Understanding A Community Through NLP for Positive Impact , A post-pandemic world resulted in economic upheaval, particularly for the
+- cities' communities. While significant work in NLP4PI focuses on national and
+- international events, there is a gap in bringing such state-of-the-art methods
+- into the community development field. In order to help with community
+- development, we must learn about the communities we develop. To that end, we
+- propose the task of community learning as a computational task of extracting
+- natural language data about the community, transforming and loading it into a
+- suitable knowledge graph structure for further downstream applications. We
+- study two particular cases of homelessness and education in showing the
+- visualization capabilities of a knowledge graph, and also discuss other
+- usefulness such a model can provide.
+
+- 32 , NLP-based classification of software tools for metagenomics sequencing data analysis into EDAM semantic annotation , Motivation: The rapid growth of metagenomics sequencing data makes
+- metagenomics increasingly dependent on computational and statistical methods
+- for fast and efficient analysis. Consequently, novel analysis tools for
+- big-data metagenomics are constantly emerging. One of the biggest challenges
+- for researchers occurs in the analysis planning stage: selecting the most
+- suitable metagenomics software tool to gain valuable insights from sequencing
+- data. The building process of data analysis pipelines is often laborious and
+- time-consuming since it requires a deep and critical understanding of how to
+- apply a particular tool to complete a specified metagenomics task.
+-   Results: We have addressed this challenge by using machine learning methods
+- to develop a classification system of metagenomics software tools into 13
+- classes (11 semantic annotations of EDAM and two virus-specific classes) based
+- on the descriptions of the tools. We trained three classifiers (Naive Bayes,
+- Logistic Regression, and Random Forest) using 15 text feature extraction
+- techniques (TF-IDF, GloVe, BERT-based models, and others). The manually curated
+- dataset includes 224 software tools and contains text from the abstract and the
+- methods section of the tools' publications. The best classification
+- performance, with an Area Under the Precision-Recall Curve score of 0.85, is
+- achieved using Logistic regression, BioBERT for text embedding, and text from
+- abstracts only. The proposed system provides accurate and unified
+- identification of metagenomics data analysis tools and tasks, which is a
+- crucial step in the construction of metagenomics data analysis pipelines.
+
+/:- 33 , DAMO-NLP at NLPCC-2022 Task 2: Knowledge Enhanced Robust NER for Speech Entity Linking , Speech Entity Linking aims to recognize and disambiguate named entities in
+- spoken languages. Conventional methods suffer gravely from the unfettered
+- speech styles and the noisy transcripts generated by ASR systems. In this
+- paper, we propose a novel approach called Knowledge Enhanced Named Entity
+- Recognition (KENER), which focuses on improving robustness through painlessly
+- incorporating proper knowledge in the entity recognition stage and thus
+- improving the overall performance of entity linking. KENER first retrieves
+- candidate entities for a sentence without mentions, and then utilizes the
+- entity descriptions as extra information to help recognize mentions. The
+- candidate entities retrieved by a dense retrieval module are especially useful
+- when the input is short or noisy. Moreover, we investigate various data
+- sampling strategies and design effective loss functions, in order to improve
+- the quality of retrieved entities in both recognition and disambiguation
+- stages. Lastly, a linking with filtering module is applied as the final
+- safeguard, making it possible to filter out wrongly-recognized mentions. Our
+- system achieves 1st place in Track 1 and 2nd place in Track 2 of NLPCC-2022
+- Shared Task 2.
+- 34 , Re-contextualizing Fairness in NLP: The Case of India , Recent research has revealed undesirable biases in NLP data and models.
+- However, these efforts focus on social disparities in West, and are not
+- directly portable to other geo-cultural contexts. In this paper, we focus on
+- NLP fair-ness in the context of India. We start with a brief account of the
+- prominent axes of social disparities in India. We build resources for fairness
+- evaluation in the Indian context and use them to demonstrate prediction biases
+- along some of the axes. We then delve deeper into social stereotypes for Region
+- andReligion, demonstrating its prevalence in corpora and models. Finally, we
+- outline a holistic research agenda to re-contextualize NLP fairness research
+- for the Indian context, ac-counting for Indian societal context, bridging
+- technological gaps in NLP capabilities and re-sources, and adapting to Indian
+- cultural values. While we focus on India, this framework can be generalized to
+- other geo-cultural contexts.
+- 35 , Towards Faithful Model Explanation in NLP: A Survey , End-to-end neural NLP architectures are notoriously difficult to understand,
+- which gives rise to numerous efforts towards model explainability in recent
+- years. An essential principle of model explanation is Faithfulness, i.e., an
+- explanation should accurately represent the reasoning process behind the
+- model's prediction. This survey first discusses the definition and evaluation
+- of Faithfulness, as well as its significance for explainability. We then
+- introduce the recent advances in faithful explanation by grouping approaches
+- into five categories: similarity methods, analysis of model-internal
+- structures, backpropagation-based methods, counterfactual intervention, and
+- self-explanatory models. Each category will be illustrated with its
+- representative studies, advantages, and shortcomings. Finally, we discuss all
+- the above methods in terms of their common virtues and limitations, and reflect
+- on future work directions towards faithful explainability. For researchers
+- interested in studying interpretability, this survey will offer an accessible
+- and comprehensive overview of the area, laying the basis for further
+- exploration. For users hoping to better understand their own models, this
+- survey will be an introductory manual helping with choosing the most suitable
+- explanation method(s).
+- 36 , A Case Report On The "A.I. Locked-In Problem": social concerns with modern NLP , Modern NLP models are becoming better conversational agents than their
+- predecessors. Recurrent Neural Networks (RNNs) and especially Long-Short Term
+- Memory (LSTM) features allow the agent to better store and use information
+- about semantic content, a trend that has become even more pronounced with the
+- Transformer Models. Large Language Models (LLMs) such as GPT-3 by OpenAI have
+- become known to be able to construct and follow a narrative, which enables the
+- system to adopt personas on the go, adapt them and play along in conversational
+- stories. However, practical experimentation with GPT-3 shows that there is a
+- recurring problem with these modern NLP systems, namely that they can "get
+- stuck" in the narrative so that further conversations, prompt executions or
+- commands become futile. This is here referred to as the "Locked-In Problem" and
+- is exemplified with an experimental case report, followed by practical and
+- social concerns that are accompanied with this problem.
+- 37 , NLP for Language Varieties of Italy: Challenges and the Path Forward , Italy is characterized by a one-of-a-kind linguistic diversity landscape in
+- Europe, which implicitly encodes local knowledge, cultural traditions, artistic
+- expression, and history of its speakers. However, over 30 language varieties in
+- Italy are at risk of disappearing within few generations. Language technology
+- has a main role in preserving endangered languages, but it currently struggles
+- with such varieties as they are under-resourced and mostly lack standardized
+- orthography, being mainly used in spoken settings. In this paper, we introduce
+- the linguistic context of Italy and discuss challenges facing the development
+- of NLP technologies for Italy's language varieties. We provide potential
+- directions and advocate for a shift in the paradigm from machine-centric to
+- speaker-centric NLP. Finally, we propose building a local community towards
+- responsible, participatory development of speech and language technologies for
+- languages and dialects of Italy.
+- 38 , NLP-based Automated Compliance Checking of Data Processing Agreements against GDPR , Processing personal data is regulated in Europe by the General Data
+- Protection Regulation (GDPR) through data processing agreements (DPAs).
+- Checking the compliance of DPAs contributes to the compliance verification of
+- software systems as DPAs are an important source of requirements for software
+- development involving the processing of personal data. However, manually
+- checking whether a given DPA complies with GDPR is challenging as it requires
+- significant time and effort for understanding and identifying DPA-relevant
+- compliance requirements in GDPR and then verifying these requirements in the
+- DPA. In this paper, we propose an automated solution to check the compliance of
+- a given DPA against GDPR. In close interaction with legal experts, we first
+- built two artifacts: (i) the "shall" requirements extracted from the GDPR
+- provisions relevant to DPA compliance and (ii) a glossary table defining the
+- legal concepts in the requirements. Then, we developed an automated solution
+- that leverages natural language processing (NLP) technologies to check the
+- compliance of a given DPA against these "shall" requirements. Specifically, our
+- approach automatically generates phrasal-level representations for the textual
+- content of the DPA and compares it against predefined representations of the
+- "shall" requirements. Over a dataset of 30 actual DPAs, the approach correctly
+- finds 618 out of 750 genuine violations while raising 76 false violations, and
+- further correctly identifies 524 satisfied requirements. The approach has thus
+- an average precision of 89.1%, a recall of 82.4%, and an accuracy of 84.6%.
+- Compared to a baseline that relies on off-the-shelf NLP tools, our approach
+- provides an average accuracy gain of ~20 percentage points. The accuracy of our
+- approach can be improved to ~94% with limited manual verification effort.
+- 39 , Automated Identification of Security-Relevant Configuration Settings Using NLP , To secure computer infrastructure, we need to configure all security-relevant
+- settings. We need security experts to identify security-relevant settings, but
+- this process is time-consuming and expensive. Our proposed solution uses
+- state-of-the-art natural language processing to classify settings as
+- security-relevant based on their description. Our evaluation shows that our
+- trained classifiers do not perform well enough to replace the human security
+- experts but can help them classify the settings. By publishing our labeled data
+- sets and the code of our trained model, we want to help security experts
+- analyze configuration settings and enable further research in this area.
+- 40 , Drawing Causal Inferences About Performance Effects in NLP , This article emphasizes that NLP as a science seeks to make inferences about
+- the performance effects that result from applying one method (compared to
+- another method) in the processing of natural language. Yet NLP research in
+- practice usually does not achieve this goal: In NLP research articles,
+- typically only a few models are compared. Each model results from a specific
+- procedural pipeline (here named processing system) that is composed of a
+- specific collection of methods that are used in preprocessing, pretraining,
+- hyperparameter tuning, and training on the target task. To make generalizing
+- inferences about the performance effect that is caused by applying some method
+- A vs. another method B, it is not sufficient to compare a few specific models
+- that are produced by a few specific (probably incomparable) processing systems.
+- Rather, the following procedure would allow drawing inferences about methods'
+- performance effects: (1) A population of processing systems that researchers
+- seek to infer to has to be defined. (2) A random sample of processing systems
+- from this population is drawn. (The drawn processing systems in the sample will
+- vary with regard to the methods they apply along their procedural pipelines and
+- also will vary regarding the compositions of their training and test data sets
+- used for training and evaluation.) (3) Each processing system is applied once
+- with method A and once with method B. (4) Based on the sample of applied
+- processing systems, the expected generalization errors of method A and method B
+- are approximated. (5) The difference between the expected generalization errors
+- of method A and method B is the estimated average treatment effect due to
+- applying method A compared to method B in the population of processing systems.
+- 41 , How Much User Context Do We Need? Privacy by Design in Mental Health NLP Application , Clinical NLP tasks such as mental health assessment from text, must take
+- social constraints into account - the performance maximization must be
+- constrained by the utmost importance of guaranteeing privacy of user data.
+- Consumer protection regulations, such as GDPR, generally handle privacy by
+- restricting data availability, such as requiring to limit user data to 'what is
+- necessary' for a given purpose. In this work, we reason that providing stricter
+- formal privacy guarantees, while increasing the volume of user data in the
+- model, in most cases increases benefit for all parties involved, especially for
+- the user. We demonstrate our arguments on two existing suicide risk assessment
+- datasets of Twitter and Reddit posts. We present the first analysis juxtaposing
+- user history length and differential privacy budgets and elaborate how modeling
+- additional user context enables utility preservation while maintaining
+- acceptable user privacy guarantees.
+- 42 , Which anonymization technique is best for which NLP task? -- It depends. A Systematic Study on Clinical Text Processing , Clinical text processing has gained more and more attention in recent years.
+- The access to sensitive patient data, on the other hand, is still a big
+- challenge, as text cannot be shared without legal hurdles and without removing
+- personal information. There are many techniques to modify or remove patient
+- related information, each with different strengths. This paper investigates the
+- influence of different anonymization techniques on the performance of ML models
+- using multiple datasets corresponding to five different NLP tasks. Several
+- learnings and recommendations are presented. This work confirms that
+- particularly stronger anonymization techniques lead to a significant drop of
+- performance. In addition to that, most of the presented techniques are not
+- secure against a re-identification attack based on similarity search.
+- 43 , Annotated Dataset Creation through General Purpose Language Models for non-English Medical NLP , Obtaining text datasets with semantic annotations is an effortful process,
+- yet crucial for supervised training in natural language processsing (NLP). In
+- general, developing and applying new NLP pipelines in domain-specific contexts
+- for tasks often requires custom designed datasets to address NLP tasks in
+- supervised machine learning fashion. When operating in non-English languages
+- for medical data processing, this exposes several minor and major,
+- interconnected problems such as lack of task-matching datasets as well as
+- task-specific pre-trained models. In our work we suggest to leverage pretrained
+- language models for training data acquisition in order to retrieve sufficiently
+- large datasets for training smaller and more efficient models for use-case
+- specific tasks. To demonstrate the effectiveness of your approach, we create a
+- custom dataset which we use to train a medical NER model for German texts,
+- GPTNERMED, yet our method remains language-independent in principle. Our
+- obtained dataset as well as our pre-trained models are publicly available at:
+- https://github.com/frankkramer-lab/GPTNERMED
+- 44 , Towards making the most of NLP-based device mapping optimization for OpenCL kernels , Nowadays, we are living in an era of extreme device heterogeneity. Despite
+- the high variety of conventional CPU architectures, accelerator devices, such
+- as GPUs and FPGAs, also appear in the foreground exploding the pool of
+- available solutions to execute applications. However, choosing the appropriate
+- device per application needs is an extremely challenging task due to the
+- abstract relationship between hardware and software. Automatic optimization
+- algorithms that are accurate are required to cope with the complexity and
+- variety of current hardware and software. Optimal execution has always relied
+- on time-consuming trial and error approaches. Machine learning (ML) and Natural
+- Language Processing (NLP) has flourished over the last decade with research
+- focusing on deep architectures. In this context, the use of natural language
+- processing techniques to source code in order to conduct autotuning tasks is an
+- emerging field of study. In this paper, we extend the work of Cummins et al.,
+- namely Deeptune, that tackles the problem of optimal device selection (CPU or
+- GPU) for accelerated OpenCL kernels. We identify three major limitations of
+- Deeptune and, based on these, we propose four different DNN models that provide
+- enhanced contextual information of source codes. Experimental results show that
+- our proposed methodology surpasses that of Cummins et al. work, providing up to
+- 4\% improvement in prediction accuracy.
+- 45 , SupervisorBot: NLP-Annotated Real-Time Recommendations of Psychotherapy Treatment Strategies with Deep Reinforcement Learning , We propose a recommendation system that suggests treatment strategies to a
+- therapist during the psychotherapy session in real-time. Our system uses a
+- turn-level rating mechanism that predicts the therapeutic outcome by computing
+- a similarity score between the deep embedding of a scoring inventory, and the
+- current sentence that the patient is speaking. The system automatically
+- transcribes a continuous audio stream and separates it into turns of the
+- patient and of the therapist and perform real-time inference of their
+- therapeutic working alliance. The dialogue pairs along with their computed
+- working alliance as ratings are then fed into a deep reinforcement learning
+- recommendation system where the sessions are treated as users and the topics
+- are treated as items. Other than evaluating the empirical advantages of the
+- core components on an existing dataset of psychotherapy sessions, we
+- demonstrate the effectiveness of this system in a web app.
+- 46 , Conversion of Legal Agreements into Smart Legal Contracts using NLP , A Smart Legal Contract (SLC) is a specialized digital agreement that consists
+- of natural language and computable components. The Accord Project is an
+- open-source SLC framework containing three main modules: Cicero, Concerto, and
+- Ergo. Currently, we need lawyers, programmers, and clients to work together
+- with a great deal of effort to create a useable SLC using the Accord Project.
+- This paper proposes a pipeline to automate the SLC creation process with
+- several NLP models to convert law contracts to the Accord Project's SLC format.
+- We then further describe an interface enabling users to build their SLC with
+- the proposed pipeline.
+- 47 , What Do NLP Researchers Believe? Results of the NLP Community Metasurvey , We present the results of the NLP Community Metasurvey. Run from May to June
+- 2022, the survey elicited opinions on controversial issues, including industry
+- influence in the field, concerns about AGI, and ethics. Our results put
+- concrete numbers to several controversies: For example, respondents are split
+- almost exactly in half on questions about the importance of artificial general
+- intelligence, whether language models understand language, and the necessity of
+- linguistic structure and inductive bias for solving NLP problems. In addition,
+- the survey posed meta-questions, asking respondents to predict the distribution
+- of survey responses. This allows us not only to gain insight on the spectrum of
+- beliefs held by NLP researchers, but also to uncover false sociological beliefs
+- where the community's predictions don't match reality. We find such mismatches
+- on a wide range of issues. Among other results, the community greatly
+- overestimates its own belief in the usefulness of benchmarks and the potential
+- for scaling to solve real-world problems, while underestimating its own belief
+- in the importance of linguistic structure, inductive bias, and
+- interdisciplinary science.
+- 48 , Adverse Childhood Experiences Identification from Clinical Notes with Ontologies and NLP , Adverse Childhood Experiences (ACEs) are defined as a collection of highly
+- stressful, and potentially traumatic, events or circumstances that occur
+- throughout childhood and/or adolescence. They have been shown to be associated
+- with increased risks of mental health diseases or other abnormal behaviours in
+- later lives. However, the identification of ACEs from free-text Electronic
+- Health Records (EHRs) with Natural Language Processing (NLP) is challenging
+- because (a) there is no NLP ready ACE ontologies; (b) there are limited cases
+- available for machine learning, necessitating the data annotation from clinical
+- experts. We are currently developing a tool that would use NLP techniques to
+- assist us in surfacing ACEs from clinical notes. This will enable us further
+- research in identifying evidence of the relationship between ACEs and the
+- subsequent developments of mental illness (e.g., addictions) in large-scale and
+- longitudinal free-text EHRs, which has previously not been possible.
+- 49 , Survey of NLP in Pharmacology: Methodology, Tasks, Resources, Knowledge, and Tools , Natural language processing (NLP) is an area of artificial intelligence that
+- applies information technologies to process the human language, understand it
+- to a certain degree, and use it in various applications. This area has rapidly
+- developed in the last few years and now employs modern variants of deep neural
+- networks to extract relevant patterns from large text corpora. The main
+- objective of this work is to survey the recent use of NLP in the field of
+- pharmacology. As our work shows, NLP is a highly relevant information
+- extraction and processing approach for pharmacology. It has been used
+- extensively, from intelligent searches through thousands of medical documents
+- to finding traces of adversarial drug interactions in social media. We split
+- our coverage into five categories to survey modern NLP methodology, commonly
+- addressed tasks, relevant textual data, knowledge bases, and useful programming
+- libraries. We split each of the five categories into appropriate subcategories,
+- describe their main properties and ideas, and summarize them in a tabular form.
+- The resulting survey presents a comprehensive overview of the area, useful to
+- practitioners and interested observers.
+- 50 , MockingBERT: A Method for Retroactively Adding Resilience to NLP Models , Protecting NLP models against misspellings whether accidental or adversarial
+- has been the object of research interest for the past few years. Existing
+- remediations have typically either compromised accuracy or required full model
+- re-training with each new class of attacks. We propose a novel method of
+- retroactively adding resilience to misspellings to transformer-based NLP
+- models. This robustness can be achieved without the need for re-training of the
+- original NLP model and with only a minimal loss of language understanding
+- performance on inputs without misspellings. Additionally we propose a new
+- efficient approximate method of generating adversarial misspellings, which
+- significantly reduces the cost needed to evaluate a model's resilience to
+- adversarial attacks.
+- 51 , Transformer Vs. MLP-Mixer: Exponential Expressive Gap For NLP Problems , Vision-Transformers are widely used in various vision tasks. Meanwhile, there
+- is another line of works starting with the MLP-mixer trying to achieve similar
+- performance using mlp-based architectures. Interestingly, until now those
+- mlp-based architectures have not been adapted for NLP tasks. Additionally,
+- until now, mlp-based architectures have failed to achieve state-of-the-art
+- performance in vision tasks. In this paper, we analyze the expressive power of
+- mlp-based architectures in modeling dependencies between multiple different
+- inputs simultaneously, and show an exponential gap between the attention and
+- the mlp-based mechanisms. Our results suggest a theoretical explanation for the
+- mlp inability to compete with attention-based mechanisms in NLP problems, they
+- also suggest that the performance gap in vision tasks may be due to the mlp
+- relative weakness in modeling dependencies between multiple different
+- locations, and that combining smart input permutations with mlp architectures
+- may not be enough to close the performance gap alone.
+- 52 , Towards Code Summarization of APIs Using NLP Techniques , Each programming language comes with official documentation to guide
+- developers with APIs, methods and classes. However, in some cases, official
+- documentation is not an efficient way to get the needed information. As a
+- result, developers may consult other sources (e.g., Stack Overflow, GitHub) to
+- learn more about an API, its implementation, usage, and other information that
+- official documentation may not provide. In this research, we propose an
+- automatic approach to generate summaries for APIs and methods by leveraging
+- unofficial documentation using NLP techniques. Our findings demonstrate that
+- the generated summaries are competitive, and can be used as a complementary
+- source for guiding developers in software development and maintenance tasks.
+- 53 , DeepHider: A Covert NLP Watermarking Framework Based on Multi-task Learning , Natural language processing (NLP) technology has shown great commercial value
+- in applications such as sentiment analysis. But NLP models are vulnerable to
+- the threat of pirated redistribution, damaging the economic interests of model
+- owners. Digital watermarking technology is an effective means to protect the
+- intellectual property rights of NLP model. The existing NLP model protection
+- mainly designs watermarking schemes by improving both security and robustness
+- purposes, however, the security and robustness of these schemes have the
+- following problems, respectively: (1) Watermarks are difficult to defend
+- against fraudulent declaration by adversary and are easily detected and blocked
+- from verification by human or anomaly detector during the verification process.
+- (2) The watermarking model cannot meet multiple robustness requirements at the
+- same time. To solve the above problems, this paper proposes a novel
+- watermarking framework for NLP model based on the over-parameterization of
+- depth model and the multi-task learning theory. Specifically, a covert trigger
+- set is established to realize the perception-free verification of the
+- watermarking model, and a novel auxiliary network is designed to improve the
+- robustness and security of the watermarking model. The proposed framework was
+- evaluated on two benchmark datasets and three mainstream NLP models, and the
+- results show that the framework can successfully validate model ownership with
+- 100% validation accuracy and advanced robustness and security without
+- compromising the host model performance.
+- 54 , PerD: Perturbation Sensitivity-based Neural Trojan Detection Framework on NLP Applications , Deep Neural Networks (DNNs) have been shown to be susceptible to Trojan
+- attacks. Neural Trojan is a type of targeted poisoning attack that embeds the
+- backdoor into the victim and is activated by the trigger in the input space.
+- The increasing deployment of DNNs in critical systems and the surge of
+- outsourcing DNN training (which makes Trojan attack easier) makes the detection
+- of Trojan attacks necessary. While Neural Trojan detection has been studied in
+- the image domain, there is a lack of solutions in the NLP domain. In this
+- paper, we propose a model-level Trojan detection framework by analyzing the
+- deviation of the model output when we introduce a specially crafted
+- perturbation to the input. Particularly, we extract the model's responses to
+- perturbed inputs as the `signature' of the model and train a meta-classifier to
+- determine if a model is Trojaned based on its signature. We demonstrate the
+- effectiveness of our proposed method on both a dataset of NLP models we create
+- and a public dataset of Trojaned NLP models from TrojAI. Furthermore, we
+- propose a lightweight variant of our detection method that reduces the
+- detection time while preserving the detection rates.
+- 55 , Institutional Collaboration Recommendation: An expertise-based framework using NLP and Network Analysis , The shift from 'trust-based funding' to 'performance-based funding' is one of
+- the factors that has forced institutions to strive for continuous improvement
+- of performance. Several studies have established the importance of
+- collaboration in enhancing the performance of paired institutions. However,
+- identification of suitable institutions for collaboration is sometimes
+- difficult and therefore institutional collaboration recommendation systems can
+- be vital. Currently, there are no well-developed institutional collaboration
+- recommendation systems. In order to bridge this gap, we design a framework that
+- recognizes thematic strengths and core competencies of institutions, which can
+- in turn be used for collaboration recommendations. The framework, based on NLP
+- and network analysis techniques, is capable of determining the strengths of an
+- institution in different thematic areas within a field and thereby determining
+- the core competency and potential core competency areas of that institution. A
+- major advantage of the system is that it can help to determine and improve the
+- research portfolio of an institution within a field through suitable
+- collaboration, which may lead to the overall improvement of the performance of
+- the institution in that field. The framework is demonstrated by analyzing the
+- performance of 195 Indian institutions in the field of 'Computer Science'. Upon
+- validation using standard metrics for novelty, coverage and diversity of
+- recommendation systems, the framework is found to be of sufficient coverage and
+- capable of tossing novel and diverse recommendations. The article thus presents
+- an institutional collaboration recommendation system which can be used by
+- institutions to identify potential collaborators.
+- 56 , BEIKE NLP at SemEval-2022 Task 4: Prompt-Based Paragraph Classification for Patronizing and Condescending Language Detection , PCL detection task is aimed at identifying and categorizing language that is
+- patronizing or condescending towards vulnerable communities in the general
+- media.Compared to other NLP tasks of paragraph classification, the negative
+- language presented in the PCL detection task is usually more implicit and
+- subtle to be recognized, making the performance of common text-classification
+- approaches disappointed. Targeting the PCL detection problem in SemEval-2022
+- Task 4, in this paper, we give an introduction to our team's solution, which
+- exploits the power of prompt-based learning on paragraph classification. We
+- reformulate the task as an appropriate cloze prompt and use pre-trained Masked
+- Language Models to fill the cloze slot. For the two subtasks, binary
+- classification and multi-label classification, DeBERTa model is adopted and
+- fine-tuned to predict masked label words of task-specific prompts. On the
+- evaluation dataset, for binary classification, our approach achieves an
+- F1-score of 0.6406; for multi-label classification, our approach achieves an
+- macro-F1-score of 0.4689 and ranks first in the leaderboard.
+- 57 , Silo NLP's Participation at WAT2022 , This paper provides the system description of "Silo NLP's" submission to the
+- Workshop on Asian Translation (WAT2022). We have participated in the Indic
+- Multimodal tasks (English->Hindi, English->Malayalam, and English->Bengali
+- Multimodal Translation). For text-only translation, we trained Transformers
+- from scratch and fine-tuned mBART-50 models. For multimodal translation, we
+- used the same mBART architecture and extracted object tags from the images to
+- use as visual features concatenated with the text sequence.
+-   Our submission tops many tasks including English->Hindi multimodal
+- translation (evaluation test), English->Malayalam text-only and multimodal
+- translation (evaluation test), English->Bengali multimodal translation
+- (challenge test), and English->Bengali text-only translation (evaluation test).
+- 58 , Masader Plus: A New Interface for Exploring +500 Arabic NLP Datasets , Masader (Alyafeai et al., 2021) created a metadata structure to be used for
+- cataloguing Arabic NLP datasets. However, developing an easy way to explore
+- such a catalogue is a challenging task. In order to give the optimal experience
+- for users and researchers exploring the catalogue, several design and user
+- experience challenges must be resolved. Furthermore, user interactions with the
+- website may provide an easy approach to improve the catalogue. In this paper,
+- we introduce Masader Plus, a web interface for users to browse Masader. We
+- demonstrate data exploration, filtration, and a simple API that allows users to
+- examine datasets from the backend. Masader Plus can be explored using this link
+- https://arbml.github.io/masader. A video recording explaining the interface can
+- be found here https://www.youtube.com/watch?v=SEtdlSeqchk.
+- 59 , An NLP-Assisted Bayesian Time Series Analysis for Prevalence of Twitter Cyberbullying During the COVID-19 Pandemic , COVID-19 has brought about many changes in social dynamics. Stay-at-home
+- orders and disruptions in school teaching can influence bullying behavior
+- in-person and online, both of which leading to negative outcomes in victims. To
+- study cyberbullying specifically, 1 million tweets containing keywords
+- associated with abuse were collected from the beginning of 2019 to the end of
+- 2021 with the Twitter API search endpoint. A natural language processing model
+- pre-trained on a Twitter corpus generated probabilities for the tweets being
+- offensive and hateful. To overcome limitations of sampling, data was also
+- collected using the count endpoint. The fraction of tweets from a given daily
+- sample marked as abusive is multiplied to the number reported by the count
+- endpoint. Once these adjusted counts are assembled, a Bayesian autoregressive
+- Poisson model allows one to study the mean trend and lag functions of the data
+- and how they vary over time. The results reveal strong weekly and yearly
+- seasonality in hateful speech but with slight differences across years that may
+- be attributed to COVID-19.
+- 60 , NusaCrowd: A Call for Open and Reproducible NLP Research in Indonesian Languages , At the center of the underlying issues that halt Indonesian natural language
+- processing (NLP) research advancement, we find data scarcity. Resources in
+- Indonesian languages, especially the local ones, are extremely scarce and
+- underrepresented. Many Indonesian researchers do not publish their dataset.
+- Furthermore, the few public datasets that we have are scattered across
+- different platforms, thus makes performing reproducible and data-centric
+- research in Indonesian NLP even more arduous. Rising to this challenge, we
+- initiate the first Indonesian NLP crowdsourcing effort, NusaCrowd. NusaCrowd
+- strives to provide the largest datasheets aggregation with standardized data
+- loading for NLP tasks in all Indonesian languages. By enabling open and
+- centralized access to Indonesian NLP resources, we hope NusaCrowd can tackle
+- the data scarcity problem hindering NLP progress in Indonesia and bring NLP
+- practitioners to move towards collaboration.
+- 61 , Towards Automated Classification of Attackers' TTPs by combining NLP with ML Techniques , The increasingly sophisticated and growing number of threat actors along with
+- the sheer speed at which cyber attacks unfold, make timely identification of
+- attacks imperative to an organisations' security. Consequently, persons
+- responsible for security employ a large variety of information sources
+- concerning emerging attacks, attackers' course of actions or indicators of
+- compromise. However, a vast amount of the needed security information is
+- available in unstructured textual form, which complicates the automated and
+- timely extraction of attackers' Tactics, Techniques and Procedures (TTPs). In
+- order to address this problem we systematically evaluate and compare different
+- Natural Language Processing (NLP) and machine learning techniques used for
+- security information extraction in research. Based on our investigations we
+- propose a data processing pipeline that automatically classifies unstructured
+- text according to attackers' tactics and techniques derived from a knowledge
+- base of adversary tactics, techniques and procedures.
+- 62 , Towards Explainability in NLP: Analyzing and Calculating Word Saliency through Word Properties , The wide use of black-box models in natural language processing brings great
+- challenges to the understanding of the decision basis, the trustworthiness of
+- the prediction results, and the improvement of the model performance. The words
+- in text samples have properties that reflect their semantics and contextual
+- information, such as the part of speech, the position, etc. These properties
+- may have certain relationships with the word saliency, which is of great help
+- for studying the explainability of the model predictions. In this paper, we
+- explore the relationships between the word saliency and the word properties.
+- According to the analysis results, we further establish a mapping model,
+- Seq2Saliency, from the words in a text sample and their properties to the
+- saliency values based on the idea of sequence tagging. In addition, we
+- establish a new dataset called PrSalM, which contains each word in the text
+- samples, the word properties, and the word saliency values. The experimental
+- evaluations are conducted to analyze the saliency of words with different
+- properties. The effectiveness of the Seq2Saliency model is verified.
+- 63 , Efficient NLP Inference at the Edge via Elastic Pipelining , Natural Language Processing (NLP) inference is seeing increasing adoption by
+- mobile applications, where on-device inference is desirable for crucially
+- preserving user data privacy and avoiding network roundtrips. Yet, the
+- unprecedented size of an NLP model stresses both latency and memory, the two
+- key resources of a mobile device. To meet a target latency, holding the whole
+- model in memory launches execution as soon as possible but increases one app's
+- memory footprints by several times, limiting its benefits to only a few
+- inferences before being recycled by mobile memory management. On the other
+- hand, loading the model from storage on demand incurs a few seconds long IO,
+- far exceeding the delay range satisfying to a user; pipelining layerwise model
+- loading and execution does not hide IO either, due to the large skewness
+- between IO and computation delays.
+-   To this end, we propose WRX. Built on the key idea of maximizing IO/compute
+- resource utilization on the most important parts of a model, WRX reconciles the
+- latency/memory tension via two novel techniques. First, model sharding. WRX
+- manages model parameters as independently tunable shards and profiles their
+- importance to accuracy. Second, elastic pipeline planning with a preload
+- buffer. WRX instantiates an IO/computation pipeline and uses a small buffer for
+- preload shards to bootstrap execution without stalling in early stages; it
+- judiciously selects, tunes, and assembles shards per their importance for
+- resource-elastic execution, which maximizes inference accuracy.
+-   Atop two commodity SoCs, we build WRX and evaluate it against a wide range of
+- NLP tasks, under a practical range of target latencies, and on both CPU and
+- GPU. We demonstrate that, WRX delivers high accuracies with 1--2 orders of
+- magnitude lower memory, outperforming competitive baselines.
+- 64 , Developing an NLP-based Recommender System for the Ethical, Legal, and Social Implications of Synthetic Biology , Synthetic biology is an emerging field that involves the engineering and
+- re-design of organisms for purposes such as food security, health, and
+- environmental protection. As such, it poses numerous ethical, legal, and social
+- implications (ELSI) for researchers and policy makers. Various efforts to
+- ensure socially responsible synthetic biology are underway. Policy making is
+- one regulatory avenue, and other initiatives have sought to embed social
+- scientists and ethicists on synthetic biology projects. However, given the
+- nascency of synthetic biology, the number of heterogeneous domains it spans,
+- and the open nature of many ethical questions, it has proven challenging to
+- establish widespread concrete policies, and including social scientists and
+- ethicists on synthetic biology teams has met with mixed success.
+-   This text proposes a different approach, asking instead is it possible to
+- develop a well-performing recommender model based upon natural language
+- processing (NLP) to connect synthetic biologists with information on the ELSI
+- of their specific research? This recommender was developed as part of a larger
+- project building a Synthetic Biology Knowledge System (SBKS) to accelerate
+- discovery and exploration of the synthetic biology design space. Our approach
+- aims to distill for synthetic biologists relevant ethical and social scientific
+- information and embed it into synthetic biology research workflows.
+- 65 , Multilingual Persuasion Detection: Video Games as an Invaluable Data Source for NLP , Role-playing games (RPGs) have a considerable amount of text in video game
+- dialogues. Quite often this text is semi-annotated by the game developers. In
+- this paper, we extract a multilingual dataset of persuasive dialogue from
+- several RPGs. We show the viability of this data in building a persuasion
+- detection system using a natural language processing (NLP) model called BERT.
+- We believe that video games have a lot of unused potential as a datasource for
+- a variety of NLP tasks. The code and data described in this paper are available
+- on Zenodo.
+- 66 , Human-Centric Research for NLP: Towards a Definition and Guiding Questions , With Human-Centric Research (HCR) we can steer research activities so that
+- the research outcome is beneficial for human stakeholders, such as end users.
+- But what exactly makes research human-centric? We address this question by
+- providing a working definition and define how a research pipeline can be split
+- into different stages in which human-centric components can be added.
+- Additionally, we discuss existing NLP with HCR components and define a series
+- of guiding questions, which can serve as starting points for researchers
+- interested in exploring human-centric research approaches. We hope that this
+- work would inspire researchers to refine the proposed definition and to pose
+- other questions that might be meaningful for achieving HCR.
+- 67 , The Role of Complex NLP in Transformers for Text Ranking? , Even though term-based methods such as BM25 provide strong baselines in
+- ranking, under certain conditions they are dominated by large pre-trained
+- masked language models (MLMs) such as BERT. To date, the source of their
+- effectiveness remains unclear. Is it their ability to truly understand the
+- meaning through modeling syntactic aspects? We answer this by manipulating the
+- input order and position information in a way that destroys the natural
+- sequence order of query and passage and shows that the model still achieves
+- comparable performance. Overall, our results highlight that syntactic aspects
+- do not play a critical role in the effectiveness of re-ranking with BERT. We
+- point to other mechanisms such as query-passage cross-attention and richer
+- embeddings that capture word meanings based on aggregated context regardless of
+- the word order for being the main attributions for its superior performance.
+- 68 , GERNERMED++: Transfer Learning in German Medical NLP , We present a statistical model for German medical natural language processing
+- trained for named entity recognition (NER) as an open, publicly available
+- model. The work serves as a refined successor to our first GERNERMED model
+- which is substantially outperformed by our work. We demonstrate the
+- effectiveness of combining multiple techniques in order to achieve strong
+- results in entity recognition performance by the means of transfer-learning on
+- pretrained deep language models (LM), word-alignment and neural machine
+- translation. Due to the sparse situation on open, public medical entity
+- recognition models for German texts, this work offers benefits to the German
+- research community on medical NLP as a baseline model. Since our model is based
+- on public English data, its weights are provided without legal restrictions on
+- usage and distribution. The sample code and the statistical model is available
+- at: https://github.com/frankkramer-lab/GERNERMED-pp
+- 69 , The NLP Sandbox: an efficient model-to-data system to enable federated and unbiased evaluation of clinical NLP models , Objective The evaluation of natural language processing (NLP) models for
+- clinical text de-identification relies on the availability of clinical notes,
+- which is often restricted due to privacy concerns. The NLP Sandbox is an
+- approach for alleviating the lack of data and evaluation frameworks for NLP
+- models by adopting a federated, model-to-data approach. This enables unbiased
+- federated model evaluation without the need for sharing sensitive data from
+- multiple institutions. Materials and Methods We leveraged the Synapse
+- collaborative framework, containerization software, and OpenAPI generator to
+- build the NLP Sandbox (nlpsandbox.io). We evaluated two state-of-the-art NLP
+- de-identification focused annotation models, Philter and NeuroNER, using data
+- from three institutions. We further validated model performance using data from
+- an external validation site. Results We demonstrated the usefulness of the NLP
+- Sandbox through de-identification clinical model evaluation. The external
+- developer was able to incorporate their model into the NLP Sandbox template and
+- provide user experience feedback. Discussion We demonstrated the feasibility of
+- using the NLP Sandbox to conduct a multi-site evaluation of clinical text
+- de-identification models without the sharing of data. Standardized model and
+- data schemas enable smooth model transfer and implementation. To generalize the
+- NLP Sandbox, work is required on the part of data owners and model developers
+- to develop suitable and standardized schemas and to adapt their data or model
+- to fit the schemas. Conclusions The NLP Sandbox lowers the barrier to utilizing
+- clinical data for NLP model evaluation and facilitates federated, multi-site,
+- unbiased evaluation of NLP models.
+- 70 , Improving Clinical Efficiency and Reducing Medical Errors through NLP-enabled diagnosis of Health Conditions from Transcription Reports , Misdiagnosis rates are one of the leading causes of medical errors in
+- hospitals, affecting over 12 million adults across the US. To address the high
+- rate of misdiagnosis, this study utilizes 4 NLP-based algorithms to determine
+- the appropriate health condition based on an unstructured transcription report.
+- From the Logistic Regression, Random Forest, LSTM, and CNNLSTM models, the
+- CNN-LSTM model performed the best with an accuracy of 97.89%. We packaged this
+- model into a authenticated web platform for accessible assistance to
+- clinicians. Overall, by standardizing health care diagnosis and structuring
+- transcription reports, our NLP platform drastically improves the clinical
+- efficiency and accuracy of hospitals worldwide.
+- 71 , Robustness of Explanation Methods for NLP Models , Explanation methods have emerged as an important tool to highlight the
+- features responsible for the predictions of neural networks. There is mounting
+- evidence that many explanation methods are rather unreliable and susceptible to
+- malicious manipulations. In this paper, we particularly aim to understand the
+- robustness of explanation methods in the context of text modality. We provide
+- initial insights and results towards devising a successful adversarial attack
+- against text explanations. To our knowledge, this is the first attempt to
+- evaluate the adversarial robustness of an explanation method. Our experiments
+- show the explanation method can be largely disturbed for up to 86% of the
+- tested samples with small changes in the input sentence and its semantics.
+- 72 , KnowDA: All-in-One Knowledge Mixture Model for Data Augmentation in Few-Shot NLP , This paper focuses on text data augmentation for few-shot NLP tasks. The
+- existing data augmentation algorithms either leverage task-independent
+- heuristic rules (e.g., Synonym Replacement) or fine-tune general-purpose
+- pre-trained language models (e.g., GPT2) using a small training set to produce
+- new synthetic data. Consequently, these methods have trivial task-specific
+- knowledge and are limited to yielding low-quality synthetic data for weak
+- baselines in simple tasks. To combat this issue, we propose the Knowledge
+- Mixture Data Augmentation Model (KnowDA): an encoder-decoder LM pretrained on a
+- mixture of diverse NLP tasks using Knowledge Mixture Training (KoMT). KoMT is a
+- training procedure that reformulates input examples from various heterogeneous
+- NLP tasks into a unified text-to-text format and employs denoising objectives
+- in different granularity to learn to generate partial or complete samples. With
+- the aid of KoMT, KnowDA could combine required task-specific knowledge
+- implicitly from the learned mixture of tasks and quickly grasp the inherent
+- synthesis law of the target task through a few given instances. To the best of
+- our knowledge, we are the first attempt to scale the number of tasks to 100+ in
+- multi-task co-training for data augmentation. Extensive experiments show that
+- i) KnowDA successfully improves the performance of Albert and Deberta by a
+- large margin on the FewGLUE benchmark, outperforming previous state-of-the-art
+- data augmentation baselines; ii) KnowDA could also improve the model
+- performance on the few-shot NER tasks, a held-out task type not included in
+- KoMT.
+- 73 , Square One Bias in NLP: Towards a Multi-Dimensional Exploration of the Research Manifold , The prototypical NLP experiment trains a standard architecture on labeled
+- English data and optimizes for accuracy, without accounting for other
+- dimensions such as fairness, interpretability, or computational efficiency. We
+- show through a manual classification of recent NLP research papers that this is
+- indeed the case and refer to it as the square one experimental setup. We
+- observe that NLP research often goes beyond the square one setup, e.g, focusing
+- not only on accuracy, but also on fairness or interpretability, but typically
+- only along a single dimension. Most work targeting multilinguality, for
+- example, considers only accuracy; most work on fairness or interpretability
+- considers only English; and so on. We show this through manual classification
+- of recent NLP research papers and ACL Test-of-Time award recipients. Such
+- one-dimensionality of most research means we are only exploring a fraction of
+- the NLP research search space. We provide historical and recent examples of how
+- the square one bias has led researchers to draw false conclusions or make
+- unwise choices, point to promising yet unexplored directions on the research
+- manifold, and make practical recommendations to enable more multi-dimensional
+- research. We open-source the results of our annotations to enable further
+- analysis at https://github.com/google-research/url-nlp
+- 74 , A Unified Understanding of Deep NLP Models for Text Classification , The rapid development of deep natural language processing (NLP) models for
+- text classification has led to an urgent need for a unified understanding of
+- these models proposed individually. Existing methods cannot meet the need for
+- understanding different models in one framework due to the lack of a unified
+- measure for explaining both low-level (e.g., words) and high-level (e.g.,
+- phrases) features. We have developed a visual analysis tool, DeepNLPVis, to
+- enable a unified understanding of NLP models for text classification. The key
+- idea is a mutual information-based measure, which provides quantitative
+- explanations on how each layer of a model maintains the information of input
+- words in a sample. We model the intra- and inter-word information at each layer
+- measuring the importance of a word to the final prediction as well as the
+- relationships between words, such as the formation of phrases. A multi-level
+- visualization, which consists of a corpus-level, a sample-level, and a
+- word-level visualization, supports the analysis from the overall training set
+- to individual samples. Two case studies on classification tasks and comparison
+- between models demonstrate that DeepNLPVis can help users effectively identify
+- potential problems caused by samples and model architectures and then make
+- informed improvements.
+- 75 , Knowledge Management System with NLP-Assisted Annotations: A Brief Survey and Outlook , Knowledge management systems (KMS) are in high demand for industrial
+- researchers, chemical or research enterprises, or evidence-based decision
+- making. However, existing systems have limitations in categorizing and
+- organizing paper insights or relationships. Traditional databases are usually
+- disjoint with logging systems, which limit its utility in generating concise,
+- collated overviews. In this work, we briefly survey existing approaches of this
+- problem space and propose a unified framework that utilizes relational
+- databases to log hierarchical information to facilitate the research and
+- writing process, or generate useful knowledge from references or insights from
+- connected concepts. Our framework of bidirectional knowledge management system
+- (BKMS) enables novel functionalities encompassing improved hierarchical
+- note-taking, AI-assisted brainstorming, and multi-directional relationships.
+- Potential applications include managing inventories and changes for manufacture
+- or research enterprises, or generating analytic reports with evidence-based
+- decision making.
+- 76 , Modern Distributed Data-Parallel Large-Scale Pre-training Strategies For NLP models , Distributed deep learning is becoming increasingly popular due to the
+- expanding demand for computing resources for deep learning models with a larger
+- amount of parameters. Different from traditional training approaches,
+- data-parallel training allows multiple compute nodes to train large deep
+- learning models simultaneously in order to boost the training efficiency. In
+- this paper, we present and compare six strategies for data-parallel training
+- using PyTorch on the language model GPT-2 with 100M parameters using a
+- qualitative approach. These strategies are Single GPU, Single Parameter Server,
+- Distributed Parameter Server, Horovod, Distributed Parameter Server with Apex
+- mixed-precision strategy, and Horovod with Apex mixed-precision strategy. We
+- also analyze the quantitative experiment results from each strategy. In the
+- end, we draw the conclusion that the Distributed Parameter Server with Apex
+- mixedprecision strategy has the best performance on single node training, while
+- Horovod with Apex is the most robust approach to use when we have single or
+- multiple nodes.
+- 77 , Mediators: Conversational Agents Explaining NLP Model Behavior , The human-centric explainable artificial intelligence (HCXAI) community has
+- raised the need for framing the explanation process as a conversation between
+- human and machine. In this position paper, we establish desiderata for
+- Mediators, text-based conversational agents which are capable of explaining the
+- behavior of neural models interactively using natural language. From the
+- perspective of natural language processing (NLP) research, we engineer a
+- blueprint of such a Mediator for the task of sentiment analysis and assess how
+- far along current research is on the path towards dialogue-based explanations.
+- 78 , Improving the Adversarial Robustness of NLP Models by Information Bottleneck , Existing studies have demonstrated that adversarial examples can be directly
+- attributed to the presence of non-robust features, which are highly predictive,
+- but can be easily manipulated by adversaries to fool NLP models. In this study,
+- we explore the feasibility of capturing task-specific robust features, while
+- eliminating the non-robust ones by using the information bottleneck theory.
+- Through extensive experiments, we show that the models trained with our
+- information bottleneck-based method are able to achieve a significant
+- improvement in robust accuracy, exceeding performances of all the previously
+- reported defense methods while suffering almost no performance drop in clean
+- accuracy on SST-2, AGNEWS and IMDB datasets.
+- 79 , Challenges in Applying Explainability Methods to Improve the Fairness of NLP Models , Motivations for methods in explainable artificial intelligence (XAI) often
+- include detecting, quantifying and mitigating bias, and contributing to making
+- machine learning models fairer. However, exactly how an XAI method can help in
+- combating biases is often left unspecified. In this paper, we briefly review
+- trends in explainability and fairness in NLP research, identify the current
+- practices in which explainability methods are applied to detect and mitigate
+- bias, and investigate the barriers preventing XAI methods from being used more
+- widely in tackling fairness issues.
+- 80 , Order-sensitive Shapley Values for Evaluating Conceptual Soundness of NLP Models , Previous works show that deep NLP models are not always conceptually sound:
+- they do not always learn the correct linguistic concepts. Specifically, they
+- can be insensitive to word order. In order to systematically evaluate models
+- for their conceptual soundness with respect to word order, we introduce a new
+- explanation method for sequential data: Order-sensitive Shapley Values (OSV).
+- We conduct an extensive empirical evaluation to validate the method and surface
+- how well various deep NLP models learn word order. Using synthetic data, we
+- first show that OSV is more faithful in explaining model behavior than
+- gradient-based methods. Second, applying to the HANS dataset, we discover that
+- the BERT-based NLI model uses only the word occurrences without word orders.
+- Although simple data augmentation improves accuracy on HANS, OSV shows that the
+- augmented model does not fundamentally improve the model's learning of order.
+- Third, we discover that not all sentiment analysis models learn negation
+- properly: some fail to capture the correct syntax of the negation construct.
+- Finally, we show that pretrained language models such as BERT may rely on the
+- absolute positions of subject words to learn long-range Subject-Verb Agreement.
+- With each NLP task, we also demonstrate how OSV can be leveraged to generate
+- adversarial examples.
+- 81 , Why are NLP Models Fumbling at Elementary Math? A Survey of Deep Learning based Word Problem Solvers , From the latter half of the last decade, there has been a growing interest in
+- developing algorithms for automatically solving mathematical word problems
+- (MWP). It is a challenging and unique task that demands blending surface level
+- text pattern recognition with mathematical reasoning. In spite of extensive
+- research, we are still miles away from building robust representations of
+- elementary math word problems and effective solutions for the general task. In
+- this paper, we critically examine the various models that have been developed
+- for solving word problems, their pros and cons and the challenges ahead. In the
+- last two years, a lot of deep learning models have recorded competing results
+- on benchmark datasets, making a critical and conceptual analysis of literature
+- highly useful at this juncture. We take a step back and analyse why, in spite
+- of this abundance in scholarly interest, the predominantly used experiment and
+- dataset designs continue to be a stumbling block. From the vantage point of
+- having analyzed the literature closely, we also endeavour to provide a road-map
+- for future math word problem research.
+- 82 , CEBaB: Estimating the Causal Effects of Real-World Concepts on NLP Model Behavior , The increasing size and complexity of modern ML systems has improved their
+- predictive capabilities but made their behavior harder to explain. Many
+- techniques for model explanation have been developed in response, but we lack
+- clear criteria for assessing these techniques. In this paper, we cast model
+- explanation as the causal inference problem of estimating causal effects of
+- real-world concepts on the output behavior of ML models given actual input
+- data. We introduce CEBaB, a new benchmark dataset for assessing concept-based
+- explanation methods in Natural Language Processing (NLP). CEBaB consists of
+- short restaurant reviews with human-generated counterfactual reviews in which
+- an aspect (food, noise, ambiance, service) of the dining experience was
+- modified. Original and counterfactual reviews are annotated with
+- multiply-validated sentiment ratings at the aspect-level and review-level. The
+- rich structure of CEBaB allows us to go beyond input features to study the
+- effects of abstract, real-world concepts on model behavior. We use CEBaB to
+- compare the quality of a range of concept-based explanation methods covering
+- different assumptions and conceptions of the problem, and we seek to establish
+- natural metrics for comparative assessments of these methods.
+- 83 , Evaluating Inclusivity, Equity, and Accessibility of NLP Technology: A Case Study for Indian Languages , In order for NLP technology to be widely applicable and useful, it needs to
+- be inclusive of users across the world's languages, equitable, i.e., not unduly
+- biased towards any particular language, and accessible to users, particularly
+- in low-resource settings where compute constraints are common. In this paper,
+- we propose an evaluation paradigm that assesses NLP technologies across all
+- three dimensions, hence quantifying the diversity of users they can serve.
+- While inclusion and accessibility have received attention in recent literature,
+- equity is currently unexplored. We propose to address this gap using the Gini
+- coefficient, a well-established metric used for estimating societal wealth
+- inequality. Using our paradigm, we highlight the distressed state of diversity
+- of current technologies for Indian (IN) languages, motivated by their
+- linguistic diversity and large, varied speaker population. To improve upon
+- these metrics, we demonstrate the importance of region-specific choices in
+- model building and dataset creation and also propose a novel approach to
+- optimal resource allocation during fine-tuning. Finally, we discuss steps that
+- must be taken to mitigate these biases and call upon the community to
+- incorporate our evaluation paradigm when building linguistically diverse
+- technologies.
+- 84 , Perturbation Augmentation for Fairer NLP , Unwanted and often harmful social biases are becoming ever more salient in
+- NLP research, affecting both models and datasets. In this work, we ask whether
+- training on demographically perturbed data leads to fairer language models. We
+- collect a large dataset of human annotated text perturbations and train a
+- neural perturbation model, which we show outperforms heuristic alternatives. We
+- find that (i) language models (LMs) pre-trained on demographically perturbed
+- corpora are typically more fair, and (ii) LMs finetuned on perturbed GLUE
+- datasets exhibit less demographic bias on downstream tasks, and (iii) fairness
+- improvements do not come at the expense of performance on downstream tasks.
+- Lastly, we discuss outstanding questions about how best to evaluate the
+- (un)fairness of large language models. We hope that this exploration of neural
+- demographic perturbation will help drive more improvement towards fairer NLP.
+- 85 , ER-TEST: Evaluating Explanation Regularization Methods for NLP Models , Neural language models' (NLMs') reasoning processes are notoriously hard to
+- explain. Recently, there has been much progress in automatically generating
+- machine rationales of NLM behavior, but less in utilizing the rationales to
+- improve NLM behavior. For the latter, explanation regularization (ER) aims to
+- improve NLM generalization by pushing the machine rationales to align with
+- human rationales. Whereas prior works primarily evaluate such ER models via
+- in-distribution (ID) generalization, ER's impact on out-of-distribution (OOD)
+- is largely underexplored. Plus, little is understood about how ER model
+- performance is affected by the choice of ER criteria or by the number/choice of
+- training instances with human rationales. In light of this, we propose ER-TEST,
+- a protocol for evaluating ER models' OOD generalization along three dimensions:
+- (1) unseen datasets, (2) contrast set tests, and (3) functional tests. Using
+- ER-TEST, we study three key questions: (A) Which ER criteria are most effective
+- for the given OOD setting? (B) How is ER affected by the number/choice of
+- training instances with human rationales? (C) Is ER effective with distantly
+- supervised human rationales? ER-TEST enables comprehensive analysis of these
+- questions by considering a diverse range of tasks and datasets. Through
+- ER-TEST, we show that ER has little impact on ID performance, but can yield
+- large gains on OOD performance w.r.t. (1)-(3). Also, we find that the best ER
+- criterion is task-dependent, while ER can improve OOD performance even with
+- limited and distantly-supervised human rationales.
+- 86 , Memorization in NLP Fine-tuning Methods , Large language models are shown to present privacy risks through memorization
+- of training data, and several recent works have studied such risks for the
+- pre-training phase. Little attention, however, has been given to the
+- fine-tuning phase and it is not well understood how different fine-tuning
+- methods (such as fine-tuning the full model, the model head, and adapter)
+- compare in terms of memorization risk. This presents increasing concern as the
+- "pre-train and fine-tune" paradigm proliferates. In this paper, we empirically
+- study memorization of fine-tuning methods using membership inference and
+- extraction attacks, and show that their susceptibility to attacks is very
+- different. We observe that fine-tuning the head of the model has the highest
+- susceptibility to attacks, whereas fine-tuning smaller adapters appears to be
+- less vulnerable to known extraction attacks.
+- 87 , Toward Understanding Bias Correlations for Mitigation in NLP , Natural Language Processing (NLP) models have been found discriminative
+- against groups of different social identities such as gender and race. With the
+- negative consequences of these undesired biases, researchers have responded
+- with unprecedented effort and proposed promising approaches for bias
+- mitigation. In spite of considerable practical importance, current algorithmic
+- fairness literature lacks an in-depth understanding of the relations between
+- different forms of biases. Social bias is complex by nature. Numerous studies
+- in social psychology identify the "generalized prejudice", i.e., generalized
+- devaluing sentiments across different groups. For example, people who devalue
+- ethnic minorities are also likely to devalue women and gays. Therefore, this
+- work aims to provide a first systematic study toward understanding bias
+- correlations in mitigation. In particular, we examine bias mitigation in two
+- common NLP tasks -- toxicity detection and word embeddings -- on three social
+- identities, i.e., race, gender, and religion. Our findings suggest that biases
+- are correlated and present scenarios in which independent debiasing approaches
+- dominant in current literature may be insufficient. We further investigate
+- whether jointly mitigating correlated biases is more desired than independent
+- and individual debiasing. Lastly, we shed light on the inherent issue of
+- debiasing-accuracy trade-off in bias mitigation. This study serves to motivate
+- future research on joint bias mitigation that accounts for correlated biases.
+- 88 , A Fine-grained Interpretability Evaluation Benchmark for Neural NLP , While there is increasing concern about the interpretability of neural
+- models, the evaluation of interpretability remains an open problem, due to the
+- lack of proper evaluation datasets and metrics. In this paper, we present a
+- novel benchmark to evaluate the interpretability of both neural models and
+- saliency methods. This benchmark covers three representative NLP tasks:
+- sentiment analysis, textual similarity and reading comprehension, each provided
+- with both English and Chinese annotated data. In order to precisely evaluate
+- the interpretability, we provide token-level rationales that are carefully
+- annotated to be sufficient, compact and comprehensive. We also design a new
+- metric, i.e., the consistency between the rationales before and after
+- perturbations, to uniformly evaluate the interpretability on different types of
+- tasks. Based on this benchmark, we conduct experiments on three typical models
+- with three saliency methods, and unveil their strengths and weakness in terms
+- of interpretability. We will release this benchmark
+- https://www.luge.ai/#/luge/task/taskDetail?taskId=15 and hope it can facilitate
+- the research in building trustworthy systems.
+- 89 , Down and Across: Introducing Crossword-Solving as a New NLP Benchmark , Solving crossword puzzles requires diverse reasoning capabilities, access to
+- a vast amount of knowledge about language and the world, and the ability to
+- satisfy the constraints imposed by the structure of the puzzle. In this work,
+- we introduce solving crossword puzzles as a new natural language understanding
+- task. We release the specification of a corpus of crossword puzzles collected
+- from the New York Times daily crossword spanning 25 years and comprised of a
+- total of around nine thousand puzzles. These puzzles include a diverse set of
+- clues: historic, factual, word meaning, synonyms/antonyms, fill-in-the-blank,
+- abbreviations, prefixes/suffixes, wordplay, and cross-lingual, as well as clues
+- that depend on the answers to other clues. We separately release the
+- clue-answer pairs from these puzzles as an open-domain question answering
+- dataset containing over half a million unique clue-answer pairs. For the
+- question answering task, our baselines include several sequence-to-sequence and
+- retrieval-based generative models. We also introduce a non-parametric
+- constraint satisfaction baseline for solving the entire crossword puzzle.
+- Finally, we propose an evaluation framework which consists of several
+- complementary performance metrics.
+- 90 , Why GANs are overkill for NLP , This work offers a novel theoretical perspective on why, despite numerous
+- attempts, adversarial approaches to generative modeling (e.g., GANs) have not
+- been as popular for certain generation tasks, particularly sequential tasks
+- such as Natural Language Generation, as they have in others, such as Computer
+- Vision. In particular, on sequential data such as text, maximum-likelihood
+- approaches are significantly more utilized than GANs. We show that, while it
+- may seem that maximizing likelihood is inherently different than minimizing
+- distinguishability, this distinction is largely artificial and only holds for
+- limited models. We argue that minimizing KL-divergence (i.e., maximizing
+- likelihood) is a more efficient approach to effectively minimizing the same
+- distinguishability criteria that adversarial models seek to optimize.
+- Reductions show that minimizing distinguishability can be seen as simply
+- boosting likelihood for certain families of models including n-gram models and
+- neural networks with a softmax output layer. To achieve a full polynomial-time
+- reduction, a novel next-token distinguishability model is considered.
+- 91 , The Use of NLP-Based Text Representation Techniques to Support Requirement Engineering Tasks: A Systematic Mapping Review , Natural Language Processing (NLP) is widely used to support the automation of
+- different Requirements Engineering (RE) tasks. Most of the proposed approaches
+- start with various NLP steps that analyze requirements statements, extract
+- their linguistic information, and convert them to easy-to-process
+- representations, such as lists of features or embedding-based vector
+- representations. These NLP-based representations are usually used at a later
+- stage as inputs for machine learning techniques or rule-based methods. Thus,
+- requirements representations play a major role in determining the accuracy of
+- different approaches. In this paper, we conducted a survey in the form of a
+- systematic literature mapping (classification) to find out (1) what are the
+- representations used in RE tasks literature, (2) what is the main focus of
+- these works, (3) what are the main research directions in this domain, and (4)
+- what are the gaps and potential future directions. After compiling an initial
+- pool of 2,227 papers, and applying a set of inclusion/exclusion criteria, we
+- obtained a final pool containing 104 relevant papers. Our survey shows that the
+- research direction has changed from the use of lexical and syntactic features
+- to the use of advanced embedding techniques, especially in the last two years.
+- Using advanced embedding representations has proved its effectiveness in most
+- RE tasks (such as requirement analysis, extracting requirements from reviews
+- and forums, and semantic-level quality tasks). However, representations that
+- are based on lexical and syntactic features are still more appropriate for
+- other RE tasks (such as modeling and syntax-level quality tasks) since they
+- provide the required information for the rules and regular expressions used
+- when handling these tasks. In addition, we identify four gaps in the existing
+- literature, why they matter, and how future research can begin to address them.
+- 92 , IRB-NLP at SemEval-2022 Task 1: Exploring the Relationship Between Words and Their Semantic Representations , What is the relation between a word and its description, or a word and its
+- embedding? Both descriptions and embeddings are semantic representations of
+- words. But, what information from the original word remains in these
+- representations? Or more importantly, which information about a word do these
+- two representations share? Definition Modeling and Reverse Dictionary are two
+- opposite learning tasks that address these questions. The goal of the
+- Definition Modeling task is to investigate the power of information laying
+- inside a word embedding to express the meaning of the word in a humanly
+- understandable way -- as a dictionary definition. Conversely, the Reverse
+- Dictionary task explores the ability to predict word embeddings directly from
+- its definition. In this paper, by tackling these two tasks, we are exploring
+- the relationship between words and their semantic representations. We present
+- our findings based on the descriptive, exploratory, and predictive data
+- analysis conducted on the CODWOE dataset. We give a detailed overview of the
+- systems that we designed for Definition Modeling and Reverse Dictionary tasks,
+- and that achieved top scores on SemEval-2022 CODWOE challenge in several
+- subtasks. We hope that our experimental results concerning the predictive
+- models and the data analyses we provide will prove useful in future
+- explorations of word representations and their relationships.
+- 93 , AEON: A Method for Automatic Evaluation of NLP Test Cases , Due to the labor-intensive nature of manual test oracle construction, various
+- automated testing techniques have been proposed to enhance the reliability of
+- Natural Language Processing (NLP) software. In theory, these techniques mutate
+- an existing test case (e.g., a sentence with its label) and assume the
+- generated one preserves an equivalent or similar semantic meaning and thus, the
+- same label. However, in practice, many of the generated test cases fail to
+- preserve similar semantic meaning and are unnatural (e.g., grammar errors),
+- which leads to a high false alarm rate and unnatural test cases. Our evaluation
+- study finds that 44% of the test cases generated by the state-of-the-art (SOTA)
+- approaches are false alarms. These test cases require extensive manual checking
+- effort, and instead of improving NLP software, they can even degrade NLP
+- software when utilized in model training. To address this problem, we propose
+- AEON for Automatic Evaluation Of NLP test cases. For each generated test case,
+- it outputs scores based on semantic similarity and language naturalness. We
+- employ AEON to evaluate test cases generated by four popular testing techniques
+- on five datasets across three typical NLP tasks. The results show that AEON
+- aligns the best with human judgment. In particular, AEON achieves the best
+- average precision in detecting semantic inconsistent test cases, outperforming
+- the best baseline metric by 10%. In addition, AEON also has the highest average
+- precision of finding unnatural test cases, surpassing the baselines by more
+- than 15%. Moreover, model training with test cases prioritized by AEON leads to
+- models that are more accurate and robust, demonstrating AEON's potential in
+- improving NLP software.
+- 94 , Fair NLP Models with Differentially Private Text Encoders , Encoded text representations often capture sensitive attributes about
+- individuals (e.g., race or gender), which raise privacy concerns and can make
+- downstream models unfair to certain groups. In this work, we propose FEDERATE,
+- an approach that combines ideas from differential privacy and adversarial
+- training to learn private text representations which also induces fairer
+- models. We empirically evaluate the trade-off between the privacy of the
+- representations and the fairness and accuracy of the downstream model on four
+- NLP datasets. Our results show that FEDERATE consistently improves upon
+- previous methods, and thus suggest that privacy and fairness can positively
+- reinforce each other.
+- 95 , Towards Climate Awareness in NLP Research , The climate impact of AI, and NLP research in particular, has become a
+- serious issue given the enormous amount of energy that is increasingly being
+- used for training and running computational models. Consequently, increasing
+- focus is placed on efficient NLP. However, this important initiative lacks
+- simple guidelines that would allow for systematic climate reporting of NLP
+- research. We argue that this deficiency is one of the reasons why very few
+- publications in NLP report key figures that would allow a more thorough
+- examination of environmental impact. As a remedy, we propose a climate
+- performance model card with the primary purpose of being practically usable
+- with only limited information about experiments and the underlying computer
+- hardware. We describe why this step is essential to increase awareness about
+- the environmental impact of NLP research and, thereby, paving the way for more
+- thorough discussions.
+- 96 , White-box Testing of NLP models with Mask Neuron Coverage , Recent literature has seen growing interest in using black-box strategies
+- like CheckList for testing the behavior of NLP models. Research on white-box
+- testing has developed a number of methods for evaluating how thoroughly the
+- internal behavior of deep models is tested, but they are not applicable to NLP
+- models. We propose a set of white-box testing methods that are customized for
+- transformer-based NLP models. These include Mask Neuron Coverage (MNCOVER) that
+- measures how thoroughly the attention layers in models are exercised during
+- testing. We show that MNCOVER can refine testing suites generated by CheckList
+- by substantially reduce them in size, for more than 60\% on average, while
+- retaining failing tests -- thereby concentrating the fault detection power of
+- the test suite. Further we show how MNCOVER can be used to guide CheckList
+- input generation, evaluate alternative NLP testing methods, and drive data
+- augmentation to improve accuracy.
+- 97 , Foundations for NLP-assisted formative assessment feedback for short-answer tasks in large-enrollment classes , Research suggests "write-to-learn" tasks improve learning outcomes, yet
+- constructed-response methods of formative assessment become unwieldy with large
+- class sizes. This study evaluates natural language processing algorithms to
+- assist this aim. Six short-answer tasks completed by 1,935 students were scored
+- by several human raters, using a detailed rubric, and an algorithm. Results
+- indicate substantial inter-rater agreement using quadratic weighted kappa for
+- rater pairs (each QWK > 0.74) and group consensus (Fleiss Kappa = 0.68).
+- Additionally, intra-rater agreement was estimated for one rater who had scored
+- 178 responses seven years prior (QWK = 0.89). With compelling rater agreement,
+- the study then pilots cluster analysis of response text toward enabling
+- instructors to ascribe meaning to clusters as a means for scalable formative
+- assessment.
+- 98 , Theories of "Gender" in NLP Bias Research , The rise of concern around Natural Language Processing (NLP) technologies
+- containing and perpetuating social biases has led to a rich and rapidly growing
+- area of research. Gender bias is one of the central biases being analyzed, but
+- to date there is no comprehensive analysis of how "gender" is theorized in the
+- field. We survey nearly 200 articles concerning gender bias in NLP to discover
+- how the field conceptualizes gender both explicitly (e.g. through definitions
+- of terms) and implicitly (e.g. through how gender is operationalized in
+- practice). In order to get a better idea of emerging trajectories of thought,
+- we split these articles into two sections by time.
+-   We find that the majority of the articles do not make their theorization of
+- gender explicit, even if they clearly define "bias." Almost none use a model of
+- gender that is intersectional or inclusive of nonbinary genders; and many
+- conflate sex characteristics, social gender, and linguistic gender in ways that
+- disregard the existence and experience of trans, nonbinary, and intersex
+- people. There is an increase between the two time-sections in statements
+- acknowledging that gender is a complicated reality, however, very few articles
+- manage to put this acknowledgment into practice. In addition to analyzing these
+- findings, we provide specific recommendations to facilitate interdisciplinary
+- work, and to incorporate theory and methodology from Gender Studies. Our hope
+- is that this will produce more inclusive gender bias research in NLP.
+- 99 , Reproducibility Beyond the Research Community: Experience from NLP Beginners , As NLP research attracts public attention and excitement, it becomes
+- increasingly important for it to be accessible to a broad audience. As the
+- research community works to democratize NLP, it remains unclear whether
+- beginners to the field can easily apply the latest developments. To understand
+- their needs, we conducted a study with 93 students in an introductory NLP
+- course, where students reproduced results of recent NLP papers. Surprisingly,
+- our results suggest that their technical skill (i.e., programming experience)
+- has limited impact on their effort spent completing the exercise. Instead, we
+- find accessibility efforts by research authors to be key to a successful
+- experience, including thorough documentation and easy access to required models
+- and datasets.
+- 100 , Neural Language Taskonomy: Which NLP Tasks are the most Predictive of fMRI Brain Activity? , Several popular Transformer based language models have been found to be
+- successful for text-driven brain encoding. However, existing literature
+- leverages only pretrained text Transformer models and has not explored the
+- efficacy of task-specific learned Transformer representations. In this work, we
+- explore transfer learning from representations learned for ten popular natural
+- language processing tasks (two syntactic and eight semantic) for predicting
+- brain responses from two diverse datasets: Pereira (subjects reading sentences
+- from paragraphs) and Narratives (subjects listening to the spoken stories).
+- Encoding models based on task features are used to predict activity in
+- different regions across the whole brain. Features from coreference resolution,
+- NER, and shallow syntax parsing explain greater variance for the reading
+- activity. On the other hand, for the listening activity, tasks such as
+- paraphrase generation, summarization, and natural language inference show
+- better encoding performance. Experiments across all 10 task representations
+- provide the following cognitive insights: (i) language left hemisphere has
+- higher predictive brain activity versus language right hemisphere, (ii)
+- posterior medial cortex, temporo-parieto-occipital junction, dorsal frontal
+- lobe have higher correlation versus early auditory and auditory association
+- cortex, (iii) syntactic and semantic tasks display a good predictive
+- performance across brain regions for reading and listening stimuli resp.
+- 
