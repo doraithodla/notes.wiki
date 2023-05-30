@@ -1,6 +1,6 @@
-- Towards Robust Numerical Question Answering: Diagnosing Numerical Capabilities of NLP Systems, Numerical Question Answering is the task of answering questions that require. numerical capabilities. Previous works introduce general adversarial attacks to.Numerical Question Answering, while not systematically exploring numerical capabilities specific to the topic. In this paper, we propose to conduct
-- numerical capability diagnosis on a series of Numerical Question Answering
-- systems and datasets. A series of numerical capabilities are highlighted, and
+- Towards Robust Numerical Question Answering: Diagnosing Numerical Capabilities of NLP Systems, Numerical Question Answering is the task of answering questions that require. numerical capabilities. Previous works introduce general adversarial attacks to.Numerical Question Answering, while not systematically exploring numerical capabilities specific to the topic. In this paper, we propose to conduct numerical capability diagnosis on a series of Numerical 
+
+Question Answering systems and datasets. A series of numerical capabilities are highlighted, and
 - corresponding dataset perturbations are designed. Empirical results indicate
 - that existing systems are severely challenged by these perturbations. E.g.,
 - Graph2Tree experienced a 53.83% absolute accuracy drop against the ``Extra''
@@ -26,13 +26,12 @@
 - in improving the financial literacy of individual investors and improving the
 - supports for impact investment.
 
-- 3 , NLP Inspired Training Mechanics For Modeling Transient Dynamics , In recent years, Machine learning (ML) techniques developed for Natural
-- Language Processing (NLP) have permeated into developing better computer vision
-- algorithms. In this work, we use such NLP-inspired techniques to improve the
+- 3 , NLP Inspired Training Mechanics For Modeling Transient Dynamics , In recent years, Machine learning (ML) techniques developed for Natural Language Processing (NLP) have permeated into developing better computer vision algorithms. In this work, we use such NLP-inspired techniques to improve the
 - accuracy, robustness and generalizability of ML models for simulating transient
 - dynamics. We introduce teacher forcing and curriculum learning based training
 - mechanics to model vortical flows and show an enhancement in accuracy for ML
 - models, such as FNO and UNet by more than 50%.
+
 - 4 , User or Labor: An Interaction Framework for Human-Machine Relationships in NLP , The bridging research between Human-Computer Interaction and Natural Language
 - Processing is developing quickly these years. However, there is still a lack of
 - formative guidelines to understand the human-machine interaction in the NLP
@@ -64,6 +63,7 @@
 - its explanations align with the user feedback. The new model can then be easily
 - deployed into real-world applications via Hugging Face. Using XMD, we can
 - improve the model's OOD performance on text classification tasks by up to 18%.
+
 - 6 , Actionable Phrase Detection using NLP , Actionable sentences are terms that, in the most basic sense, imply the
 - necessity of taking a specific action. In Linguistic terms, they are steps to
 - achieve an operation, often through the usage of action verbs. For example, the
@@ -122,6 +122,7 @@
 - metrics across locations is still on an increasing trend since the early 2000s.
 - We release our code and dataset here:
 - https://github.com/iamjanvijay/acl-cite-net
+
 - 9 , Enhancing Product Safety in E-Commerce with NLP , Ensuring safety of the products offered to the customers is of paramount
 - importance to any e- commerce platform. Despite stringent quality and safety
 - checking of products listed on these platforms, occasionally customers might
@@ -137,6 +138,7 @@
 - evaluation. Finally, we present detailed ablation studies to show a
 - comprehensive comparison between different classification techniques. We
 - conclude the work with how this NLP model was deployed.
+
 - 10 , Missing Counter-Evidence Renders NLP Fact-Checking Unrealistic for Misinformation , Misinformation emerges in times of uncertainty when credible information is
 - limited. This is challenging for NLP-based fact-checking as it relies on
 - counter-evidence, which may not yet be available. Despite increasing interest
@@ -170,6 +172,7 @@
 - that some concepts in the higher layers acquire polarity towards the output
 - class, and iv) that these concepts can be used for generating adversarial
 - triggers.
+
 - 12 , Bootstrapping NLP tools across low-resourced African languages: an overview and prospects , Computing and Internet access are substantially growing markets in Southern
 - Africa, which brings with it increasing demands for local content and tools in
 - indigenous African languages. Since most of those languages are low-resourced,
@@ -231,6 +234,7 @@
 - value, indicating that the research paradigm in SoadNLP may start from our new
 - benchmark. All the code and data of Advbench can be obtained at
 - \url{https://github.com/thunlp/Advbench}.
+
 - 16 , Some Languages are More Equal than Others: Probing Deeper into the Linguistic Disparity in the NLP World , Linguistic disparity in the NLP world is a problem that has been widely
 - acknowledged recently. However, different facets of this problem, or the
 - reasons behind this disparity are seldom discussed within the NLP community.
@@ -261,6 +265,7 @@
 - manual efforts in creating the test suites. The code and data for TestAug can
 - be found at our project website (https://guanqun-yang.github.io/testaug/) and
 - GitHub (https://github.com/guanqun-yang/testaug).
+
 - 18 , One Graph to Rule them All: Using NLP and Graph Neural Networks to analyse Tolkien's Legendarium , Natural Language Processing and Machine Learning have considerably advanced
 - Computational Literary Studies. Similarly, the construction of co-occurrence
 - networks of literary characters, and their analysis using methods from social
@@ -294,6 +299,7 @@
 - datasets and a hierarchy of tasks ranging from NLI to Summarization, ensuring
 - that our parameters are generic and are not overfitted towards a specific task
 - or dataset. We also develop certain parameters in this process.
+
 - 20 , "John is 50 years old, can his son be 65?" Evaluating NLP Models' Understanding of Feasibility , In current NLP research, large-scale language models and their abilities are
 - widely being discussed. Some recent works have also found notable failures of
 - these models. Often these failure examples involve complex reasoning abilities.
@@ -310,6 +316,7 @@
 - overall performance still remains low. These results make one wonder how much
 - commonsense knowledge about action feasibility is encoded in GPT-3 and how well
 - the model can reason about it.
+
 - 21 , Dim-Krum: Backdoor-Resistant Federated Learning for NLP with Dimension-wise Krum-Based Aggregation , Despite the potential of federated learning, it is known to be vulnerable to
 - backdoor attacks. Many robust federated aggregation methods are proposed to
 - reduce the potential backdoor risk. However, they are mainly validated in the
@@ -342,6 +349,7 @@
 - may or may not yield higher robustness; attaining such an understanding
 - requires case-by-case analysis of why models are not robust on a particular
 - ID-OOD setting and how modeling techniques affect model capabilities.
+
 - 23 , Back to the Future: On Potential Histories in NLP , Machine learning and NLP require the construction of datasets to train and
 - fine-tune models. In this context, previous work has demonstrated the
 - sensitivity of these data sets. For instance, potential societal biases in this
@@ -410,6 +418,7 @@
 - sort the level of priority. Finally, a customized notification will be
 - delivered to the users where they acknowledge the upcoming event. So, the
 - chances of missing the event are less or can be planned.
+
 - 27 , FairGer: Using NLP to Measure Support for Women and Migrants in 155 Years of German Parliamentary Debates , We measure support with women and migrants in German political debates over
 - the last 155 years. To do so, we (1) provide a gold standard of 1205 text
 - snippets in context, annotated for support with our target groups, (2) train a
