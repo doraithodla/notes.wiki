@@ -1,4 +1,5 @@
 - [[Open API - Language Models are few shot learners]]
+- [[NLP Papers]]
 - Another topic due to Career Assistant Project is
 [Z-BERT-A: a zero-shot pipeline for unknown intent detection](https://arxiv.org/abs/2208.07084)
 [Question Answering over Docs](https://python.langchain.com/en/latest/use_cases/question_answering.html)
