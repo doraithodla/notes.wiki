@@ -1,6 +1,5 @@
-May 28th
-- [[Dopamine Detox]]
--
+- May 28th: - [[Dopamine Detox]]
+- May 29th: - [[Misc]]
 
 May 27th
 - Started listening to [[Liver Health]] Podcasts
