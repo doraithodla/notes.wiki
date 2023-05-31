@@ -1,3 +1,4 @@
+- [[Annotations]]
 - [[How to train a small model]]
 - Finished reading using [[Copilot]] a link from Search Assistant
 - [[Open API - Language Models are few shot learners]]
