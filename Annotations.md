@@ -1,0 +1,3 @@
+- Document classification, Entity Annotation and [[Relationship Annotation]].
+- Datasets, tags, class, schema
+- pre-annotations with dictionaries
