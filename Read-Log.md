@@ -1,3 +1,4 @@
+- Finished reading using [[OpenAI Codex]] a link from Search Assistant
 - [[Open API - Language Models are few shot learners]]
 - [[NLP Papers]]
 - Another topic due to Career Assistant Project is
