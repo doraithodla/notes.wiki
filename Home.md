@@ -1,4 +1,4 @@
-- [[Musings]]
+- [[Thoughts and Conversations]]
 - [[Think Log]]
 - [[Read Log]]
 - [[Write Log]]
