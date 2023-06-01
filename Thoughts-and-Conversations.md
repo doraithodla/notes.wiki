@@ -1,3 +1,9 @@
+- Jun 1: More chapters in Dopamine Detox
+- Jun 1: Conversations with Annie
+- June 1: Ashish asked me to take a look at the projects in data camp
+- June 1: Switching to MicroApps (perhaps the book)
+
+May
 - May 28th: - [[Dopamine Detox]]
 - May 29th: - [[Misc]]
 
