@@ -1,5 +1,6 @@
 
 - Jun 1: Classification of websites (based on the content) as business, personal, non-profit, gov, 
+- Jun 1: SEO keywords for a website
 
 - May 20: [[Sketch Markup Notes]]
 - May 14: [[Code Sample for each use case/application/algorithm of Supervised and Unsupervised Learning]]
