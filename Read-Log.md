@@ -1,4 +1,5 @@
-- [[Annotations]]
+- [[Why Machines will never rule the world - podcast]]
+-  [[Annotations]]
 - [[How to train a small model]]
 - Finished reading using [[Copilot]] a link from Search Assistant
 - [[Open API - Language Models are few shot learners]]
