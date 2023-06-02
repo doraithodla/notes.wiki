@@ -1,4 +1,5 @@
 
+- [Introduction to Vectorization](https://cvw.cac.cornell.edu/vector/default)
 
 Books (Recommended on Reddit)
 - [[The hundred page Machine Learning Book]]
