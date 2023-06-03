@@ -1,3 +1,10 @@
+- Jun 3: The weight is coming down which is good. But not as fast as it went up. Increasing calorie burn (walking)
+- Jun 3: Articles - co-pilots, a bit on prompting and mostly on language models. Added some ideas to my idealog. 
+- Jun 3: The doapmine detox is not particularly useful book to read end to end because it covers a lot of what I already know. However, it does one thing - reemphasizes the importance of focus and allocating time to the most valuable activities. 
+- Jun 3: The return of the morning walk and pocket into my life. Refreshing and quite uplifting. 
+- Jun 3: Entailment as a robust self learner. There is never an end to the developments and the articles to read about developments. This looks interesting. 
+
+
 - Jun 1: More chapters in Dopamine Detox
 - Jun 1: Conversations with Annie
 - June 1: Ashish asked me to take a look at the projects in data camp
