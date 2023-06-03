@@ -23,13 +23,19 @@ https://bdtechtalks.com/2022/07/05/github-copilot-large-language-model-product-m
 
 Copilot is powered by [Codex](https://bdtechtalks.com/2021/07/15/openai-codex-ai-programming/), a version of [OpenAI’s famous GPT-3 model](https://bdtechtalks.com/2020/08/17/openai-gpt-3-commercial-ai/), a large language model that made the headlines for its capacity to perform a wide range of tasks. However, contrary to GPT-3, Codex has been finetuned just for programming tasks. And it produces impressive
 
-"Copilot and Codex have proven to be great hits in one specific area. Codex can’t write [poetry or articles like GPT-3](https://bdtechtalks.com/2020/09/14/guardian-gpt-3-article-ai-fake-news/), but it has proven to be very useful for developers of different levels of expertise. Codex is also much smaller than GPT-3, which means it is more memory and compute efficient. And given that it has been trained for a specific task as opposed to the open-ended and ambiguous world of human language, it is less prone to the [pitfalls that models like GPT-3 often fall into](https://bdtechtalks.com/2022/06/27/large-language-models-logical-reasoning/)."
+"Copilot and Codex have proven to be great hits in one specific area. 
+
+- Codex can’t write [poetry or articles like GPT-3](https://bdtechtalks.com/2020/09/14/guardian-gpt-3-article-ai-fake-news/), but it has proven to be very useful for developers of different levels of expertise. 
+Codex is also much smaller than GPT-3, which means it is more memory and compute efficient. And given that it has been trained for a specific task as opposed to the open-ended and ambiguous world of human language, it is less prone to the [pitfalls that models like GPT-3 often fall into]
+
+(https://bdtechtalks.com/2022/06/27/large-language-models-logical-reasoning/)."
 
 Todo:
 - Try to write a GPT3 Codex
-- 
 
 Meta
 - Wrote a post on Copilots in LinkedIn
 - Did a copilot search using SA
 - Found the article on building a LM using Open API+Codex
+
+https://yzhums.com/37731/
