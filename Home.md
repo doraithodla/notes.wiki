@@ -1,3 +1,4 @@
+- [[Letters to Self]]
 - [[Thoughts and Conversations]]
 - [[Think Log]]
 - [[Read Log]]
