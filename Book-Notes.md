@@ -1,1 +1,2 @@
-[[Language Thought and Reality]]
+- [[Language Thought and Reality]]
+- [[Empowered]]
