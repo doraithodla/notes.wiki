@@ -1,3 +1,5 @@
+- [[What to Write]]
+
 We discussed many things during brothers' chat yesterday but they mostly centered on writing something daily. Topics that came up include:
 - D. Salinger (writing about writing)
 - Ernst Hemingway
