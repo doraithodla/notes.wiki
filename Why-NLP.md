@@ -18,12 +18,18 @@ We will do the following:
 Here is an example. 
 
 Problem:
-- Analyze a customer email and classify it (as problem report, feature request and other)
-- Provide code examples to perform the above functions
-- Identify some possible ways of improving the code 
-- Identify other related problems we can solve using the same code
-- Suggest Python modules and functions we can use to simplify our work
-- A few references on research to solve the problem
+- Identify and cluster similar news items based on their title and first para
+- Get news from RSS feeds (from multiple sources)
+- Extract title and first para
+- Vectorize the text
+- Cluster the news items 
+- Find similarity score
 
-Related technologies:
-tokenization, POS, NER, text cleaning, vectorization, tf/idf, topic mining, intent mining, question/answering, calculating similarities with others text
+Other similar apps
+- Tweet similarity
+- Research paper clustering and similarity
+- Customer support call log analysis
+
+
+Technologies:
+tokenization, Stemming, Lemmatization, Wordnet,  colocation, relationship mining, POS, NER, text cleaning, vectorization, tf/idf, topic mining, intent mining, question/answering, calculating similarities with others text
