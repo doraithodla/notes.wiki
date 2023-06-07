@@ -1,5 +1,5 @@
 Core Concepts
-- Text
+- Text, Documents, Corpus
 - Tokenization
 - Cleaning text
 - Stemming
