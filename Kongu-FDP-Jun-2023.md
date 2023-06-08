@@ -5,3 +5,4 @@ The objectives of this training program are as follows:
 - Develop participants' skills in [[Implementing NLP techniques and algorithms]].
 - [[Foster collaboration]] and exchange of ideas among participants through interactive
 sessions and practical exercises.
+- [[Proposed topics and schedule]]
