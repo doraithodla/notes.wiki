@@ -16,3 +16,6 @@ Log: search assistant search on AI, RSS gets a list of RSS feeds. The are stored
 - [Feedspot AI RSS Feeds](https://blog.feedspot.com/ai_rss_feeds/) - Needs to be scraped
 - [RSS Ping List](https://www.scrapebox.com/rss-ping-list)
 
+Todo: For each feed, get items and their description 
+Todo: Remove duplicates using knn, vectorize them and extract topics
+Todo: Get the article for each item and extract entities
