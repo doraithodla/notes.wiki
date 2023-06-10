@@ -8,7 +8,11 @@ How do I find these companies? There are many methods but I want to start with t
 
 RSS Feeds
 
-A search reveals the following
+Log: search assistant search on AI, RSS gets a list of RSS feeds. The are stored in file:C:\Users\dorai\experiments\Data
+
+- [[Feeds Jun 10]]
 
 - [Awesome ML AI RSS Feed](https://github.com/vishalshar/awesome_ML_AI_RSS_feed)
 - [Feedspot AI RSS Feeds](https://blog.feedspot.com/ai_rss_feeds/) - Needs to be scraped
+- [RSS Ping List](https://www.scrapebox.com/rss-ping-list)
+
