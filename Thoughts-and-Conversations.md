@@ -1,4 +1,8 @@
 June
+June 10th: Beginnig of [[FDP at Kongu]]. The first two sessions are practical Python. It went well according to AI HOD. Glad to hear that. Covered integers, floats, expressions, for loop, import, randint, turtle, lists, and dictionaries. Next will be mostly about strings and we will build chatbots. Will also use more of lists, dictionaries. 
+June 10: Severe stomach pain in the evening. Had to go to Swram hospital to check the vitals which seemed to be normal. Pulse is a bit low (57). 
+Jun 11: Doubling dosage of Alductone to 100 grams (even though temporary seems to work well). That and reducing the salt to 2 grams. Weigth fell from 73 kg to 67kg. 
+
 
 [[On CSK, Elon and ideas for SEO for KriyaDocs]]
 - Jun 3: The weight is coming down which is good. But not as fast as it went up. Increasing calorie burn (walking)
