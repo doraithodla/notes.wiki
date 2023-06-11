@@ -1,4 +1,5 @@
 - [[Practice Python Problems]]
 - [[Python mini projects]]
-- [[Kongu FDP Jun 2023]]
+- [[NLP101] fro Kongu
+
 
