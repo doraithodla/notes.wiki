@@ -1,3 +1,4 @@
+- June 12: A blog series on daily reads (short summaries of articles I read)
 - June 12: Inspired by a Sunday conversation (yeseterday) with Sriram [[leveragating ChatGPT]].
 - Jun 3: Inspired by Some remarks on large language models. Opportunities - providing external context (doesnt prompting do this?), filling the gap between notion of time (sequence of events and relevant events), relating other documents (both supporting and opposing)
 - copilots: Improving co-pilots. They have the problems mentioned above (about gaps in language models) #todo: An analysis of the gaps in code copilots. 
