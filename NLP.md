@@ -21,7 +21,7 @@ Applications
 - [[Text Classification]]
 - [[Text Matching aka Text similarity distance]]
 
-
-
+Rsources
+- [NLP in 5 minute- Explainer video](https://www.youtube.com/watch?v=CMrHM8a3hqw)
 
 
