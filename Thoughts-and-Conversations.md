@@ -1,4 +1,6 @@
 June
+- June 14: Created a [[GumRoad proile]]
+- June 14: Updated [[Upwork profile]]
 - June 13: Created a profile on UpWork
 - June 10th: Beginnig of [[FDP at Kongu]]. The first two sessions are practical Python. It went well according to AI HOD. Glad to hear that. Covered integers, floats, expressions, for loop, import, randint, turtle, lists, and dictionaries. Next will be mostly about strings and we will build chatbots. Will also use more of lists, dictionaries. 
 - June 10: Severe stomach pain in the evening. Had to go to Swram hospital to check the vitals which seemed to be normal. Pulse is a bit low (57). 
