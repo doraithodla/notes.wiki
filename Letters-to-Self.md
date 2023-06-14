@@ -5,6 +5,7 @@
 - [[Yet another Day]]
 - [[Company Tracker]]
 - [[Hierarchy of ChatGPT Skills]]
+- [[My first job interview]]
 
 
 
