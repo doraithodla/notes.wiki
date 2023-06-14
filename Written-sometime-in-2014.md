@@ -1,38 +1,38 @@
 
 
-30th July
-Analyze news 
-Get one para from each news article (get articles from RSS feeds of major news papers)
-Calculate the stats
-Topics (keywords)
-length of para (sentences, words, characters)
-readability score
-correlation with the title (does the first para expands on the title or talks about something entirely different)?
-Why?
-topic analysis of news paper
-Candidate for micro-app challenge
-A component of MyNewsPaper
+* 30th July
+* Analyze news 
+* Get one para from each news article (get articles from RSS feeds of major news papers)
+* Calculate the stats
+* Topics (keywords)
+* length of para (sentences, words, characters)
+* readability score
+* correlation with the title (does the first para expands on the title or talks about something entirely different)?
+* Why?
+* topic analysis of news paper
+* Candidate for micro-app challenge
+* A component of MyNewsPaper
 
 
 29th July
 
-Custom Tweet Client 
-with automated filtering based on topic relevance, sentiment markers and auto tagged topics. 
-A custom Tweet client (like tweet deck) that has an outline view (similar to EverNote)
-Lists on the left - Tweets on the right
-Tweets are ranked by relevance (green highly relevant to the list, yellow somewhat, red not). For example if I follow PaulGraham for information about startups and he tweets about his 11yo, that tweet will be marked with low relevance. 
-Relevance is defined by a set of topics/keywords for each list (defined by the user) 
+* Custom Tweet Client 
+* with automated filtering based on topic relevance, sentiment markers and auto tagged topics. 
+* A custom Tweet client (like tweet deck) that has an outline view (similar to EverNote)
+* Lists on the left - Tweets on the right
+* Tweets are ranked by relevance (green highly relevant to the list, yellow somewhat, red not). For example if I follow PaulGraham for information about startups and he tweets about his 11yo, that tweet will be marked with low relevance. 
+* Relevance is defined by a set of topics/keywords for each list (defined by the user) 
 
 
 In50Words
 
 How much can you convey in 50 words? How long does it take to read 50 words? Why should it be 50? Why not 100 or 200? 
 
-Find a bunch of reading material (say news items)
-Find the length of the first paragraph
-An English reading tool - only 50 words
-A comprehension too - tell me what you remember about the 50 words you read
-The new kwyk
+* Find a bunch of reading material (say news items)
+* Find the length of the first paragraph
+* An English reading tool - only 50 words
+* A comprehension too - tell me what you remember about the 50 words you read
+* The new kwyk
 
 
 
@@ -41,36 +41,36 @@ The new kwyk
 
 MyNews Maker (MIcroApp Challenge Candidate)
 
-A product that creates your own news source from RSS feeds
-Some examples: alltop.com, news.google.com
-Why? Because I am not particularly happy with Google News or Alltop’s flexibility in both the front end and back-end.
-I would like a snippet view of the news
-I would like to choose my own list of  newspapers to get the news from
-I would like to choose my own topics about which I want to get news
-I would like to tweet select news items
+* A product that creates your own news source from RSS feeds
+* Some examples: alltop.com, news.google.com
+* Why? Because I am not particularly happy with Google News or Alltop’s flexibility in both the front end and back-end.
+* I would like a snippet view of the news
+* I would like to choose my own list of  newspapers to get the news from
+* I would like to choose my own topics about which I want to get news
+* I would like to tweet select news items
 
 How does it work?
 Setup.
-User selects a set of news sources
-The app checks and finds the RSS feeds for the news and presents the user a list
-User chooses one or more feeds
-The app creates a simple news stream and presents it to the user
-The news stream consists of the news title, the source, the date/time and a snippet (typically the first paragraph)
-User can make some changes to the layout - a list view, a grid view or a split view
-User can save the setup
-User can specify the frequency (daily, twice a day, weekly)
+* User selects a set of news sources
+* The app checks and finds the RSS feeds for the news and presents the user a list
+* User chooses one or more feeds
+* The app creates a simple news stream and presents it to the user
+* The news stream consists of the news title, the source, the date/time and a snippet (typically the first paragraph)
+* User can make some changes to the layout - a list view, a grid view or a split view
+* User can save the setup
+* User can specify the frequency (daily, twice a day, weekly)
 
 Regular operation
-User gets an alert (email everyday with a list of new items of news)
-User can click on a link to see his news page
-User can click a particular item to go directly to the news source and view the news
-In the new page, user will find the title of the news and a snippet extracted from the real news item and a link to the source
-User can click on the source link and read the full news
-User can book mark news items for later reading
-User can forward the news item to a friend
-User can add tweet or post the news to various social media
-User can share the news on Google document
-User can extract keywords (auto-tags)
+* User gets an alert (email everyday with a list of new items of news)
+* User can click on a link to see his news page
+* User can click a particular item to go directly to the news source and view the news
+* In the new page, user will find the title of the news and a snippet extracted from the real news item and a link to the source
+* User can click on the source link and read the full news
+* User can book mark news items for later reading
+* User can forward the news item to a friend
+* User can add tweet or post the news to various social media
+* User can share the news on Google document
+* User can extract keywords (auto-tags)
 
 
 
@@ -116,12 +116,12 @@ Testing database concepts
 Testing operating system concepts
 Adaptive testing (adjust questions based on the skill level)
 
-Programming Knowledge:
-Levels of difficulty
-Give pieces of code and ask them to fix bugs
-Ask them to replace the functionality of a few functions with their own
-Ask them to improve certain piece of code (algorithmic knowledge)
-Ask them to formulate some database queries
+* Programming Knowledge:
+* Levels of difficulty
+* Give pieces of code and ask them to fix bugs
+* Ask them to replace the functionality of a few functions with their own
+* Ask them to improve certain piece of code (algorithmic knowledge)
+* Ask them to formulate some database queries
 
 
 
@@ -201,23 +201,23 @@ A DSL is  a high level language that automatically creates webapps using high le
 
 TweetCloud App
 
-startpage is WebTC
-WebTC has header
-WebTC has formInput
-webTC has formDisplay
-webTC has footer
-header is imageTC
-formInput has tweet-id
-formInput has settings
-formDisplay has CloudDisplay
-formDisplay has List
-List is TweetList
-CloudDisplay has Tweetcloud
-List has related Tweets
-footer has menu
-menu items are About, Contact
-footer has copyright
-copyright is "imorph 2013"
+* startpage is WebTC
+* WebTC has header
+* WebTC has formInput
+* webTC has formDisplay
+* webTC has footer
+* header is imageTC
+* formInput has tweet-id
+* formInput has settings
+* formDisplay has CloudDisplay
+* formDisplay has List
+* List is TweetList
+* CloudDisplay has Tweetcloud
+* List has related Tweets
+* footer has menu
+* menu items are About, Contact
+* footer has copyright
+* copyright is "imorph 2013"
 
 tweet id is default login id
 on tweet id change refresh CloudDisplay
