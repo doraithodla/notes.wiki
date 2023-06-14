@@ -40,7 +40,7 @@ style.
 - Write small snippets - memories of life
 - When you start writing about a specific event, memories flood your brain.
   Things you never thought you remembered will suddenly spring up.
-- Writing is a tool for thining/reflection
+- Writing is a tool for thinking/reflection
 - Handwriting reveals certain characteristics about a person
 - Some authors I know read for about 3 hours and write for an hour a day.
   These are not serious writers. Serious writers write 3 to 4 hours a day.
