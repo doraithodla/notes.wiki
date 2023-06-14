@@ -34,6 +34,39 @@ Duplicate?
 - Agents are more complex (than channs)
 -copied to the github wiki
 
+## From my Notes (on Obsidian)
+Generative and Discriminative models
+
+In artificial intelligence, a generative model is a statistical model that learns and generates new data samples that are similar to the training data. It tries to understand how the data is generated and creates new examples by sampling from the learned distribution.  
+  
+The main difference between generative models and other models such as discriminative models is that discriminative models are focused on classification tasks where the goal is to learn the decision boundary between the classes. In contrast, generative models are focused on modeling the probability distribution of the input data.  
+  
+Some examples of generative models include:  
+- Variational Autoencoder (VAE)  
+- Generative Adversarial Networks (GAN)  
+- Auto-regressive models (such as PixelCNN and WaveNet)  
+- Boltzmann Machines  
+  
+Generative models have various applications including image and natural language processing, where they can be used to produce realistic samples of images or sentences that are similar to the training data.
+
+- statistical model
+- learn and generates new data samples that are similar to training data
+- generates responses from learned distribution
+
+Discriminative models are are focused on classification tasks. 
+
+Dependency parsing is widely used in various NLP applications, such as:
+- information extraction, 
+- machine translation, and 
+- sentiment analysis. 
+
+- There are libraries in Python that can be used for dependency parsing, such as 
+- Spacy, 
+- NLTK, and 
+- Stanford CoreNLP.
+- Beam Search
+- RNN Grammars
+
 
 
 - 'a problem is machine-learnable'
