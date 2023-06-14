@@ -1,3 +1,4 @@
+- June 15: [[Old Ideas]]
 - June 15: [[Written sometime in 2014]]
 - June 12: A blog series on daily reads (short summaries of articles I read)
 - June 12: Inspired by a Sunday conversation (yeseterday) with Sriram [[leveragating ChatGPT]].
