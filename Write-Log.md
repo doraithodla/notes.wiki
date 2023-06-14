@@ -1,4 +1,6 @@
 
+## Memories
+- [[Our first startup office]]
 
 ## Potential Blog Posts (or series)
 - [[Techie Marketer]]
