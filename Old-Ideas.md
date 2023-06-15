@@ -1,4 +1,61 @@
-Job Tracker
+## Company Intelligence
+There are many reasons to gather open source intelligence (OSINT) about a company. If you are building a product or service, you need to find other companies in the space and learn more about them. This will help you figure out whether you are complementing or competing with companies in this space. In emerging markets, gathering, aggregating intelligence may be one of the most powerful tools for market intelligence. If you are selling products in a specific industry segment, it helps to know about the segment as a whole. This will give you a sense of how big the problem is and provide some idea about the potential size of the total available market (TAM). 
+
+Tools for gathering information about companies
+You can use several freely available tools for gathering information about the company. Let us start with a few. 
+
+
+Goal
+Potential Tools
+Notes
+To find a list of companies in a given industry segment
+Search, directories, associations, publications (ezines, magazines, blogs and others), market maps (if available), analysts reports and others. 
+You start with a broader search and keep narrowing down till you get a list of websites/urls. Then you switch to tools like InfoMinder to track specific web pages. 
+To gather information from the company website
+Web Scrapers, Web page analyzers, Web page change detection services.
+There are open source scrapers. An example of an analyzer is a website grader. Infominder is the web page detection service.
+To gather information about the company from outside
+Search for mentions of the company from a variety of sources including web, twitter, facebook, linkedin
+Company specific searches, Google alerts, Job alerts, Social media searches. 
+The image the company is trying to create
+A company markets itself through advertisements, content marketing (blogs), micro-content (tweets and posts in social media), talks at events (meetups, conferences) and advertisements
+RSS feeds, keyword searches, tweet tracking, LinkedIn profiles and posts. 
+
+
+
+
+List of sources
+
+Here is a partial list of sources. The sources provide both information about the company and with some careful analysis meta information from which you can draw inferences. 
+
+Company website (home page, press releases, partner pages, location pages, jobs/career pages, testimonials, references, stories (via blogs)
+Google Alerts and other similar services (mentions of company)
+Twitter searches and alerts (tweets from and about the company and its products)
+Hubspot website grader and other website analyzers including builtwith
+Following company tweets and analyzing the followers
+Company influence through Social mention, kred and other sources
+Company participation in the professional associations in their space
+Talks given by company in their industry events
+Podcasts and other interviews in which the company founders participate
+Social media - Twitter, LinkedIn, Facebook, Instagram and others
+Topics and terms the company uses in all their communications
+Analysis of About Page and Product/Service pages
+Coverage of company in their industry specific publications
+Company ads
+Tracking a list of competitors for the company
+
+Summary
+There are many ways to track a company's information, analyze it and build a knowledge base. Historical analysis will provide information about the evolution of the company. Everyday you can add to the knowledge base through a set of alerts. 
+
+Big companies listed publicly are tracked by analysts. These tools can be used by analysts as well. But it will be useful for any business if you want to understand your prospects, potential partners, current competitors and influencers in your space. 
+
+The goal of InfoAssistants is to automate some of the boring parts of information gathering and perform some simple analysis. One of the tools we recommend you use is a Research Assistant (a chatbot where you can interactively ask for information about the company, draw your inferences and store your knowledge for others to benefit from). A research assistant can be a good tool for marketing, sales, customer service and the management of the company especially when augmented with internal (already gathered information). 
+
+Gathering Company Intelligence is a process. Tools can help but humans must be in the loop to derive true benefits. 
+
+
+
+## Job Tracker
 The first step in doing research on a topic is to gather information. We can do this manually through a series of searches. We can also automate a lot of it. Topic tracker helps you find information from the web using simple tools for collecting information daily. We call these tools InfoAssistants. 
 
 InfoAssistants help you gather information using some of the most popular tools like Google Search, Twitter, RSS feeds and others. This information is gathered, cleaned (duplicates removed) and stored in a knowledge base. A set of analyzers will comb through this information and discover entities, relationships and provide a means of searching through them. You can also extract topics and related terms and use them to recursively improve search. 
