@@ -18,19 +18,20 @@ Books (Recommended on Reddit)
 - Turning the Flywheel by Jim Collins
 - Built to Sell
 
-Blogs/Articles
-
--[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
-
-Papers
-- [Cal-QL: Calibrated Oline RL Pre-Training for Efficient Fine Tuning](https://arxiv.org/pdf/2303.05479.pdf?fname=cm&font=TypeI)
-
 Blogs/Articles/Papers
 
--[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
 - [Cal-QL: Calibrated Oline RL Pre-Training for Efficient Fine Tuning](https://arxiv.org/pdf/2303.05479.pdf?fname=cm&font=TypeI)
 - [NLP Models from RNN to Transformer](https://towardsdatascience.com/beautifully-illustrated-nlp-models-from-rnn-to-transformer-80d69faf2109)5
 - [[T5 Transformer]]
+- [Attention is all you need](https://arxiv.org/abs/1706.03762)
+- [100K context windows](https://blog.gopenai.com/how-to-speed-up-llms-and-use-100k-context-window-all-tricks-in-one-place-ffd40577b4c)
+- [GPT4 can't ace MIT](https://flower-nutria-41d.notion.site/No-GPT4-can-t-ace-MIT-b27e6796ab5a48368127a98216c76864)
+- [Introducing 100K context windows](https://www.anthropic.com/index/100k-context-windows)
+- [Fast Transformer Decoding](https://arxiv.org/pdf/1911.02150.pdf?fname=cm&font=TypeI)
+
+
+## News
+-[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
 
 ## Listening/Watching List
 [What gets measured gets machine learned](https://www.latent.space/p/benchmarks-101)
