@@ -24,14 +24,11 @@ Blogs/Articles
 
 Papers
 - [Cal-QL: Calibrated Oline RL Pre-Training for Efficient Fine Tuning](https://arxiv.org/pdf/2303.05479.pdf?fname=cm&font=TypeI)
-Blogs/Articles
+
+Blogs/Articles/Papers
 
 -[Salesforce Launches GPT for Data Insights](https://www.forbes.com/sites/johnkoetsier/2023/05/09/ai-first-companies-salesforce-launches-gpt-for-data-insights-teases-something-much-bigger/?sh=f0080b02d6fb)
-
-Papers
 - [Cal-QL: Calibrated Oline RL Pre-Training for Efficient Fine Tuning](https://arxiv.org/pdf/2303.05479.pdf?fname=cm&font=TypeI)
-
-
 - [NLP Models from RNN to Transformer](https://towardsdatascience.com/beautifully-illustrated-nlp-models-from-rnn-to-transformer-80d69faf2109)5
 - [[T5 Transformer]]
 
