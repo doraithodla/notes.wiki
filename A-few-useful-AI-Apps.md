@@ -1,4 +1,5 @@
-1. Customer Interaction Analysis - Analyze customers's use of the product and interaction with the company
+- [[Code Analyzer]]
+- Customer Interaction Analysis - Analyze customers's use of the product and interaction with the company
 - [[Company Analyzer]]
 - [[Product Analyzer]]
 - [[Career Assistants]]
