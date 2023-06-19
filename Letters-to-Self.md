@@ -1,3 +1,4 @@
+- Jun 19: [[In the last few years]]
 - Jun 18: [[Three little AI Apps]]
 - [[NLP Training Session 2]]
 - [[Hierarchy of ChatGPT Skills]]
