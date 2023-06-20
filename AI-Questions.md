@@ -1,0 +1,1 @@
+- Huamns can interpret punctuation marks in their language. But we get rid of most of the punctuation marks in the pre-processing step. What are we losing?
