@@ -1,3 +1,4 @@
+- Jun 23: [[Nerves of Steel and Deep Thinkers]]
 - Jun 20: [[Five Highs]]
 - Jun 19: [[In the last few years]]
 - Jun 18: [[Three little AI Apps]]
