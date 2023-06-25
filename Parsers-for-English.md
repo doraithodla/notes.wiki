@@ -18,13 +18,24 @@ The roule of deep learning
 
 [[Feature Extraction]] can benefit from removing irrlevant (to the domain) information like punctuation, stopword removal and case folding.
 
-[[Todo - Step by step conversion of raw text to POS tagged text.]]
-[[Todo - Step by step conversion of POS tagged text to Named Entities and Relationships]]
-[[Question - How is the relationship extracted? Vectorization?]]
-[[Todo: Spacy parsers both CFGs and PCFGs]]
+- [[Todo - Step by step conversion of raw text to POS tagged text.]]
+- [[Todo - Step by step conversion of POS tagged text to Named Entities and Relationships]]
+- [[Question - How is the relationship extracted? Vectorization?]]
+- [[Todo: Spacy parsers both CFGs and PCFGs]]
 
-[[Three Useful PCFG Tasks]] from 
-![image](https://github.com/doraithodla/notes/assets/5567134/facb98a9-3c05-4f5c-baa0-f4837d00378a) 
-![image](https://github.com/doraithodla/notes/assets/5567134/11ff7fd9-b37b-4b7d-ae64-de1afc97c898)
+Statistical Parsing
+
+- Statistical parsing uses a probabilistic model of syntax in order to assign probabilities to each parse tree.
+- Provides principled approach to resolving syntactic ambiguity.
+- Allows supervised learning of parsers from tree-banks of parse trees provided by human linguists.
+- Also allows unsupervised learning of parsers from unannotated text, but the accuracy of such parsers has been limited.
+
+Three useful PCFG Tasks
+
+- [[Observation likelihood]]: To classify and order sentences.
+- [[Most likely derivation]]: To determine the most likely parse tree for a sentence.
+- [[Maximum likelihood training]]: To train a PCFG to fit empirical training data.
+
+
 
 
