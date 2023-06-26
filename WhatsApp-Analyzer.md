@@ -6,25 +6,25 @@ Let us start with a one-on-one conversation. Group conversations may have differ
 
 Here are a few things we can analyze.
 
-The number of conversations (per day/week/month)
-Vocabulary of each party
-Use of emojis
-Word frequency
-Sentiment
-Length of conversations
-Personal vs Professional
-Off topic tangents
-Topics covered in conversation
-Topic depth (amount of time spent on various topics)
-Group conversations
+- The number of conversations (per day/week/month)
+- Vocabulary of each party (vocabulary analysis)
+- Use of emojis
+- Sentiment
+- Length of conversations
+- Personal vs Professional (more classifications based on WhatsApp usage analysis)
+- Off topic tangents (Normalized by conversation threads)
+- Topics covered in conversation
+- Topic depth (amount of time spent on various topics)
 
-Percentage participation
-Conversations starters
-Conversation types
-Conversation density
-Topic velocity
-Who responds to what
-Topic affinity
-Post types by people (who posts what kind of topics)
-Engagement metrics
-conversation density
+Group conversation Analysis
+
+- Percentage participation
+- Conversations starters
+- Conversation types
+- Conversation density
+- Topic velocity
+- Who responds to what (Topic affinity)
+- Post types by people (who posts what kind of topics)
+- Engagement metrics
+- conversation density
+
