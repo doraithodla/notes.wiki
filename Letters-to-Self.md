@@ -1,3 +1,4 @@
+- Jun 25: [[Introduction to NLP Stanford Videos]]
 - Jun 24: [[Parsers for English]]
 - Jun 23: [[Nerves of Steel and Deep Thinkers]]
 - Jun 20: [[Five Highs]]
