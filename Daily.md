@@ -1,0 +1,3 @@
+- Making of a video
+- Stanford Lecture on NLP -1
+- CFG and PCFG research (inpired by [[NLP Cookbook]])
