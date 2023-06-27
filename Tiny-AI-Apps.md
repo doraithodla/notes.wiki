@@ -18,9 +18,9 @@ These can be a set of substack entries. Each App will teach one concept in ML/DL
 - [[Database Design Assistant]]
 
 ## Skill Assistant
-- Learning Path Recommender
-- Career Assisant
-- Python Tutor
-- ML Tutor
-- NLP Tutor
+- [[Learning Path Recommender]]
+- [[Career Assisant]]
+- [[Python Tutor]]
+- [[ML Tutor]]
+- [[NLP Tutor]]
 
