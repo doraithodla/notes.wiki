@@ -1,3 +1,10 @@
+6/27
+- Changing to Changelog format. 
+- Stanford Lecture-1. A good one. But this is not what I need for the Applied NLP course. The course has to cover the applications and the high level NLP concepts to be used.I need a lot of knowledge of Math (multivariate calculus) to follow this course. So pausing the course to go back and learn the [[Math for Machine Learning]]
+
+
+Before 6/26
+
 - Making of a video
 - Stanford Lecture on NLP -1
 - CFG and PCFG research (inpired by [[NLP Cookbook]])
