@@ -1,3 +1,8 @@
+6/28
+- Decided to pause Exeter for 3 months so that I can focus on the book and family
+- idea: NLP Center of practice at KCG
+
+
 6/27
 - Changing to Changelog format. 
 - Listed the Tiny Apps (work in Progress)
