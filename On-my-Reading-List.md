@@ -24,6 +24,7 @@ Books (Recommended on Reddit)
 Blogs/Articles/Papers
 
 Books
+- [Understanding Deep Learing](https://udlbook.github.io/udlbook/)
 - Art of Probability by Hamming.
 - Calculus by Spivak.
 - Naive Set Theory by Halmos
