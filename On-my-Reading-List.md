@@ -2,6 +2,7 @@
 - [Introduction to Vectorization](https://cvw.cac.cornell.edu/vector/default)
 - [AI Teachers and Education](https://link.springer.com/article/10.1007/s40593-023-00351-4)
 
+- [[Topics to Learn/Write About]]
 
 Books (Recommended on Reddit)
 - [[The hundred page Machine Learning Book]]
