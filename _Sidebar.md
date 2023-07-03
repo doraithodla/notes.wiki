@@ -1,5 +1,6 @@
 - [Home](https://github.com/doraithodla/notes/wiki)
 - [Daily](https://github.com/doraithodla/notes/wiki/Change-Log)
+- [Ideas](https://github.com/doraithodla/notes/wiki/Ideas)
 - [[Letters to self]] 
 - [[Reading List]]
 - [[Book Notes]]
