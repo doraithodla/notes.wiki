@@ -5,6 +5,7 @@
 - [[Topics to Learn/Write About]]
 
 Books (Recommended on Reddit)
+- [[ML Architecture]]
 - [[The hundred page Machine Learning Book]]
 - Start with No
 - The Cold Start Problem by Andrew Chen
