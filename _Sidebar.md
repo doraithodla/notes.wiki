@@ -1,3 +1,4 @@
+- [Home](https://github.com/doraithodla/notes/wiki)
 - [[Letters to self]] 
 - [[Reading List]]
 - [[Book Notes]]
