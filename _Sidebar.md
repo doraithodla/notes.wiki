@@ -1,3 +1,3 @@
 - [[Letters to self]] 
-- [[On Reading List]]
+- [[Reading List]]
 - [[Book Notes]]
