@@ -2,3 +2,4 @@
 - [[Language Thought and Reality]]
 - [[Empowered]]
 - [[Deep Work]]
+- [[The 100 Page ML Book]]
