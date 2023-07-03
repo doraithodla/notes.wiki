@@ -1,4 +1,4 @@
-
+- Jul 3: [[On Skill Develoment - An Analysis]]
 - Jun 25: [[Change Log]]
 - Jun 25: [[Introduction to NLP Stanford Videos]]
 - Jun 24: [[Parsers for English]]
