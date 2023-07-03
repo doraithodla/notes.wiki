@@ -1,0 +1,14 @@
+- One way of representing words
+- denotation
+- signifier
+- wordnet <code>
+	- Similarity measures don't work well
+- Atomic symbols
+- Distributional Similarity
+- Use theory of meaning
+- word embedding
+- surrounding words (prediction and loss)
+- good word representation
+- cross entropy loss
+- softmax function:  Standard map from e(v) to a probability distribution
+- 
