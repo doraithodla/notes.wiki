@@ -139,3 +139,42 @@ For a description of Meta-Prompt, see Noah's [blog-post](https://noahgoodman.sub
 What are the latest foundation models? Who builds them and where are they used downstream? What are the general trends over time? We hope that ecosystem graphs will be a useful resource for researchers, application developers, policymakers, and the public to better understand the foundation models ecosystem.
 
 To explore the ecosystem, check out the [website](https://crfm.stanford.edu/ecosystem-graphs/) or read the [paper](https://arxiv.org/abs/2303.15772).
+
+- https://openai.com/blog/new-and-improved-embedding-model/
+- [Chain of Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/pdf/2201.11903v1.pdf)
+- Entailment as Robust Self-Learner https://arxiv.org/pdf/2305.17197.pdf?fname=cm&font=TypeI
+	- An important metric to evaluate large language model.
+	- 
+- LLMs.md  https://gist.github.com/yoavg/59d174608e92e845c8994ac2e234c8a9 - Some remarks on large language models - #### Yoav Goldberg, January 2023
+- NLP in 5 minute- Explainer video - https://www.youtube.com/watch?v=CMrHM8a3hqw
+- Digital Marketing from Simply Learn  https://www.youtube.com/watch?v=bixR-KIJKYM
+
+NLP with Deep Learning - Manning
+- Better job at building systems that communicate better
+- GPT Tokenizers - https://simonwillison.net/2023/Jun/8/gpt-tokenizers/
+
+What should you build?
+"You can tell they really need it because they are willing to use your crappy first version of the product."
+- This applies to features also when you decide which features to implement.
+What’s the best way to figure out if someone needs your product? Get it in the hands of users as quickly as possible. Ask someone to use it. Try to sell whatever you have to a company. If nobody wants what you built, you will find out pretty quickly.
+
+In the end, the origin of every great startup idea is unique; some combination of insight, luck, timing and serendipity.
+
+From https://daedtech.com/how-to-keep-your-best-programmers/
+
+three motivations for departure:
+
+- Frustration with the inversion of meritocracy (“organization stupidities”)
+- Diminishing returns in mutual value of the work between programmer and organization
+- Simple boredom
+
+To this list I’m going to add a few more things that were either implied in the articles above or that I’ve experienced myself or heard from coworkers:
+
+- Perception that current project is futile/destined for failure accompanied by organizational powerlessness to stop it
+- Lack of a mentor or anyone from whom much learning was possible
+- Promotions a matter of time rather than merit
+- No obvious path to advancement
+- Fear of being pigeon-holed into unmarketable technology
+- Red-tape organizational bureaucracy mutes positive impact that anyone can have
+- Lack of creative freedom and creative control (aka “micromanaging”)
+- Basic philosophical differences with majority of coworkers
