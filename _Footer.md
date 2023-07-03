@@ -1,1 +1,1 @@
-[[Ideas]] [[NLP]] [[NLP Concepts]]
+[[Ideas]] [[NLP]] [[NLP Concepts]] [[Read Log]]
