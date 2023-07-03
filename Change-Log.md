@@ -1,3 +1,6 @@
+July
+- The concept of [[Small is Beautiful]]
+
 6/28
 - Decided to pause Exeter for 3 months so that I can focus on the book and family
 - idea: NLP Center of practice at KCG
