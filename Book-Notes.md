@@ -1,3 +1,4 @@
+- [[Python Natural Language Processing]]
 - [[Language Thought and Reality]]
 - [[Empowered]]
 - [[Deep Work]]
