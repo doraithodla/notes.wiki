@@ -1,3 +1,4 @@
+- [How To Keep Your Best Programmers](https://daedtech.com/how-to-keep-your-best-programmers/)
 - [[Why Machines will never rule the world - podcast]]
 -  [[Annotations]]
 - [[How to train a small model]]
