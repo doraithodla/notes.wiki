@@ -1,4 +1,8 @@
 July
+
+- 7/4 -[the Small Web](https://neustadt.fr/essays/the-small-web/) 
+
+
 - The concept of [[Small is Beautiful]]
 
 6/28
