@@ -1,3 +1,4 @@
+- Jul 3: [[On ChatGPT]]
 - Jul 3: [[On Research Assistants]]
 - Jul 3: [[On Skill Develoment - An Analysis]]
 - Jun 25: [[Change Log]]
