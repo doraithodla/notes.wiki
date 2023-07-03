@@ -1,3 +1,4 @@
+- July 4: [[A Web Descrition Language]]
 - June 15: [[Explainers]]
 - June 15: [[Old Ideas]]
 - June 15: [[Written sometime in 2014]]
