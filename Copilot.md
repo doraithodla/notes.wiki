@@ -1,3 +1,24 @@
+The Era of copilot
+
+- Windows Copilot
+- ChatGPT is the most interesting copilot in the world
+- Shared approach for developing plugin
+- Software to extend the capabilities of ChatGPT
+- Copilot technology stack
+	- Plugins - actuators of the digital world
+- Reimagining SW development with AI
+	- Build a great product
+	- The model is not your product. It is infrastrcutre that enables your product
+	- Build great experiences
+	- Semantic kernel 
+	- Orchestration layer (pluggable)
+	- Prompt and response filtering
+	- Metaprompt
+	- Grounding
+	- Retrieval augmented generation
+	- 
+
+
 #AI4Dev
 
 Copilot as a pair programming companion
