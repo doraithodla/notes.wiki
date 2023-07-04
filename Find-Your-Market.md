@@ -309,6 +309,45 @@ Taking Action
 Takin of opportunities that your team considers
 
 
+Taking Action ( 5-10 days )  
+
+1.Think about what a great user or customer of your product would look like. 
+
+2.Use this definition (recipe) to rank your users from best to worst. 
+
+3.Randomly recruit participants in two key groupings. 
+
+4.Conduct 20–minute Switch interviews and learn
+
+Taking Action ( 2 hours )  
+
+1. List the value that interviewees were hoping to get from your product. 
+2. Identify your most valuable users and customers. 
+
+2. Extrapolate the market groupings that caused users to seek out your product’s value. 
+
+3. Validate that your market groupings actually act like markets. 
+
+4.Use the checklist in this chapter to evaluate the remaining market op- portunities
+
+Taking Action ( 1 hour )  
+
+1. Familiarize yourself with the attributes of a good market. 
+
+2. Think about how markets of different sizes relate to one another, and how those relationships can impact your ability to get started.
+
+Taking Action ( 2 hours )  
+
+1. Define the Job that your product enables. Identify the circumstances that make your product gain in value. 
+
+2. Understand the other solutions that prospects might hire for the same Job. 
+
+3. Clarify the value of your innovation. Evaluate how differentiated that value might be from the prospect’s perspective
+
+Taking Action ( 2 hours )  
+
+1. Use your Job and value assumptions to come up with a list of 30–40 markets.
+2. Go through the various brainstorming exercises in this chapter to maxi-mize the number and range
 
 
 
