@@ -1,5 +1,5 @@
-July
-
+Julyr
+- 7/4: [[Why Machines will Never Rule the World]]
 - 7/4 -[the Small Web](https://neustadt.fr/essays/the-small-web/) 
 
 
