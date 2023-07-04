@@ -1,5 +1,6 @@
 
-[[Command line Short Cuts]]
+[[Command line Shorts Cuts]]
+[[More command Line Short Cuts]]
 
 ## Chat history
 
