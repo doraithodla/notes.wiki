@@ -22,3 +22,12 @@ Chatbots detect intents through a process called intent recognition or intent cl
     
 
 It's important to note that chatbot intent detection can be an iterative process. The initial model might not be perfect, so developers continuously collect user feedback and retrain the model to improve its accuracy over time.
+
+- Deep Pavlov (open source built on Keras and Tensor Flow)
+	- fasttext word embeddings
+	- tfidf model uses the tf-idf representation of the utterances then leverages cosine distance to assign a label. 
+- Intent recognition is treated as a multilabel classification.
+	- input: words+context
+	- ouput: multilabels
+- What is a dict-vector?
+- 
