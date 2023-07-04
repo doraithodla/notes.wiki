@@ -1,4 +1,6 @@
 
+[[Command line Short Cuts]]
+
 ## Chat history
 
 New chat
