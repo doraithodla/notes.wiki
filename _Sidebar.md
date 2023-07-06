@@ -1,6 +1,6 @@
 - [Home](https://github.com/doraithodla/notes/wiki)
 - [Daily](https://github.com/doraithodla/notes/wiki/Change-Log)
-- [Product tracker a tiny app](https://github.com/doraithodla/notes/wiki/A-product-tracker)
+- [Product tracker](https://github.com/doraithodla/notes/wiki/A-product-tracker)
 - [Ideas](https://github.com/doraithodla/notes/wiki/Ideas)
 - [[Letters to self]] 
 - [[Reading List]]
