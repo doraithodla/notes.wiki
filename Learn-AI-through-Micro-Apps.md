@@ -4,12 +4,12 @@ As of this writing the killer app for NLP is ChatGPT4. Whenever possible, we wil
 
 The book is organized as follows:
 
-- Core concepts of NLP
-- Some popular NLP apps
+- [[Core concepts of NLP]]
+- [[Some popular NLP apps]]
 
 Apps
-- Test your skills (Skill Assistant)
-- Generate a learning plan (Learning Assistant)
-- Find the most in demand tech skills (Job Analyzer)
-- Market your skills (website generator)
-- Improvea SEO with better content
+- Test your skills ([[Skill Assistant]])
+- Generate a learning plan ([[Learning Assistant]])
+- Find the most in demand tech skills ([[Job Analyzer]])
+- Market your skills ([[website generator]])
+- [[Improve SEO]] with better content
