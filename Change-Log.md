@@ -1,4 +1,7 @@
 July
+- 7/7: With the restarting of medication, the weight is coming down. It is back to 64 kg
+- 7/7: Started working on the book [[Learn NLP through Tiny Apps]]
+- 7/7: The first app is the dilemma (will settle on [[Improve your AI skills]])
 - 7/6: In Seattle
 - 7/4: [[Why Machines will Never Rule the World]]
 - 7/4 -[the Small Web](https://neustadt.fr/essays/the-small-web/) 
