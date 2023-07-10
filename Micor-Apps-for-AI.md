@@ -1,5 +1,14 @@
 These can be a set of substack entries. Each App will teach one concept in ML/DL/NLP and may turn into usable app (microproduct). Here is a list:
 
+- Market viability
+- growth prospects
+- Mentor Matching  - needs, industry expertise, objectives
+- Analyze market data, 
+- Consumer trends
+- competitor intelligence
+- Ecosystem mapping
+- Finding collaborators and strategic partners
+-Customer analytics
 - [[Company Analyzer]]
 - [[Product Analyzer]]
 - [[Sentiment Analyzer]]
