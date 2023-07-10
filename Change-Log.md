@@ -1,4 +1,5 @@
 July
+- 7/9: From Facebook ChatGPT group, some [[ChatGPT Prompt TIPS]]
 - 7/9: For the first time, the weigth fell below 64kg (to 63.1)
 - 7/7: With the restarting of medication, the weight is coming down. It is back to 64 kg
 - 7/7: Started working on the book [[Learn NLP with Micro Apps]]
