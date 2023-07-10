@@ -1,3 +1,4 @@
+- [MicroApps for AI](https://github.com/doraithodla/notes/wiki/Micor-Apps-for-AI)
 - [Home](https://github.com/doraithodla/notes/wiki)
 - [Daily](https://github.com/doraithodla/notes/wiki/Change-Log)
 - [Product tracker](https://github.com/doraithodla/notes/wiki/A-product-tracker)
