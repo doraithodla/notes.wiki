@@ -1,6 +1,6 @@
 What should this be? I can think of 3 useful ones.
 
-1. [[A product tracker]]
+1. [[A product research assistant]]
 2. [[A technology tracker]]
 3. [[A topic tracker]]
 
