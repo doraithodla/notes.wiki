@@ -15,6 +15,9 @@ I need to predict whether I can be a player in the market place.
 - I want to identify the potential growth of the market segment from public information
 - I want to discover the eco-system - other players, influencers, parthnerships, channels etc. 
 
+[[The PRA story]]
+
+
 ### Who?
 - Startups
 - Product Groups
