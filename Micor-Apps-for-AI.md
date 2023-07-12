@@ -1,7 +1,10 @@
 These can be a set of substack entries. Each App will teach one concept in ML/DL/NLP and may turn into usable app (microproduct). Here is a list:
 
-- [[Product Research Assistant]]
+Current
 
+- [[A product research assistant]]
+
+Future
 - Market viability
 - growth prospects
 - Mentor Matching  - needs, industry expertise, objectives
