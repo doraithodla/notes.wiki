@@ -1,7 +1,7 @@
 These can be a set of substack entries. Each App will teach one concept in ML/DL/NLP and may turn into usable app (microproduct). Here is a list:
 
 Current
-
+- [[AI Marketing Tools]]
 - [[A product research assistant]]
 
 Future
