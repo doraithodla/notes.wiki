@@ -1,0 +1,4 @@
+- Search with product name + market
+- Analyze search results
+- Extract names, orgs, events etc [recursively if needed]
+- Build a kb
