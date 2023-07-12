@@ -1,3 +1,4 @@
+- July 11: [[Letters to a Young Entrepreneur]]
 - July 7: [[Interview Assistant]]
 - July 4: [[A Web Descrition Language]]
 - July 4: [[Developer Agent]]
