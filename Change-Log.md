@@ -1,4 +1,6 @@
 July
+- 7/12: wrote google_search.py to search programmatically (code from Ashish). My code that was copied from Geeks for Geeks had the wrong module imported. Ashish corrected it. 
+- 7/12: Wrote search result analyzer to get the count of domains from which searches came. #todo: get a full domain list and update the dictionary
 - 7/9: From Facebook ChatGPT group, some [[ChatGPT Prompt TIPS]]
 - 7/9: For the first time, the weigth fell below 64kg (to 63.1)
 - 7/7: With the restarting of medication, the weight is coming down. It is back to 64 kg
