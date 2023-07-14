@@ -1,4 +1,6 @@
 July
+- 7/14: Filled up code mentor profile
+- 7/14: Sent three mentoring requests
 - 7/14: Created the first draft of spec to [[Find Similar]]
 - 7/12: wrote google_search.py to search programmatically (code from Ashish). My code that was copied from Geeks for Geeks had the wrong module imported. Ashish corrected it. 
 - 7/12: Wrote search result analyzer to get the count of domains from which searches came. #todo: get a full domain list and update the dictionary
