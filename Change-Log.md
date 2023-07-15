@@ -1,5 +1,8 @@
 July
-- 7/14: Filled up code mentor profile
+- 7/15: Reading a book finding 1000 blog users and decided to write an RSS feed app to get some stats for the workbook
+- 7/15: Trying to get even a simple rss app was a bit of a struggle. Have a long way to go in using modules in Python
+- 7/15: Finding books on my own computer is such a pain. Need to organize them better
+- 7/14: Filled up code mentor profile in Code Mentor 
 - 7/14: Sent three mentoring requests
 - 7/14: Created the first draft of spec to [[Find Similar]]
 - 7/12: wrote google_search.py to search programmatically (code from Ashish). My code that was copied from Geeks for Geeks had the wrong module imported. Ashish corrected it. 
