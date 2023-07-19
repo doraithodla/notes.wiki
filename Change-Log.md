@@ -1,4 +1,17 @@
 July
+- 7/18
+The weight is slowly going up by 1 lb each day since I arrived in Seattle. It is now 143 lb/65kg.
+Heading to the Bay area for Rao's funeral tomorrow. This is a sudden, unexpected trip and a sad one. 
+7 people including Sid showed interest in participating in the NLP course. 
+I need to start sending out course material starting next week.
+
+
+- 7/17: Subscribed to the book bundle on ResearchGate - around $13 per year. 
+- 7/17: Finished reading the blog post on MVTs. He suggested a writing coach. Signed up for Ellen's mailing list and checking out other books on https://www.altamira.studio/
+- 7/17: Sent out a message announcing NLP practice course (free) on linkedin. Three signups in the first hour. Not bad. Let us see how many I get by the end of the day. Need to design a Get to you know you Google form and send it out by EOD.
+
+- 7/16: Rao passed away. I was going to go see him in CA. Now I am going to his funeral. What a sad turn of events!
+- 7/16: Did not do much but contacted Param, Raju, talked to Vels and Suren. Spent the day stupified!
 - 7/15: Reading a book finding 1000 blog users and decided to write an RSS feed app to get some stats for the workbook
 - 7/15: Trying to get even a simple rss app was a bit of a struggle. Have a long way to go in using modules in Python
 - 7/15: Finding books on my own computer is such a pain. Need to organize them better
