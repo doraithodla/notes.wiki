@@ -1,4 +1,8 @@
 July
+
+- 7/20
+- Rao's funeral. I can't still believe that he is no more. Back in Seattle. 
+
 - 7/18
 The weight is slowly going up by 1 lb each day since I arrived in Seattle. It is now 143 lb/65kg.
 Heading to the Bay area for Rao's funeral tomorrow. This is a sudden, unexpected trip and a sad one. 
