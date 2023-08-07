@@ -3,7 +3,7 @@
 - Jul 3: [[Bits of Personal History]]
 - Jul 3: [[Find Your Market]]
 - Jul 3: [[On the future of learning]]
-- Jul 3: [Reinforcement Learning with Human Feedback - RLHF]]
+- Jul 3: [[Reinforcement Learning with Human Feedback - RLHF]]
 - Jul 3: [[On ChatGPT]]
 - Jul 3: [[On Research Assistants]]
 - Jul 3: [[On Skill Develoment - An Analysis]]
