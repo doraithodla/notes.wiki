@@ -1,3 +1,5 @@
+Aug
+-10 Quote [“Just like the microchip brought the marginal cost of compute to zero, and the Internet brought the marginal cost of distribution to zero, generative AI promises to bring the marginal cost of creation to zero”](https://a16z.com/2023/08/03/the-economic-case-for-generative-ai-and-foundation-models/)
 July
 
 - 7/20
