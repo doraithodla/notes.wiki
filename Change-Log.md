@@ -1,4 +1,20 @@
 Aug
+
+17th
+
+- [How LLMs work](https://code.org/educate/resources/videos)
+- [Papyrus](https://platypus-llm.github.io/)
+- Progressive Summarization - 
+### Progressive Summarization (from a LinkedIn post)
+
+With LangChain, it is not difficult to summarize text of any length. To summarize text with a LLM, there are a few strategies.  
+  
+If the whole text fits in the context window, then you can simply feed the raw data and get the result. LangChain refers to that strategy as the “stuff“ chain type. Often, the number of tokens contained in the text is larger than the LLM's maximum capacity. A typical strategy is to break down the data into multiple chunks, summarize each chunk, and summarize the concatenated summaries in a final "combine" step. LangChain refers to this strategy as “map-reduce“.  
+  
+Another strategy is to begin the summary with the first chunk and refine it little by little with each of the following chunks. LangChain refers to this as “refine“. For example here is the prompt template used by LangChain for the Refine step:
+8/16 - Must be having this stuff around in many places with many names. But this is easy. 
+
+### Todo: Write the code using the technique above.
 -10 Quote [“Just like the microchip brought the marginal cost of compute to zero, and the Internet brought the marginal cost of distribution to zero, generative AI promises to bring the marginal cost of creation to zero”](https://a16z.com/2023/08/03/the-economic-case-for-generative-ai-and-foundation-models/)
 July
 
