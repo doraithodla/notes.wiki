@@ -1,3 +1,4 @@
+- Aug 19: [[What kind of book to write?]]
 - Jul 6: [[First Tiny App]]
 - Jul 3: [[LearnLog Revisited]]
 - Jul 3: [[Bits of Personal History]]
