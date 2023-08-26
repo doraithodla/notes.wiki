@@ -1,4 +1,20 @@
 Aug
+25th
+
+Prompt Engineering 
+- Can we list all the related topics given a certain topic
+- Can we teach chat gpt how to generate a domain specific or pseudo language?
+
+Terms and Concepts (to learn)
+- Latent Saliency Maps
+- out of distribution data
+- sequence modeling tasks
+- memorizing "surface statistics"
+- standard tools for analyzing neural networks
+- probes (classifiers) tool for NN analysis
+- linear and non-linear probes
+
+
 
 17th
 
