@@ -1,3 +1,4 @@
+- Aug 29: [[MicroApps for NLP Skill Development]]
 - Aug 17: [[Interview Agent]]
 - July 11: [[Letters to a Young Entrepreneur]]
 - July 7: [[Interview Assistant]]
