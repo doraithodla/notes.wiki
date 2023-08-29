@@ -1,8 +1,8 @@
-The world has a lot of text. Text is used to:
-- Communication (between people)
-- - Preserve knowledge (in the form of books and other structured data)
-- To communicate between web applications
-- #todo: more
+I can give a dozen reasons why you should learn NLP. Let us start with a few.
+
+- NLP is a rapidly evolving field with many unsolved problems. This provides plenty of opportunities for product innovation
+- More of world's information is in text format. Learning to analyze text, mine information from it and extract insights will create large markets. 
+- It is an interesting field of study at the intersection of AI/ML/CS and others like CogSci. 
 
 However, till now, we could only read and write text. Digital text changes all that. 
 
