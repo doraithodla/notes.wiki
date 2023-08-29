@@ -1,11 +1,10 @@
 
-## Refletions
 'Write useful books' says the title. It is a great title. Even before I opened the first page, I asked my self:
-- Useful to whom? In my case, it is self learners who want to learn ML/AI.
+- Useful to whom? In my case, it is self learners who want to learn NLP.
 
-## Why ML/AI
+[[Why NLP]]
 
-I believe that NLP is the future of app development. ML/AI are fundamental to NLP. There are lots of good books and courses that teach ML/AI. I wanted to focus on practical skills using tiny apps. Let us call them MicroApps. A microapp is something that does a single function well. Here are several [[Examples of MicroApps]].
+I believe that NLP is the future of app development. There are lots of good books and courses that teach NLP. I wanted to focus on developing practical skills using tiny apps. Let us call them MicroApps. A microapp is something that does a single function well. Here are several [[Examples of MicroApps]].
 
 Notes from the book
 
