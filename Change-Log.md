@@ -1,4 +1,20 @@
 Aug
+31st
+On Vector Databases
+
+- PineCone
+- Vectra
+
+
+Abstractions and common best practices  
+ 
+- Agents
+- chained prompts
+- embedding based retrieval
+- LLM acccess to REPLs & APIs
+
+
+
 25th
 
 Prompt Engineering 
