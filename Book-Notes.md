@@ -1,3 +1,4 @@
+- [[Reading List of articles and notes from podcasts]]
 - [[Write a Useful Book]]
 - [[Python Natural Language Processing]]
 - [[Find Your Market]]
