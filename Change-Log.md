@@ -1,6 +1,7 @@
 
 Sep 
 1st
+- [[30 Days of NLP]]
 - [MosaicML](https://www.mosaicml.com/)
 - MPT7B from Latent Space Podcast (May 20, 2023)
 - Mojo, compiled Python
