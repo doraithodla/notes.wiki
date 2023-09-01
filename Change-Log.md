@@ -1,6 +1,7 @@
 
 Sep 
 1st
+- Changed the phone number on the ML account to current phone number 408-876-8802
 - [[30 Days of NLP]]
 - [MosaicML](https://www.mosaicml.com/)
 - MPT7B from Latent Space Podcast (May 20, 2023)
