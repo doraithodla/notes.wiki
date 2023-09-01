@@ -13,7 +13,7 @@ Sep
 - Flash Attention
 - MPT7B is part of the family of Mosaic Pretrained Trandformer models
 - Replacing positional embeddings with Attention with Linear Biases
-- [llm foundry repository](https://github.com/mosaicml/llm-foundry)
+- [llm foundry repository](https://github.com/mosaicml/llm-foundry) This repository contains code for training, finetuning, evaluating, and deploying LLMs for inference with [Composer](https://github.com/mosaicml/composer) and the [MosaicML platform](https://forms.mosaicml.com/demo?utm_source=github.com&utm_medium=referral&utm_campaign=llm-foundry). Designed to be easy-to-use, efficient and flexible, this codebase is designed to enable rapid experimentation with the latest techniques.
 
 
 
