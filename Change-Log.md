@@ -1,3 +1,23 @@
+
+Sep 
+1st
+- [MosaicML](https://www.mosaicml.com/)
+- MPT7B from Latent Space Podcast (May 20, 2023)
+- Mojo, compiled Python
+- No first class models like OpenAPI
+- Allow customers to create their own models by providing tools (and reference fine tuned models for a few sample apps)
+- Storywriter model, long context model
+- Data questions - lots and lots. You start with what mix of data will you use for your model?
+- c4, MC4
+- What makes a good dataset
+- Flash Attention
+- MPT7B is part of the family of Mosaic Pretrained Trandformer models
+- Replacing positional embeddings with Attention with Linear Biases
+- [llm foundry repository](https://github.com/mosaicml/llm-foundry)
+
+
+
+
 Aug
 31st
 - [[Copied from Obsidian]]
