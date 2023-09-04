@@ -4,6 +4,18 @@
 - 25 days of MicroApps
 - 5 days of closing thoughts (how to build your own MicroApp, How to improve examples, Where do you go from here)
 
+## The Book
+- [Concepts and Terms](https://github.com/doraithodla/notes/wiki/NLP-Concepts)
+- [[Unigrams, Bigrams and Trigrams]]
+- [[n-grams]]
+- [[n-gram frequency]]
+- [[Stop Words]]
+- [[Stop Words Revisited]]
+- [[Clearning Text]]
+- [[Removing Punctuation]]
+- [[Tokenization using NLTK]]
+- [[Tokenization using Spacy]]
+
 Onee useful MicroApp every week with Python and GenAI. Also look at [[Ideas]]
 
 Samples
