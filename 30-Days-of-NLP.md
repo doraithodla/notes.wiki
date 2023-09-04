@@ -5,6 +5,7 @@
 - 5 days of closing thoughts (how to build your own MicroApp, How to improve examples, Where do you go from here)
 
 ## The Book
+- [[Examples and Practice Exersizes]]
 - [Concepts and Terms](https://github.com/doraithodla/notes/wiki/NLP-Concepts)
 - [[Unigrams, Bigrams and Trigrams]]
 - [[n-grams]]
