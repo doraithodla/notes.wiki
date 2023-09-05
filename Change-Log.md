@@ -1,5 +1,9 @@
-
-Sep 
+- [Introduction to Generative AI]](https://www.coursera.org/learn/introduction-to-generative-ai
+- [Natural Langugage Specialization](https://www.coursera.org/specializations/natural-language-processing)
+- [NLP with Sequence Models](https://www.coursera.org/learn/sequence-models-in-nlp)
+- [Prompt Play](https://promptplay.xyz/spaces/12314bbd-257d-47d1-ae7c-ecb6bcada39c)
+- Setup Fitbit
+- [Browser Extension Development Framework] (https://github.com/nyaggah/bedframe)
 1st
 - Changed the phone number on the ML account to current phone number 408-876-8802
 - [[30 Days of NLP]]
