@@ -1,4 +1,5 @@
-
+- 
+- [Learn Vim through Examples](https://learnbyexample.github.io/tips/vim-tip-16/)
 - [A C Compiler in 500 lines of Python](https://www.coursera.org/learn/introduction-to-generative-ai)
 - [Introduction to Generative AI]](https://www.coursera.org/learn/introduction-to-generative-ai
 - [Natural Langugage Specialization](https://www.coursera.org/specializations/natural-language-processing)
