@@ -1,0 +1,3 @@
+- Sep 15: Request from Sid for InfoAdmin account. Passed it on to Ramesh
+- Sep 14: Discussion with Bilal 
+- Sep 14 : Initiated requests for hosing the event to Exeter, KissFlow and Chargebee and all of them agreed
