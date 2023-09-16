@@ -20,6 +20,7 @@
 - [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning)
 - [Machine Learning Notebooks](https://github.com/ageron/handson-ml2)
 - [Dive into Deep Learning](https://d2l.ai/index.html)
+- [[Vectorization]]
 
 
 
