@@ -1,0 +1,5 @@
+- [What is Text Vectorization](https://vectorinstitute.ai/)
+- [Vector Institute for Artificial Intelligence] (https://vectorinstitute.ai/)
+- [Distributed Representation of Sentences and Documents](https://cs.stanford.edu/~quocle/paragraph_vector.pdf)
+- [NLP Pre-processing, Text Vectorization](https://www.einfochips.com/blog/nlp-text-vectorization/)
+- [Qdrant (read: quadrant) is a vector similarity search engine and vector database.](https://github.com/qdrant/qdrant)
