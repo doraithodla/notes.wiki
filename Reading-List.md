@@ -1,6 +1,6 @@
 Articles
 
-
+- [Three waves of AI - a DARPA docummdnt](https://www.darpa.mil/attachments/AIFull.pdf)
 - [Study Hacks Blog by Cal Neport](https://calnewport.com/blog/)
 - [Cargo Cult AI](https://queue.acm.org/detail.cfm?id=3595860)
 - [The Phsics of Readability](https://loup-vaillant.fr/articles/physics-of-readability)
