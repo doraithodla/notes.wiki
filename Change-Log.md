@@ -1,4 +1,5 @@
-- 
+- Back in Chennai. Even though it is hot. I love it. 
+- Chase payment
 - [Learn Vim through Examples](https://learnbyexample.github.io/tips/vim-tip-16/)
 - [A C Compiler in 500 lines of Python](https://www.coursera.org/learn/introduction-to-generative-ai)
 - [Introduction to Generative AI]](https://www.coursera.org/learn/introduction-to-generative-ai
