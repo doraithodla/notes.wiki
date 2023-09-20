@@ -1,0 +1,20 @@
+
+- Company does AI research and applications
+- Product Data Analysis
+- Goal is to make products better through Behavioral Analysis
+- People from gaming companies are most rigorous about BA
+- An approach to automation - find people-to-people collaboration points and replace one with automation
+- Behavioral data sets 
+- Self-improving products
+- Models as features
+- Surfacing what the model is doing
+- What are the Northstar metrics of the product
+- Product Analytics
+- Chat is a large input space and a large output space
+- [Reverse engineering co-pilot](https://thakkarparth007.github.io/copilot-explorer/posts/copilot-internals)
+- Models - large vs smaller models
+- Using embeddings for smaller models
+- What are the right events to analyze?
+- Using models to learn abstract concepts
+- Rapid model evolution
+- 
