@@ -1,5 +1,7 @@
 Podcasts
 
+Finished
+
 Title: Latent Space
 Jun 9, 2023
 From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang and Joe Reeve of Amplitude
@@ -7,6 +9,9 @@ From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang
 [Latent Space](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cubGF0ZW50LnNwYWNlL2ZlZWQ?sa=X&ved=0CAMQ4aUDahcKEwiI1OKN9beBAxUAAAAAHQAAAAAQAQ)
 
 [[Amplitude Podcase Notes]]
+
+To Read
+[The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
 
 Articles
 
