@@ -7,5 +7,5 @@
 - [[Writing Tech Blogs from Monica Lent]]
 - [[Ideas for ChatBots]]
 - [[Ideas for AI Projects]]
-
+- [[Terms and Concepts]]
 
