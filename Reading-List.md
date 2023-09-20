@@ -1,4 +1,15 @@
+Podcasts
+
+Title: Latent Space
+Jun 9, 2023
+From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang and Joe Reeve of Amplitude
+
+[Latent Space](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cubGF0ZW50LnNwYWNlL2ZlZWQ?sa=X&ved=0CAMQ4aUDahcKEwiI1OKN9beBAxUAAAAAHQAAAAAQAQ)
+
+[[Amplitude Podcase Notes]]
+
 Articles
+
 - [The path to detecting extraterrestrial life with astrophotonics](https://arxiv.org/pdf/2309.08732.pdf?fname=cm&font=TypeI)
 Exoplanets, astrophotonics, integrated photonics, photonic lanterns, beam combiners, spectrographs
 
