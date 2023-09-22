@@ -14,7 +14,7 @@ To Read
 [The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
 
 Articles
-
+- [RAG is more than embedding search](https://jxnl.github.io/instructor/blog/2023/09/17/rag-is-more-than-just-embedding-search/)
 - [The path to detecting extraterrestrial life with astrophotonics](https://arxiv.org/pdf/2309.08732.pdf?fname=cm&font=TypeI)
 Exoplanets, astrophotonics, integrated photonics, photonic lanterns, beam combiners, spectrographs
 
