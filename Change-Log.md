@@ -1,3 +1,4 @@
+- [[Research Assistant Notes and Milestone features]]
 - [what makes a great product roadmap](https://stephen.fm/how-to-evaluate-a-product-roadmap/)
 - [SeaGOAT is a local search tool search your codebase semantically](https://github.com/kantord/SeaGOAT)
 - Just reading and walking and ocassionally doing some work. There is no direct or indirect pressure to socialize or hang out. I really like this life. 
