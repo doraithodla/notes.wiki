@@ -1,19 +1,11 @@
 Podcasts
 
-Finished
-
-Title: Latent Space
-Jun 9, 2023
-From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang and Joe Reeve of Amplitude
-
-[Latent Space](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cubGF0ZW50LnNwYWNlL2ZlZWQ?sa=X&ved=0CAMQ4aUDahcKEwiI1OKN9beBAxUAAAAAHQAAAAAQAQ)
-
-[[Amplitude Podcase Notes]]
 
 To Read
 [The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
 
 Articles
+
 - [RAG is more than embedding search](https://jxnl.github.io/instructor/blog/2023/09/17/rag-is-more-than-just-embedding-search/)
 - [The path to detecting extraterrestrial life with astrophotonics](https://arxiv.org/pdf/2309.08732.pdf?fname=cm&font=TypeI)
 Exoplanets, astrophotonics, integrated photonics, photonic lanterns, beam combiners, spectrographs
@@ -298,4 +290,15 @@ From HN on how to keep current on AI.
 * https://news.ycombinator.com/item?id=35479853#35480788
 * https://news.ycombinator.com/reply?id=35480590&goto=item%3Fid%3D35479853%2335480590
 * https://www.ycombinator.com/apply/
+
+Finished
+
+Title: Latent Space
+Jun 9, 2023
+From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang and Joe Reeve of Amplitude
+
+[Latent Space](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cubGF0ZW50LnNwYWNlL2ZlZWQ?sa=X&ved=0CAMQ4aUDahcKEwiI1OKN9beBAxUAAAAAHQAAAAAQAQ)
+
+[[Amplitude Podcase Notes]]
+
 
