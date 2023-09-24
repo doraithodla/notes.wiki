@@ -1,4 +1,4 @@
-
+- 26th Sep - Have foundation models become commditized? [[Podcast Notes]]
 - [[Zoom meet with DS and Gokul on helping them set up an incubation center]]
 - [[Research Assistant Notes and Milestone features]]
 - [what makes a great product roadmap](https://stephen.fm/how-to-evaluate-a-product-roadmap/)
