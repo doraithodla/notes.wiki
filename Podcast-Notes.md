@@ -1,3 +1,19 @@
+Have foundation models become commditized? An iterview with SVP of Products
+
+- Don't compromise on talent
+- Make product simple and easy to use
+- (AI) services implementation will be big
+- Datametry
+- Domain specific wrappers on top of LLMs or AI APIs
+- Model compression
+- Logivty of models
+- Optionality (applications should use models through abstractions)
+- Attribution to every source of external data
+- Copilots may rule in the next 2 to 3 years
+- AI and Jobs - Firings is not happening next week 
+- Ultimate use of AI - "Productivity boost in every thing we do".
+
+
 Mark of First Mark Capital
 
 Favorite book topics
