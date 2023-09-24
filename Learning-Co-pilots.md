@@ -1,0 +1,3 @@
+- Co-pilots that let you learn better
+- Provide an interactive interface (starting with Chat)
+- Should be as easy as whatsApp conversation
