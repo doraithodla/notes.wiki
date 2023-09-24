@@ -1,3 +1,4 @@
+- [[Generative Models]]
 - [[On Learning]]
 - 26th Sep - Have foundation models become commditized? [[Podcast Notes]]
 - [[Zoom meet with DS and Gokul on helping them set up an incubation center]]
