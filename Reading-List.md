@@ -2,7 +2,8 @@ Podcasts
 
 
 To Read
-[The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
+24th Sep - [The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
+[A Beginner's Guide to Neural Mechanisms](https://www.neuralmechanisms.org/videolectures.html)
 
 Articles
 
