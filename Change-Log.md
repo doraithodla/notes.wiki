@@ -1,3 +1,4 @@
+- [[If ChatGPT can give company information why should we build one?]]
 - [[Generative Models]]
 - [[On Learning]]
 - 26th Sep - Have foundation models become commditized? [[Podcast Notes]]
