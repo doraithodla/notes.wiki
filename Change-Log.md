@@ -1,3 +1,4 @@
+- [[Experiments]]
 - [[Magnetic]]
 - [[If ChatGPT can give company information why should we build one?]]
 - [[Generative Models]]
