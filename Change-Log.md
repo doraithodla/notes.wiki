@@ -1,3 +1,5 @@
+- 10/2:[[Tests with high tech]]
+- 10/1: [[Started reading SciFi]]
 - [[Experiments]]
 - [[Magnetic]]
 - [[If ChatGPT can give company information why should we build one?]]
