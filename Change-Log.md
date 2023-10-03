@@ -1,3 +1,13 @@
+-Todo: Halt efforts for Research Assistant
+- Todo: Custom B2L
+- Focus on NLP workshops 
+- Work on the book
+- [[NLP 7th Oct Session]]
+
+1. Resumed reading Text Processing Cookbook with Python. Topics in Book Notes session
+2.  Where most of the pdf files are located on my hard drive - 
+C:\Users\dorai\To Read>
+
 - 10/2:[[Tests with high tech]]
 - 10/1: [[Started reading SciFi]]
 - [[Experiments]]
