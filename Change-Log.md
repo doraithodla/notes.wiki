@@ -1,4 +1,5 @@
--Todo: Halt efforts for Research Assistant
+- [[The Joy of Discovery]]
+- Todo: Halt efforts for Research Assistant
 - Todo: Custom B2L
 - Focus on NLP workshops 
 - Work on the book
