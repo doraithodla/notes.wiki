@@ -1,3 +1,4 @@
+- [[Building a ChatBot]]
 - [[The Joy of Discovery]]
 - Todo: Halt efforts for Research Assistant
 - Todo: Custom B2L
