@@ -1,3 +1,4 @@
+- [[Random Bits]]
 - [[LLMS for Intent Classification]]
 - [[RLHF]]
 - [[About the Book - Old]]
