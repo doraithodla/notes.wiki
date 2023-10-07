@@ -1,4 +1,4 @@
-
+- [[LLMS for Intent Classification]]
 - [[RLHF]]
 - [[About the Book - Old]]
 - I like my coffee. Filtered, not percolated, slightly lighter. It used to be the other way. I used to like strong thick coffee. Janu likes percolated coffee. It is stronger and while she brews it give off a burning smell. I am also slowly shifting towards tea. The typical Indian tea. Strange how tastes shift.
