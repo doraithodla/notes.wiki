@@ -1,3 +1,4 @@
+- [[About the Book - Old]]
 - I like my coffee. Filtered, not percolated, slightly lighter. It used to be the other way. I used to like strong thick coffee. Janu likes percolated coffee. It is stronger and while she brews it give off a burning smell. I am also slowly shifting towards tea. The typical Indian tea. Strange how tastes shift.
 - Janu got sour dough thins the day before. Very little sodium but very spciy. I caputred the information in my Google photos. 
 - Janu likes the book(reference), Sriram sent. I need to read it. Perpaps on Sundays. 
