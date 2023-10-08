@@ -1,3 +1,5 @@
+
+- Oxr 8th: [[The AI People]]
 - Sep 24: [[Learning Co-pilots]]
 - Aug 29: [[MicroApps for NLP Skill Development]]
 - Aug 17: [[Interview Agent]]
