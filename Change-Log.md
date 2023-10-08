@@ -1,3 +1,4 @@
+- [[500 lines or less]]
 - [[Best ChatGPT alternatives for Research]]
 - [[Random Bits]]
 - [[LLMS for Intent Classification]]
