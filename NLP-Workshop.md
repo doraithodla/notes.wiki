@@ -14,7 +14,7 @@
 
 ## Models and Applications
 - [[Intent Extraction]]/[[classification]] - See [[RASA]]
-- Entity Extraction - See [[RASA]]
+- [[Entity Extraction]] - See [[RASA]]
 - Action frames
 - Question Answering
 - Question Generation
