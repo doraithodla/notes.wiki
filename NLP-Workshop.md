@@ -13,8 +13,8 @@
 - Vectorization
 
 ## Models and Applications
-- Intent Extraction/classification
-- Entity Extraction
+- Intent Extraction/classification - See [[RASA]]
+- Entity Extraction - See [[RASA]]
 - Action frames
 - Question Answering
 - Question Generation
