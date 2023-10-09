@@ -1,3 +1,4 @@
+- [[NLP Workshop]]
 - [[[Practical AI Cross over]]
 - [[500 lines or less]]
 - [[Best ChatGPT alternatives for Research]]
