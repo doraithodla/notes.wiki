@@ -1,3 +1,4 @@
+- [[Two paths to revenue]]
 - [[NLP Workshop]]
 - [[[Practical AI Cross over]]
 - [[500 lines or less]]
