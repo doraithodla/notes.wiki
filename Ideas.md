@@ -1,3 +1,5 @@
+
+- Oct 12: [[Research Paper Translator]]
 - Oct 12: [[Explainer Generator]]
 - Oct 8th: [[The AI People]]
 - Sep 24: [[Learning Co-pilots]]
