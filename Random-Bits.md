@@ -1,3 +1,6 @@
+Notes from old notebooks
+- There are 18 million developers in the world. But only one in 1000 have expertise in AI' Mark Hammond 
+
 Oct 3,2023
 
 mundhinam paarthene
