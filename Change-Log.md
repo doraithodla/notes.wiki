@@ -1,3 +1,4 @@
+- [[Tech News Log]]
 - [[Two paths to revenue]]
 - [[NLP Workshop]]
 - [[[Practical AI Cross over]]
