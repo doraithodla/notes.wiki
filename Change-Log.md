@@ -1,7 +1,12 @@
 Found while reading [Jon Udell's blog post](https://thenewstack.io/how-to-use-llms-for-dynamic-documentation/)
 - [Searching on Github](https://docs.github.com/en/search-github/getting-started-with-searching-on-github/about-searching-on-github)
 - [Github - searching for repositories](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories)
+
+From LinkedIn InfoStream
 - [[Tech News Log]]
+
+## Revenue, Workshops
+
 - [[Two paths to revenue]]
 - [[NLP Workshop]]
 - [[[Practical AI Cross over]]
@@ -11,11 +16,8 @@ Found while reading [Jon Udell's blog post](https://thenewstack.io/how-to-use-ll
 - [[LLMS for Intent Classification]]
 - [[RLHF]]
 - [[About the Book - Old]]
-- I like my coffee. Filtered, not percolated, slightly lighter. It used to be the other way. I used to like strong thick coffee. Janu likes percolated coffee. It is stronger and while she brews it give off a burning smell. I am also slowly shifting towards tea. The typical Indian tea. Strange how tastes shift.
-- Janu got sour dough thins the day before. Very little sodium but very spciy. I caputred the information in my Google photos. 
-- Janu likes the book(reference), Sriram sent. I need to read it. Perpaps on Sundays. 
-- I like a certain routine. Get up aound 5 am, read a bit, walk a bit, make and drink coffee around 6:30 am, have breakfast around 8 or 8:30 and go back to work with occasional breaks to stretch (I heard it is a good thing). Have lunch around 1pm, take a nap around 2pm and wake up and have another bout of reading/working/talking. Generally I don't like being disturbed till 1pm. 5 am to 1pm is my work/read time. 
-- I sm influenced by the book Deep work and this summary [Complete Guide to Deep Work](https://todoist.com/inspiration/deep-work)
+- [[Personal Notes]]
+- I am influenced by the book Deep work and this summary [Complete Guide to Deep Work](https://todoist.com/inspiration/deep-work)
 - [[Building a ChatBot]]
 - [[The Joy of Discovery]]
 - Todo: Halt efforts for Research Assistant
