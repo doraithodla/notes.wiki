@@ -1,3 +1,4 @@
+- [Github - searching for repositories](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories)
 - [[Tech News Log]]
 - [[Two paths to revenue]]
 - [[NLP Workshop]]
