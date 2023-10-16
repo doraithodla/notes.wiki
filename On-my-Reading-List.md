@@ -1,1 +1,5 @@
-xx
+Modules to learn
+
+- feedparser
+- webbrowser
+- 
