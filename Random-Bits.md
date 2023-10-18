@@ -1,3 +1,7 @@
+
+Oct 18
+- [Michael Nielson](https://michaelnielsen.org/) - on augmenting memory and humans (the second is a hook since it resonates so much with Doug's ideas)
+
 Oct 14
 
 Applied AI can be a specialty. Started the site microapps.ai.
