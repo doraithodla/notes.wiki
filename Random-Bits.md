@@ -1,3 +1,5 @@
+Oct 19
+[Deep Learnging Calculus Videos](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 
 Oct 18
 - [Michael Nielson](https://michaelnielsen.org/) - on augmenting memory and humans (the second is a hook since it resonates so much with Doug's ideas)
