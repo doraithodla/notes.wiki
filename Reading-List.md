@@ -1,5 +1,5 @@
 -[[Meta - Tools for finding books]]
-
+- [The foundation model Transparency Index](https://crfm.stanford.edu/fmti/)
 
 Podcasts
 
