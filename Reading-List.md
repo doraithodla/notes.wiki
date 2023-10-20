@@ -1,10 +1,12 @@
--[[Meta - Tools for finding books]]
-- [The foundation model Transparency Index](https://crfm.stanford.edu/fmti/)
 
+## To Read
+
+### Oct 20
+- [The foundation model Transparency Index](https://crfm.stanford.edu/fmti/)
+- [The Geometry of Truth](https://saprmarks.github.io/geometry-of-truth/dataexplorer/)
 Podcasts
 
 
-To Read
 24th Sep - [The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code](The OpenAI API can be applied to virtually any task that requires understanding or generating natural language and code.)
 [A Beginner's Guide to Neural Mechanisms](https://www.neuralmechanisms.org/videolectures.html)
 
@@ -40,7 +42,7 @@ Books (Recommended on Reddit)
 - The Enterpreneurship Equation by Carol Roth
 - Turning the Flywheel by Jim Collins
 - Built to Sell
-
+-[[Meta - Tools for finding books]]
 Blogs/Articles/Papers
 
 Books
