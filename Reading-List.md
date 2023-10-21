@@ -1,6 +1,8 @@
 
 ## To Read
 
+### Oct 21
+- [Applications of Vectors](https://www.instapaper.com/text?u=https%3A%2F%2Ftestbook.com%2Fmaths%2Fapplication-of-vector)
 ### Oct 20
 - [The foundation model Transparency Index](https://crfm.stanford.edu/fmti/)
 - [The Geometry of Truth](https://saprmarks.github.io/geometry-of-truth/dataexplorer/)
