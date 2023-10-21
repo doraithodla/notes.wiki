@@ -9,4 +9,10 @@
 - The anatomy of question answering systems
 - computational linguistics
 - Summarization vs Q&A
+- Language powered interactions
+- Chatbot KPIs (activation rate)
+- Learnable Programming
+- Programming as a way of thinking
+- Explorable Explorations
+- 
 - 
