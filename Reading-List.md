@@ -27,7 +27,9 @@ Exoplanets, astrophotonics, integrated photonics, photonic lanterns, beam combin
 
 - [[Topics to Learn/Write About]]
 
-Books (Recommended on Reddit)
+Books (Recommended)
+- LEGO mindstorms
+- Hypercard - Bill Atkinson
 - [[ML Architecture]]
 - [[The hundred page Machine Learning Book]]
 - Start with No
@@ -48,6 +50,7 @@ Books (Recommended on Reddit)
 Blogs/Articles/Papers
 
 Books
+- 
 - [Understanding Deep Learing](https://udlbook.github.io/udlbook/)
 - Art of Probability by Hamming.
 - Calculus by Spivak.
