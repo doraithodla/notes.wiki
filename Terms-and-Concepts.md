@@ -1,1 +1,8 @@
 - Llama index, a data structure that enables fast and efficient nearest-neighbor search in high-dimensional spaces.
+- Conditional Random Fields
+- Sequence predictions
+- Discremenation classifiers
+- Semantic Understanding
+- Sarcasm Detection
+- Large scale knowledge extraction from the web
+- Dialog sysystems
