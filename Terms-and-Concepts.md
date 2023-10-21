@@ -6,3 +6,7 @@
 - Sarcasm Detection
 - Large scale knowledge extraction from the web
 - Dialog sysystems
+- The anatomy of question answering systems
+- computational linguistics
+- Summarization vs Q&A
+- 
