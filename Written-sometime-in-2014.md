@@ -1,6 +1,8 @@
 
 
-* 30th July
+-Brain image analysis - Find the brain images of various life forms and diff them
+- 
+
 * Analyze news 
 * Get one para from each news article (get articles from RSS feeds of major news papers)
 * Calculate the stats
