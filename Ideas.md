@@ -1,3 +1,4 @@
+- OCT 25: AI in 50 diagrams (book)
 - Oct 16: [[Form Markup Language]]
 - Oct 16: [[Skill Assistant]]
 - Oct 13: [[Wikipedia chatbot]]
