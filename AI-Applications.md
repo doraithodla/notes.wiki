@@ -1,0 +1,3 @@
+- [[AI for Education]]
+- [[AI for Skill Building]]
+- [[AI for Marketing]]
