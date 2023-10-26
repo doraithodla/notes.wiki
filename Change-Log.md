@@ -1,3 +1,6 @@
+Oct 26
+- Started on QT for desktop UI of Python programs (Goal: Make my own extendible NotesApp)
+
 Oct 25
 - python Click library - a cooand line library
 - https://www.thehugoawards.org/hugo-history/2023-hugo-awards/
