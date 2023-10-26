@@ -1,4 +1,7 @@
 - OCT 25: AI in 50 diagrams (book)
+- Oct 23: https://docs.llamaindex.ai/en/latest/end_to_end_tutorials/use_cases.html
+- Oct: https://spacy.io/usage/spacy-101
+- [[AI for Education - ChatGPT session]]
 - Oct 16: [[Form Markup Language]]
 - Oct 16: [[Skill Assistant]]
 - Oct 13: [[Wikipedia chatbot]]
