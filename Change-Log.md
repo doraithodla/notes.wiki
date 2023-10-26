@@ -1,6 +1,7 @@
 Oct 25
 - python Click library - a cooand line library
 - https://www.thehugoawards.org/hugo-history/2023-hugo-awards/
+- [[AI for Marketing]]
 
 Found while reading [Jon Udell's blog post](https://thenewstack.io/how-to-use-llms-for-dynamic-documentation/)
 - [Searching on Github](https://docs.github.com/en/search-github/getting-started-with-searching-on-github/about-searching-on-github)
