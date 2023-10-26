@@ -1,5 +1,10 @@
 - [[Todo]]
+
+## AI Applications in various fields
+- [[AI for Skill Building]]
 - [[Letters to Self]]
+
+## Notes
 - [Notes on Random Topics](https://github.com/doraithodla/notes/wiki/Notes-on-Random-Topics)
 - [[Learning]]
 - [[Teaching]]
