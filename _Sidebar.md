@@ -2,8 +2,6 @@
 - [[AI Applications]]
 - [ChangeLog](https://github.com/doraithodla/notes/wiki/Change-Log)
 - [NLP Workshop](https://github.com/doraithodla/notes/wiki/NLP-Workshop)
-- [MicroApps for AI](https://github.com/doraithodla/notes/wiki/Micor-Apps-for-AI)
-- [ChatBots](https://github.com/doraithodla/notes/wiki/Building-a-ChatBot)
 - [Product tracker](https://github.com/doraithodla/notes/wiki/A-product-tracker)
 - [Ideas](https://github.com/doraithodla/notes/wiki/Ideas)
 - [[Letters to self]] 
