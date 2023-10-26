@@ -1,5 +1,11 @@
 Oct 26
 - Started on QT for desktop UI of Python programs (Goal: Make my own extendible NotesApp)
+- Started on [[Python Machine Learning - Third Edition: Machine Learning and Deep Learning with Python]]
+
+By 
+[Sebastian Raschka](https://www.scribd.com/author/522037983/Sebastian-Raschka)
+ and 
+[Vahid Mirjalili](https://www.scribd.com/author/544043567/Vahid-Mirjalili)Machine Learning by Sebastian
 
 Oct 25
 - python Click library - a cooand line library
