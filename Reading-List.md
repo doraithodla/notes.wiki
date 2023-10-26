@@ -1,5 +1,7 @@
 
 ## To Read
+Not all, but some
+https://www.scribd.com/read/662388090/Summary-Review-of-The-100-Best-Non-Fiction-Books
 
 ### Oct 21
 - [Cornel Virtual Workshop](https://cvw.cac.cornell.edu/topics)
