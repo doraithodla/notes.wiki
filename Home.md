@@ -1,4 +1,5 @@
 - [[Todo]]
+- [[An App per Week]]
 
 ## AI Applications in various fields
 - [[AI for Skill Building]]
