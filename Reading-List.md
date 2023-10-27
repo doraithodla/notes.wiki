@@ -3,6 +3,9 @@
 Not all, but some
 https://www.scribd.com/read/662388090/Summary-Review-of-The-100-Best-Non-Fiction-Books
 
+### Oct 27
+- [[## Naval's recommended reading]]
+
 ### Oct 21
 - [Cornel Virtual Workshop](https://cvw.cac.cornell.edu/topics)
 - [Applications of Vectors](https://www.instapaper.com/text?u=https%3A%2F%2Ftestbook.com%2Fmaths%2Fapplication-of-vector)
