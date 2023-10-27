@@ -1,3 +1,4 @@
+- [[Deep Work]]
 - [[Generative AI Book Notes]]
 - [[Transformer Book Notes]]
 - [[Reading List of articles and notes from podcasts]]
