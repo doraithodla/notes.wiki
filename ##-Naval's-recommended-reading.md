@@ -1,22 +1,22 @@
-[Seven Brief Lessons On Physics](https://www.amazon.com/gp/product/0399184414/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0399184414&linkId=a04bf3dd8e1a9064b97800697d6a1964)
-[Sapiens: A Brief History of Humankind](https://www.amazon.com/gp/product/0062316095/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0062316095&linkId=0b49f2329706204ed6f0f06b9061f9aa)
-[The Book of Life](https://www.amazon.com/gp/product/0060648791/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0060648791&linkId=3da9031eacbdfeafdb92d077d89c0475)
-[René Girard’s Mimetic Theory](https://www.amazon.com/gp/product/1611860776/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1611860776&linkId=04e6bf8515970d003ade61a2de3c07e6)
-[Tools of Titans](https://www.amazon.com/gp/product/1328683788/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1328683788&linkId=7521d13b0dea7bc5707ec32e213c790e)
-[Stories of Your Life and Others](https://www.amazon.com/gp/product/1101972122/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1101972122&linkId=673894d8d9e5d1f6201e75a231a5fb99)
-[Thermoinfocomplexity: A New Theory: Origin of Life and Evolution of Complex Adaptive Systems](https://www.amazon.com/gp/product/0989529762/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0989529762&linkId=b25246514fb10ef922793a4d92344936)
-[Pre-Suasion: A Revolutionary Way to Influence and Persuade](https://www.amazon.com/gp/product/1501109790/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1501109790&linkId=4f0dfa2dea4d0bb831ac688d33ec7636)
-[The Lessons of History](https://www.amazon.com/gp/product/143914995X/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=143914995X&linkId=81204a90ca978d9b371ad586132b01a2)
-[The Story of Philosophy](https://www.amazon.com/gp/product/0671739166/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0671739166&linkId=4d0be7b37b277aefe047df3979efd158)
-[God’s Debris: A Thought Experiment](https://www.amazon.com/gp/product/0740747878/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0740747878&linkId=d733cd81381d69361cf6d693ab507994)
-[The Undercover Economist](https://www.amazon.com/gp/product/0345494016/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0345494016&linkId=01df56b6c1a142a043b34350a54ba749)
-[Feynman, Perfectly Reasonable Deviations](https://www.amazon.com/gp/product/0465023711/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0465023711&linkId=c1337984543f8f05f1102f97b499cf73)
-[Genius: The Life and Science of Richard Feynman](https://www.amazon.com/gp/product/0679747044/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0679747044&linkId=5f6f3747d0eb5630a381b1f48bb39f9d)
-[The Evolution of Everything](https://www.amazon.com/gp/product/0062296019/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0062296019&linkId=a74ec567dbe0751a72c27041e286a497)
-[The Three-Body Problem](https://www.amazon.com/gp/product/0765382032/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0765382032&linkId=4106252c92e815d2a33c5d49fde25e3c)
-[Man’s Search for Meaning](https://www.amazon.com/gp/product/080701429X/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=080701429X&linkId=bd3948a219eff7231eea6ebc67021008)
-[Sex at Dawn: How We Mate, Why We Stray, and What It Means for Modern Relationships](https://www.amazon.com/gp/product/0061707813/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0061707813&linkId=5e916879fdaea37e272575743617557c)
-[Superintelligence: Paths, Dangers, Strategies](https://www.amazon.com/gp/product/0198739834/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0198739834&linkId=7b5048ab0299da2de79d81dadcff5ec6)
-[The Art of Manipulation](https://www.amazon.com/gp/product/0385270070/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0385270070&linkId=0055d1fd28b60e5065542e89364d6cc7)
-[Thing Explainer](https://www.amazon.com/gp/product/0544668251/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=farnamstreet-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0544668251&linkId=9fc37bc4083f8a255369b9b8f8212ff5)
+- [Seven Brief Lessons On Physics]
+- [Sapiens: A Brief History of Humankind]
+- [The Book of Life]
+- [René Girard’s Mimetic Theory]
+- [Tools of Titans]
+- [Stories of Your Life and Others]
+- [Thermoinfocomplexity: A New Theory: Origin of Life and Evolution of Complex Adaptive Systems]
+- [Pre-Suasion: A Revolutionary Way to Influence and Persuade]
+- [The Lessons of History]
+- [The Story of Philosophy]
+- [God’s Debris: A Thought Experiment]
+- [The Undercover Economist]
+- [Feynman, Perfectly Reasonable Deviations]
+- [Genius: The Life and Science of Richard Feynman]
+- [The Evolution of Everything]
+- [The Three-Body Problem]
+- [Man’s Search for Meaning]
+- [Sex at Dawn: How We Mate, Why We Stray, and What It Means for Modern Relationships]
+- [Superintelligence: Paths, Dangers, Strategies]
+- [The Art of Manipulation]
+- [Thing Explainer]
 Want even more Naval? He’s been chatting on Periscope, and we have edited transcripts [[First](https://s3.ca-central-1.amazonaws.com/fsmisc/Naval+Ravikant+Periscope+1.pdf), [Second](https://s3.ca-central-1.amazonaws.com/fsmisc/Naval+Ravikant+Periscope+2.pdf)].
