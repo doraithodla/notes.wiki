@@ -1,3 +1,6 @@
+[Deep work Philoaophies](https://todoist.com/inspiration/deep-work)
+
+
 1 Chain Method: Jerry Seinfeld uses this method to stay productive. If he writes jokes that day, he marks a red X on the calendar. After a few days, you have a chain. The longer the chain gets, the more motivated you are to not break it.
 
 2.Brain Chappel’s method: Wake up early and dedicate the first part of the morning to deep work. The time is scheduled; every day at the same time block he is committed to deep work. The scheduled time is more effective than throwing in 90 minute sessions whenever possible. Human nature
