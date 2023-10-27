@@ -1,4 +1,11 @@
+1 Chain Method: Jerry Seinfeld uses this method to stay productive. If he writes jokes that day, he marks a red X on the calendar. After a few days, you have a chain. The longer the chain gets, the more motivated you are to not break it.
 
+2.Brain Chappel’s method: Wake up early and dedicate the first part of the morning to deep work. The time is scheduled; every day at the same time block he is committed to deep work. The scheduled time is more effective than throwing in 90 minute sessions whenever possible. Human nature
+—at least in the era we’re in now—is distracted, so lesser tasks will often fill the time.
+
+3.This method works better for people with lots of different things on their schedule. Some gets done every day, but you can also take care of other obligations.
+
+4. Self control plays a huge role in the effectiveness of this method. One needs to fight distractions to make sure the deep work time is uninterrupted.
 
 Deep Work, Rules for Focused Success in a Distracted World
 Cal Newport
