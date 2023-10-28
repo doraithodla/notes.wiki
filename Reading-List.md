@@ -1,10 +1,10 @@
 
-## To Read
-Not all, but some
-https://www.scribd.com/read/662388090/Summary-Review-of-The-100-Best-Non-Fiction-Books
 
 ### Oct 27
 - [[## Naval's recommended reading]]
+- Evolution of everything
+- [[ Fynmann - 6 easy steps]]
+-- [[Naval Ravikanth - The Almanac]]
 
 ### Oct 21
 - [Cornel Virtual Workshop](https://cvw.cac.cornell.edu/topics)
@@ -319,4 +319,7 @@ From RLHF to RLHB: The Case for Learning from Human Behavior - with Jeffrey Wang
 
 [[Amplitude Podcase Notes]]
 
+## To Read
+Not all, but some
+https://www.scribd.com/read/662388090/Summary-Review-of-The-100-Best-Non-Fiction-Books
 
