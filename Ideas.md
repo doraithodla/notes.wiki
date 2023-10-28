@@ -1,4 +1,7 @@
-- OCT 25: AI in 50 diagrams (book)
+- Oct 28: [[Create data set from Google alerts]]
+- [[Oct 24: Space Analysis]]
+- Oct 23: [[Linked Notes]]
+- OCT 25: [[AI in 50 diagrams (book)]]
 - Oct 23: https://docs.llamaindex.ai/en/latest/end_to_end_tutorials/use_cases.html
 - Oct: https://spacy.io/usage/spacy-101
 - [[AI for Education - ChatGPT session]]
