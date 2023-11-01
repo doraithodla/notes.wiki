@@ -2,6 +2,8 @@ Nov
 
 - Nov 1: [[Idea Product Architect]]
 - Nov 1: [ChatApp Find your skill gap]
+
+- Oct - from a podcast [[on chat intelligence]]
 - Oct 28: [[Create data set from Google alerts]]
 - [[Oct 24: Space Analysis]]
 - Oct 23: [[Linked Notes]]
