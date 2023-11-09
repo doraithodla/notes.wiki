@@ -1,3 +1,7 @@
+
+Nov 9
+- [[Health Log]]
+
 Oct 26
 - May not use QT. Trying easygui.
 - Started on QT for desktop UI of Python programs (Goal: Make my own extendible NotesApp)
