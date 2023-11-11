@@ -1,5 +1,6 @@
 - [[Todo]]
 - [[An App per Week]]
+- [[Health Log]]
 
 ## AI Applications in various fields
 - [[AI for Skill Building]]
