@@ -1,4 +1,5 @@
 Nov 11
+- [[Teaching Python Reflections and Notes]]
 - [[Product Research Assistant]]
 - [[Ecosystem Analysis]]
 - Downloaded [[Protege]]
