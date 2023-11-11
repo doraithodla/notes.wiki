@@ -1,4 +1,5 @@
 Nov 11
+- [[Word2Vec]]
 - [[Emacs]]
 - [[Teaching Python Reflections and Notes]]
 - [[Product Research Assistant]]
