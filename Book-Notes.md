@@ -1,3 +1,4 @@
+- [[NLP with PyTorch]]
 - [[Deep Work]]
 - [[Generative AI Book Notes]]
 - [[Transformer Book Notes]]
