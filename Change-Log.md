@@ -1,4 +1,5 @@
 Nov 11
+- [If you could have only one programming book on your bookshelf](https://softwareengineering.stackexchange.com/questions/870/if-you-could-only-have-one-programming-related-book-on-your-bookshelf-what-would)
 - [[Word2Vec]]
 - [[Emacs]]
 - [[Teaching Python Reflections and Notes]]
