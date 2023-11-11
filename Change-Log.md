@@ -1,4 +1,5 @@
 Nov 11
+- Downloaded [[Portege]]
 - [[Nobody cares about your blogs]]
 - [Creating a Chatbot with PyTorch](https://studentsxstudents.com/creating-a-chatbot-with-pytorch-495622d77481)
 - Does language represent thought? A blog post
