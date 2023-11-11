@@ -1,4 +1,5 @@
 Nov 11
+- [[Product Research Assistant]]
 - [[Ecosystem Analysis]]
 - Downloaded [[Protege]]
 - [[Nobody cares about your blogs]]
