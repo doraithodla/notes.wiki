@@ -1,3 +1,6 @@
+Nov 11
+- [Creating a Chatbot with PyTorch](https://studentsxstudents.com/creating-a-chatbot-with-pytorch-495622d77481)
+- Does language represent thought? A blog post
 
 Nov 9
 - [[Health Log]]
