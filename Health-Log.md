@@ -11,11 +11,11 @@ A normal blood sodium level is between 135 and 145 milliequivalents per liter (m
 Symptoms
 Hyponatremia signs and symptoms may include:
 
-Nausea and vomiting
-Headache
-Confusion
-Loss of energy, drowsiness and fatigue
-Restlessness and irritability
-Muscle weakness, spasms or cramps
-Seizures
-Coma
+- Nausea and vomiting
+- Headache
+- Confusion 
+- Loss of energy, drowsiness and fatigue
+- Restlessness and irritability
+- Muscle weakness, spasms or cramps
+- Seizures
+- Coma
