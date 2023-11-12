@@ -19,3 +19,6 @@ Hyponatremia signs and symptoms may include:
 - Muscle weakness, spasms or cramps
 - Seizures
 - Coma
+
+From Healthline (https://www.healthline.com/health/hyponatremia#diagnosis)
+
