@@ -1,3 +1,7 @@
+Nov 12
+- If you are not able to do what you take pleasure in doing, what is the reason for existence? He was talking about my 97 old MIL who passed away a couple of days ago.  Makes sense.
+When I am not able to help startups, students, create products or provide useful advice, I need to go too. It is not 90s but 70s or 80s should be fine too. 
+
 Nov 11
 - [If you could have only one programming book on your bookshelf](https://softwareengineering.stackexchange.com/questions/870/if-you-could-only-have-one-programming-related-book-on-your-bookshelf-what-would)
 - [[Word2Vec]]
