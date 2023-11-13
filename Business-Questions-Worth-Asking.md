@@ -36,7 +36,8 @@ Customers & value props
 * Are we doing too much marketing (waving our arms) and not enough branding (building trust)?
 * For service companies: Are we maximizing our addressable market?
 * What’s our unfair advantage?
-* Trends
+
+Trends
 * Where will the profits be in the future?
 * How do we embrace the transition to [trend] and growth of [trend]?
 * What trends are we best positioned to take advantage of?
