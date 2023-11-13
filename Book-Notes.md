@@ -1,3 +1,4 @@
+- [[Modern Generative AI with ChatGPT]]
 - [[NLP with PyTorch]]
 - [[Deep Work]]
 - [[Generative AI Book Notes]]
