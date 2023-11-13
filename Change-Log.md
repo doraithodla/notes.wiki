@@ -1,3 +1,11 @@
+Nov 13
+- [Awesome GPTs](https://github.com/taranjeet/awesome-gpts)
+- [The joy of computer history books](https://fabiensanglard.net/joy/index.html)To make it to my list of favorites, a book should have at least one of these attributes.
+
+- Being well researched. The author will have gathered multiple sources to confirm events.
+- Not fall into the cult of personality ("looks at this genius") trap. Dictated autobiographies make me cringe. Nobody is perfect and if the work genuinely mentions mistakes, it is a good sign.
+- Allow me to live something I did not experience (e.g: Ultima Online which France internet prices forbade)
+
 Nov 12
 - If you are not able to do what you take pleasure in doing, what is the reason for existence? He was talking about my 97 old MIL who passed away a couple of days ago.  Makes sense.
 When I am not able to help startups, students, create products or provide useful advice, I need to go too. It is not 90s but 70s or 80s should be fine too. 
