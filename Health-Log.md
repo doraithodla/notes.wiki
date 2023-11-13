@@ -3,7 +3,7 @@ https://en.wikipedia.org/wiki/Hemoglobin
 
 - [Health Benefits of Onions](https://www.webmd.com/diet/health-benefits-onions)
 
-Sodium
+## Sodium
 [Effect of low sodium levels](https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711)
 
 A normal blood sodium level is between 135 and 145 milliequivalents per liter (mEq/L). Hyponatremia occurs when the sodium in your blood falls below 135 mEq/L.
@@ -22,3 +22,7 @@ Hyponatremia signs and symptoms may include:
 
 From Healthline (https://www.healthline.com/health/hyponatremia#diagnosis)
 
+## Protein
+https://www.healthline.com/nutrition/best-nuts-for-keto#TOC_TITLE_HDR_5
+
+https://www.eatingwell.com/article/291485/10-foods-with-more-protein-than-an-egg/
