@@ -1,6 +1,7 @@
 Nov 15
 
 Nov 15
+- [[How to Learn Mathematics]]
 - Todo: Draw money using new card to test it
 - Todo: Connect card to GPay
 - Todo:Pay Ashish 40K
