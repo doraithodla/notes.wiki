@@ -1,3 +1,187 @@
+Nov 15
+
+Nov 15
+- Todo: Draw money using new card to test it
+- Todo: Connect card to GPay
+- Todo:Pay Ashish 40K
+
+- Woke up. Could not go back to sleep. Sat for a while trying to sleep and finally woke up to check mail and write this document
+-  Personal: Visit to Dr. Dinesh to clarify questions on [[Liver Transplantation]]
+79 Engineering blogs to level up your system design skills
+Many people have asked me about good engineering blogs. Here is my list of favorites and a more comprehensive list.
+
+My personal favorite
+Netflix TechBlog
+
+* Uber Blog 
+
+* The Cloudflare Blog
+
+* Engineering at Meta
+
+* LinkedIn Engineering
+
+* AWS Architecture Blog 
+
+* Stripe Blog: Engineering
+
+* Discord Blog: Engineering & Developers
+
+* Slack Engineering
+
+* The complete list
+* Here is a list of engineering blogs from well-known large companies and startups. Please let us know if we have missed anything.
+
+* Asana Engineering Blog
+
+* Atlassian Developer
+
+* Auth0 Blog
+
+* AWS News Blog
+
+* Booking.com Tech Blog
+
+* Canva Engineering Blog
+
+* Cloudera Blog 
+
+* Cockroach Labs Blog 
+
+* Coinbase Blog
+
+* Confluent Blog 
+
+* Credit Karma Engineering 
+
+* Databricks Blog 
+
+* Docker Blog
+
+* DoorDash Engineering 
+
+* Dropbox Tech Blog
+
+* Ebay Inc. Tech Blog
+
+* Elastic Blog
+
+* Eventbrite Engineering 
+
+* Expedia Group Tech Blog
+
+* GitHub Engineering
+
+* Grab Tech
+
+* Grafana Labs Blog
+
+* Groupon Product and Engineering
+
+* Gusto Engineering
+
+* Heroku Blog
+
+* HubSpot Product Team & Engineering 
+
+* Indeed Engineering 
+
+* Building at Instacart
+
+* Instagram Engineering
+
+* Intel Technical Library
+
+* Jane Street Tech Blog
+
+* Khan Academy Engineering
+
+* LINE Engineering
+
+* Lyft Engineering
+
+* Mixpanel Engineering
+
+* Nextdoor Engineering
+
+* Nvidia Blog
+
+* Okta Developer
+
+* The Paypal Technology Blog
+
+* Pinterest Engineering
+
+* Postman Blog
+
+* PubNub Blog
+
+* Engineering at Quora
+
+* Rapid Blog
+
+* RedditEng
+
+* Red Hat Developer Blog
+
+* Riot Games Technology 
+
+* Snap Engineering
+
+* Shopify Engineering
+
+* Square Corner Blog
+
+* Squarespace Engineering
+
+* Stack Overflow Engineering 
+
+* Stitch Fix Technology
+
+* SurveyMonkey Engineering 
+
+* ThoughtWorks Insights
+
+* Thumbtack Engineering
+
+* Timescale Blog
+
+* Tinder Tech Blog
+
+* Toptal Blog
+
+* Twilio Blog
+
+* Twitter Engineering
+
+* Twitch Blog
+
+* Wayfair Tech Blog
+
+* Yelp Engineering Blog
+
+* The Zapier Engineering Blog
+
+* Zendesk Engineering 
+
+* Zillow Tech Hub
+
+* Zomato BlogZoom Developer Blog
+
+* Zoom Developer Blog
+
+* Zynga Engineering Blog
+
+Nov 14
+
+- Visit to Dr MS
+- Purchase of new phone
+- Purchase of new Galaxy Tablet
+- Conversation with Annie
+- Testing Python Assessment GPT that Ashsih developed
+- Document - Part-2 or Beginner NLP Workshop
+- Debit card for the new account.
+
 Nov 13
 - [Awesome GPTs](https://github.com/taranjeet/awesome-gpts)
 - [The joy of computer history books](https://fabiensanglard.net/joy/index.html)To make it to my list of favorites, a book should have at least one of these attributes.
@@ -5,6 +189,7 @@ Nov 13
 - Being well researched. The author will have gathered multiple sources to confirm events.
 - Not fall into the cult of personality ("looks at this genius") trap. Dictated autobiographies make me cringe. Nobody is perfect and if the work genuinely mentions mistakes, it is a good sign.
 - Allow me to live something I did not experience (e.g: Ultima Online which France internet prices forbade)
+NOV 14
 
 Nov 12
 - If you are not able to do what you take pleasure in doing, what is the reason for existence? He was talking about my 97 old MIL who passed away a couple of days ago.  Makes sense.
@@ -226,3 +411,194 @@ Before 6/26
 - Making of a video
 - Stanford Lecture on NLP -1
 - CFG and PCFG research (inpired by [[NLP Cookbook]])
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
