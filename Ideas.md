@@ -1,5 +1,5 @@
 Nov
-
+- Nov 16: [[Scan reports and generate visualizations]]
 - Nov 1: [[Idea Product Architect]]
 - Nov 1: [ChatApp Find your skill gap]
 
