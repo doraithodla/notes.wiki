@@ -1,4 +1,12 @@
-Nov 15
+Nov 24
+- Community: Answering a question on LinkedIn. Kind of frustrating. Does not let you edit. 
+- Microproduct: [[Ideas on  term extractionn]] (if there is interest)
+
+
+Nov 23
+- Work: Wrote Key Term extraction for TiE. Can do it for other incubators. 
+- Writing: Started a series on Me and my family. The first is me and Janu (about 500 words). Need to clean up and turn it into an audio recording. 
+- Reading: More (50 pages) of Naval Navikanth Almanac
 
 Nov 15
 - [[How to Learn Mathematics]]
