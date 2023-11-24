@@ -1,5 +1,5 @@
 ### Nov 23
-[Teaching Small Language Models how to Lear](https://arxiv.org/pdf/2311.11045.pdf?fname=cm&font=TypeI)
+[Teaching Small Language Models how to Learn](https://arxiv.org/pdf/2311.11045.pdf?fname=cm&font=TypeI)
 A Microsoft paper. The product prototype name is Orca 2. Heard a podcast about it in Seattle. 
 
 ### Oct 27
