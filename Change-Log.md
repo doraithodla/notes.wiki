@@ -1,3 +1,8 @@
+Dec 4
+- Work: List of [[wORK items with Ashish]]
+- Discussion on Dev Camp
+- Updated [[Todo list]]
+
 Nov 24
 - Community: Answering a question on LinkedIn. Kind of frustrating. Does not let you edit. 
 - Microproduct: [[Ideas on  term extractionn]] (if there is interest)
