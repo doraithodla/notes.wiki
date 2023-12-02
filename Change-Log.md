@@ -1,5 +1,5 @@
 Dec 4
-- Work: List of [[wORK items with Ashish]]
+- Work: Discussion of [[Work items with Ashish]]
 - Discussion on Dev Camp
 - Updated [[Todo list]]
 
