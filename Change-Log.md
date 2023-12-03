@@ -1,4 +1,16 @@
-Dec 4
+DEc 4
+I was invited to collaborately contribute on a post in LinkedIn.  I am not an expert but went there to look there anyway. Here are the templates. 
+What templates can help you create a product development roadmap?
+Powered by AI and the LinkedIn community
+
+- [[Vision template]]
+- [[Theme template]]
+- [[Timeline template]]
+- [[Priority template]]
+- [[Status template]]
+
+
+Dec 2
 - work: [Reverse Engineeing GPT] (https://community.openai.com/t/reverse-engineering-gpts-and-grabbing-knowledge-files/537961)
 - Work: Discussion of [[Work items with Ashish]]
 - Discussion on Dev Camp
