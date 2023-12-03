@@ -25,6 +25,6 @@ Hyponatremia signs and symptoms may include:
 From Healthline (https://www.healthline.com/health/hyponatremia#diagnosis)
 
 ## Protein
-https://www.healthline.com/nutrition/best-nuts-for-keto#TOC_TITLE_HDR_5
-
-https://www.eatingwell.com/article/291485/10-foods-with-more-protein-than-an-egg/
+- [[High Protein Diet]]
+- [Best Nuts for Keto](https://www.healthline.com/nutrition/best-nuts-for-keto#TOC_TITLE_HDR_5)
+- [10 foods with more protein than egg](https://www.eatingwell.com/article/291485/10-foods-with-more-protein-than-an-egg/)
