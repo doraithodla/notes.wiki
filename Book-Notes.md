@@ -1,3 +1,4 @@
+- [[Professor Maxwell's Duplicitous Demon: The Life and Science of James Clerk Maxwell Written by Brian Clegg]] 
 - [[Modern Generative AI with ChatGPT]]
 - [[NLP with PyTorch]]
 - [[Deep Work]]
