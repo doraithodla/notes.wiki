@@ -1,7 +1,7 @@
 DEc 4
-I was invited to collaborately contribute on a post in LinkedIn.  I am not an expert but went there to look there anyway. Here are the templates. 
-What templates can help you create a product development roadmap?
-Powered by AI and the LinkedIn community
+
+I was invited to collaboratively contribute to a post on LinkedIn a couple of days ago.  I am not an expert but went there to look there anyway. Here are the templates. What templates can help you create a product development roadmap?
+
 
 - [[Vision template]]
 - [[Theme template]]
