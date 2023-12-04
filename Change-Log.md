@@ -9,6 +9,19 @@ I was invited to collaboratively contribute to a post on LinkedIn a couple of da
 - [[Priority template]]
 - [[Status template]]
 
+My contribution
+
+Diagrams are a great way to visualize and communicate information. I am a big fan of informal diagrams. 
+
+Informal diagrams are easy to draw, and have short texts. My favorite one is Lean Canvas by Ash Maurya.
+https://www.businessmodelcompetition.com/ash-maurya--lean-canvas.html
+
+I reuse the diagram in several ways. 
+
+I start with the Problem, Solution, and Early Adopters. 
+I drill down on Early Adopters' problems and pick one.
+I pick the channels through which you can reach them. 
+I look at alignment to see whether we have the competencies to build solutions. To do that we look at the competition and our unique value 
 
 Dec 2
 - work: [Reverse Engineeing GPT] (https://community.openai.com/t/reverse-engineering-gpts-and-grabbing-knowledge-files/537961)
