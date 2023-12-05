@@ -1,8 +1,11 @@
+Dec 5
+- No internet due to cyclone. Spent time catching up with some reading of physical books. Did not go that well. 
+
 DEc 4
 
-- Started The Book of Why by Judea Pearl [[Book Notes]]
+- Started "The Book of Why" by Judea Pearl [[Book Notes]]
 
-- Finished the book on Maxwell. A fascinating story [[Book Notes]] here.
+- I finished the book on Maxwell. A fascinating story [[Book Notes]] here.
 
 I was invited to collaboratively contribute to a post on LinkedIn a couple of days ago.  I am not an expert but went there to look there anyway. Here are the templates. What templates can help you create a product development roadmap?
 
