@@ -1,5 +1,6 @@
 Dec 5
 - No internet due to cyclone. Spent time catching up with some reading of physical books. Did not go that well. 
+- [[NLP Job Skills]]
 
 DEc 4
 
