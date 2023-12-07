@@ -1,5 +1,10 @@
 Dec 6
+
+Starting with components for making a wiki in Python. Marking everything useful I find. 
+- Found [[Tk Styles and Themes]]
+
 - [[Wikipedia module in Python]]
+- [Introduction to NLP in Python from Geeks to Geeks](https://www.geeksforgeeks.org/natural-language-processing-nlp-tutorial/)
 
 Dec 5
 - No internet due to cyclone. Spent time catching up with some reading of physical books. Did not go that well. 
