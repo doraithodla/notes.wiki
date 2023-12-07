@@ -1,6 +1,11 @@
+Dec 7
+- I am starting to learn TK and styles (I never liked the default fonts). The reason is to create slightly better desktop applications
+- Finished the first chapter of The Book of Why. It is all about causality, causal inference and an argument about how causality is better than ML or DL.
+- 
+
 Dec 6
 
-Starting with components for making a wiki in Python. Marking everything useful I find. 
+Starting with components for making a wiki in Python. I mark everything useful I find. 
 - Found [[Tk Styles and Themes]]
 
 - [[Wikipedia module in Python]]
