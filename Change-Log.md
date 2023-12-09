@@ -1,12 +1,12 @@
 Dec 9
 - Blog: Add for Developers are the end of NLP Application Skills
-- Blog: NLP Tiny Apps for every one
+- Blog: [[NLP No Code Apps]]
 
 
 
 Dec 7
 - I am starting to learn TK and styles (I never liked the default fonts). The reason is to create slightly better desktop applications
-- Finished the first chapter of The Book of Why. It is all about causality, causal inference and an argument about how causality is better than ML or DL.
+- Finished the first chapter of The Book of Why. It is all about causality, causal inference, and an argument about how causality is better than ML or DL.
 - 
 
 Dec 6
@@ -21,7 +21,7 @@ Dec 5
 - No internet due to cyclone. Spent time catching up with some reading of physical books. Did not go that well. 
 - [[NLP Job Skills]]
 
-DEc 4
+Dec 4
 
 - Started "The Book of Why" by Judea Pearl [[Book Notes]]
 
