@@ -1,3 +1,9 @@
+Dec 9
+- Blog: Add for Developers are the end of NLP Application Skills
+- Blog: NLP Tiny Apps for every one
+
+
+
 Dec 7
 - I am starting to learn TK and styles (I never liked the default fonts). The reason is to create slightly better desktop applications
 - Finished the first chapter of The Book of Why. It is all about causality, causal inference and an argument about how causality is better than ML or DL.
