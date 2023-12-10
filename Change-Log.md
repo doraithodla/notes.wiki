@@ -1,4 +1,5 @@
-Dec 10
+Dec 10w
+- [Prompt Engineering](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
 - https://github.com/PySimpleGUI/PySimpleGUI seems to work. Will try my countdown time and Notesapp. #todo
 
 Dec 9
