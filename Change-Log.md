@@ -1,3 +1,6 @@
+Dec 10
+- https://github.com/PySimpleGUI/PySimpleGUI seems to work. Will try my countdown time and Notesapp. #todo
+
 Dec 9
 - Blog: Add for Developers are the end of NLP Application Skills
 - Blog: [[NLP No Code Apps]]
