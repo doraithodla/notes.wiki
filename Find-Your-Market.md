@@ -1,10 +1,8 @@
 Discover and Win Your Product's Best Market Opportunity
 
-Start Jan 16th
-
 Quotes
 
-1. Innovation is a lot harder that it looks
+1. Innovation is a lot harder than it looks
 2. There is a massive chasm between an idea and its adoption as a viable solution by real customers
 
 According to CB Insights’ list of the top reasons why startups fail² (or any similar studies really³), the main reason why startups fail is: ‘no market need’.
