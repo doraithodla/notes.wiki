@@ -1,5 +1,6 @@
 ## Python Resources
 
+- [PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI)
 - [Python Modules](https://pypi.org/search/) #[[project ideas]]
 - [A beginner's guide to web scraping](https://www.kdnuggets.com/2022/10/beginner-guide-web-scraping-python.html)
 - [Simon Wilson's TILs](https://til.simonwillison.net/)
