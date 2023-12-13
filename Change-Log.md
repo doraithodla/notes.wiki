@@ -1,3 +1,5 @@
+deC 13
+- Counterfactual world (imaginnary world) is the top run of th top of t
 Dec 10w
 - [Prompt Engineering](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
 - https://github.com/PySimpleGUI/PySimpleGUI seems to work. Will try my countdown time and Notesapp. #todo
