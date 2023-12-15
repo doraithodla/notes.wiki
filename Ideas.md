@@ -1,4 +1,5 @@
 Dec
+- Dec 11 - [[Categorize Scientific Historians]]
 - Dec 11 - [[MicroBooks]]
 Nov
 - Nov 16: [[Scan reports and generate visualizations]]
