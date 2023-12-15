@@ -1,3 +1,9 @@
+DEc 15
+- Scientific Historians [[Ideas]]
+
+Dec 14
+- Bhasker visits
+
 deC 13
 - Counterfactual world (imaginnary world) is the top run of th top of t
 Dec 10w
