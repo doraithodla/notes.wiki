@@ -1,0 +1,3 @@
+- Get a list of links of Scientific Historans from wikipedia - https://en.wikipedia.org/wiki/Category:Historians_of_science
+- For each historians, gather information (if there is a wikipedia entry). If not, do a Google Search and gather information
+- Make it a service (wrap and API around it)
