@@ -1,7 +1,7 @@
 Dec 19
 - [[Prompt Engineering]]
 - [[MicroAgents]]
-- [[Copilots]]
+- [[AI Assistants]
 
 DEc 15
 - Scientific Historians [[Ideas]]
