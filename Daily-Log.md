@@ -15,7 +15,7 @@ Questions for self
 
 
 Dec 19
-- Met Dr. Ashwin - a homeopathy doctor. 
+-[[Notes from Dr. Ashwin - a homeopathy doctor ]]
 - [[Prompt Engineering]]
 - [[MicroAgents]]
 - [[AI Assistants]]
