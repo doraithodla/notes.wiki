@@ -1,3 +1,7 @@
+### Dec 19
+- Petroski was the author of _The Pencil: A History of Design and Circumstance_, the authoritative history of the pencil.
+
+
 ### Nov 23
 [Teaching Small Language Models how to Learn](https://arxiv.org/pdf/2311.11045.pdf?fname=cm&font=TypeI)
 A Microsoft paper. The product prototype name is Orca 2. Heard a podcast about it in Seattle. 
