@@ -1,3 +1,6 @@
+Dec 19
+- [[MicroAgents]]
+
 DEc 15
 - Scientific Historians [[Ideas]]
 
