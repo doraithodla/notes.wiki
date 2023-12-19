@@ -1,4 +1,21 @@
+Dec 20
+
+Questions for Ashish
+
+1. Can we get job descriptions as data for the project Arthi is working on and use it for the skill pyramid?
+2. Is the Arthi code deployable as a prototype
+3. What are the pending projects and how can prioritize them?
+
+Questions for self
+
+1. What are three things I should work on - today, next week, next month
+2. How do summarize the papers I read? (paper summarizer and dependency builder)
+3. What should be on my reading list? Why?
+
+
+
 Dec 19
+- Met Dr. Ashwin - a homeopathy doctor. 
 - [[Prompt Engineering]]
 - [[MicroAgents]]
 - [[AI Assistants]]
