@@ -26,7 +26,17 @@
 - Language Generation
 - ChatBots
 
+## Tobe categorized
+Workshop-1 Free for Beginners
+
+Workshop 2 Paid
+1. Vectorize
+2. Store vectors
+3. retrieve vectors
+4. query vector space
+5. rank results of the query
+6. Extract Intent from a message
 ## Tools and Libraries
-- [[RASA]]
+
 
 
