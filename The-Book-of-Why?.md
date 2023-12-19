@@ -8,3 +8,14 @@ Started 4th Dec 2023
 - Need for a theory of causation
 - Path Analysis
 - Causal Models
+
+The Book of Why?
+- The cognitive revolution
+- Evolution has endowed us to engineer our lives
+- OUR capacity to imagine non existent things
+- Causal diagrams are the  computation core of the causal inference engine
+-
+Three levels cognitive
+- seeing
+- Doing
+- Imagining
