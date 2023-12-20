@@ -3,6 +3,7 @@ Dec
 - Dec 20 - [[Mining idioms from code]]
 - Dec 11 - [[Categorize Scientific Historians]]
 - Dec 11 - [[MicroBooks]]
+
 Nov
 - Nov 16: [[Scan reports and generate visualizations]]
 - Nov 1: [[Idea Product Architect]]
