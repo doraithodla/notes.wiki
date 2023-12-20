@@ -8,3 +8,4 @@ General - App per week
 - [[MicroApps for NLP Skill Development]]
 - [[MicroApps for Startups]]
 - [[MicroBooks]]
+- [[Other Ideas]]
