@@ -4,6 +4,6 @@
 - [[Read Log]]
 - [[Write Log]]
 - [[Learn Log]]
-- [[Misc Log]]
+- [[Work Log]]
 
 
