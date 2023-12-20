@@ -1,4 +1,6 @@
 Dec
+- Dec 20 - InfoMinder Product Extensions
+- Dec 20 - [[Mining idioms from code]]
 - Dec 11 - [[Categorize Scientific Historians]]
 - Dec 11 - [[MicroBooks]]
 Nov
