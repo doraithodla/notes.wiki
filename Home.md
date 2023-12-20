@@ -1,5 +1,5 @@
 
 - [[Product Log]]
 - [[Skill Log]]
-- [[Think Log]]
+- [[Misc Log]]
 
