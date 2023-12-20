@@ -4,7 +4,7 @@ Questions for Ashish
 
 1. Can we get job descriptions as data for the project Arthi is working on and use it for the skill pyramid?
 2. Is the Arthi code deployable as a prototype
-3. What are the pending projects and how can prioritize them?
+3. Can we change the home page of info-assistants (call them assistants)
 
 Questions for self
 
