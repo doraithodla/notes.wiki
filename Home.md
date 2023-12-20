@@ -1,5 +1,5 @@
 
-- [[An App per Week]]
+- [[Product Log]]
 - [[Health Log]]
 
 ## AI Applications in various fields
