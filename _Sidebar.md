@@ -1,12 +1,1 @@
-- [Home](https://github.com/doraithodla/notes/wiki)
-- [[AI Applications]]
-- [ChangeLog](https://github.com/doraithodla/notes/wiki/Change-Log)
-- [NLP Workshop](https://github.com/doraithodla/notes/wiki/NLP-Workshop)
-- [Product tracker](https://github.com/doraithodla/notes/wiki/A-product-tracker)
-- [Health Log](https://github.com/doraithodla/notes/wiki/Health-Log)
-- [Research Assistant](https://github.com/doraithodla/notes/wiki/Research-Assistant)
-- [Ideas](https://github.com/doraithodla/notes/wiki/Ideas)
-- [[Letters to self]] 
-- [[Reading List]]
-- [[Book Notes]]
-- [[Questions]]
+- 
