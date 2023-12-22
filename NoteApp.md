@@ -11,3 +11,6 @@ Misc
 - Jan App
 - Desktop app
 
+TechStack
+- Python
+- [pySimpleGui](https://github.com/PySimpleGUI)
