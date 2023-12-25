@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Product Log]]
 - [[Read Log]]
 - [[Learn Log]]
