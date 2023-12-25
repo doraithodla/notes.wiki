@@ -1,3 +1,14 @@
+
+Dec 25
+- Starting Streamlit to build GenAI applications
+
+Dec 24
+- Started reading  Show your work - Austin Kleon (after a discussion in the Friday Book club meeting)
+
+Dec -23
+- Sat morning book club meeting
+- Sat evening book club meeting
+
 Dec 20
 
 Questions for Ashish
