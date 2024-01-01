@@ -1,3 +1,5 @@
+Jan 2, 24
+- KGF implementation MySQL and cloud with 2fa
 
 Dec 25
 - Starting [[Streamlit to build GenAI applications]]. 
