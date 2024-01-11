@@ -1,3 +1,8 @@
+- [[Reading List]]
+Reading List
+
+Fluid Concepts and Creative Analogies: Computer Models of the Fundamental Mechanisms of Thought, Basic Books, ISBN 978-0786723317
+
 - [How To Keep Your Best Programmers](https://daedtech.com/how-to-keep-your-best-programmers/)
 - [[Why Machines will never rule the world - podcast]]
 -  [[Annotations]]
