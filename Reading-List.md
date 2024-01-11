@@ -102,6 +102,12 @@ Word Vector Representations: word2vec
 - [GPT4 can't ace MIT](https://flower-nutria-41d.notion.site/No-GPT4-can-t-ace-MIT-b27e6796ab5a48368127a98216c76864)
 - [Introducing 100K context windows](https://www.anthropic.com/index/100k-context-windows)
 - [Fast Transformer Decoding](https://arxiv.org/pdf/1911.02150.pdf?fname=cm&font=TypeI)
+https://github.com/daveshap/NaturalLanguageCognitiveArchitecture
+https://oli.cmu.edu/courses/visual-design-open-free/
+https://blog.ioces.com/matt/posts/everything-old-is-new-again/
+[https://docs.google.com/document/d/1o-R0BEAIl2qTcQS60lZSqHAnEUwgx9CFKf7pAIVHcVQ/edit#](https://docs.google.com/document/d/1o-R0BEAIl2qTcQS60lZSqHAnEUwgx9CFKf7pAIVHcVQ/edit?authuser=0)
+https://read.amazon.com/?asin=B00AG66LTM&ref_=kwl_kr_iv_rec_1&language=en-US
+https://www.anaconda.com/blog/pyscript-python-in-the-browser
 
 
 ## News
