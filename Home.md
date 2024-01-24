@@ -5,5 +5,6 @@
 - [[Write Log]]
 - [[Learn Log]]
 - [[Work Log]]
+- [[Health Log]]
 
 
